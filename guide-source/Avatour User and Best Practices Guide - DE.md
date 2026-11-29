@@ -9,9 +9,11 @@ Ein kurzer Überblick über die wichtigsten Funktionen von Avatour und darüber,
 2. [FAQs](https://avatour.com/faqs)  
 Antworten auf häufig gestellte Fragen.
 3. [Glossar](https://avatour.com/glossary)  
-Definitionen der wichtigsten Begriffe und Konzepte, die bei Avatour häufig verwendet werden.
+Definitionen wichtiger, häufig verwendeter Avatour-Begriffe und -Konzepte.
 4. Website  
-Werfen Sie insbesondere einen Blick auf die [Avatour-Funktionen](https://avatour.com/features) sowie auf die speziellen Abschnitte zu Anwendungsfällen und Branchen, um zu erfahren, wie Avatour Ihre spezifischen Anforderungen unterstützen kann.
+Werfen Sie insbesondere einen Blick auf die [Avatour-Funktionen](https://avatour.com/features) sowie auf die entsprechenden Abschnitte zu Anwendungsfällen und Branchen, um zu erfahren, wie Avatour Ihre spezifischen Anforderungen unterstützen kann.
+
+> **360°- und 2D-Videos:** Avatour ist für 360°-Videos konzipiert, unterstützt jedoch auch 2D-Videos in vollem Umfang – sowohl live als auch aufgezeichnet. Sie können Meetings mit einer Standardkamera wie beispielsweise einem Smartphone durchführen, 2D-Videos von jeder beliebigen Kamera hochladen und die Funktionen für Zusammenarbeit und KI damit nutzen. Nur wenige Funktionen, die spezifisch für 360°-Videos sind, wie beispielsweise Point-of-View-Anzeigen (POV), gelten nicht für 2D-Videos.
 
 ## 2. Avatour-Benutzertypen  {#avatour-user-types}
 
@@ -627,75 +629,78 @@ Dies ist für Anwendungsfälle gedacht, in denen Sie beispielsweise die 360°-Ka
 Für Ihre ersten Schritte und zum Kennenlernen der Avatour-Webkonsole und des Avatour-Turnkey-Kits empfehlen wir folgende Vorgehensweise:
 
 1. Nehmen Sie das Kit mit nach Hause und probieren Sie es gemeinsam mit Familie und Freunden über Ihre private Internetverbindung aus.
-2. Nehmen Sie das Kit mit ins Büro und stellen Sie eine Verbindung zum Unternehmensnetzwerk her (hier können unternehmensspezifische Probleme auftreten, z. B. durch Unternehmensfirewalls – aber Sie wissen bereits aus Schritt 1, dass Avatour funktioniert, und dies ist ein Thema, das Ihr IT-Team mit Hilfe von Avatour klären kann).
-3. Beginnen Sie, Avatour vor Ort (außerhalb Ihres Büros) an dem Tagungsort zu nutzen, zu dem Remote-Teilnehmer normalerweise anreisen müssten. Dabei könnten weitere Fragen zur Konnektivität auftauchen. Avatour hilft Ihnen dabei in Zusammenarbeit mit Ihrem IT-Team.
+2. Nehmen Sie das Kit mit ins Büro und stellen Sie eine Verbindung zum Unternehmensnetzwerk her (hier können unternehmensspezifische Probleme auftreten, z. B. Unternehmensfirewalls – aber Sie wissen bereits aus Schritt 1, dass Avatour funktioniert, und dies ist ein Thema, das Ihr IT-Team mit Hilfe von Avatour klären kann).
+3. Beginnen Sie, Avatour vor Ort (außerhalb Ihres Büros) an dem Veranstaltungsort zu nutzen, zu dem Remote-Teilnehmer normalerweise anreisen müssten. Dabei könnten weitere Probleme mit der Konnektivität auftreten. Avatour hilft Ihnen dabei in Zusammenarbeit mit Ihrem IT-Team.
 4. Beginnen Sie mit der Nutzung mit internen und externen Remote-Teilnehmern.
 
 ### 6.2 Vor einem 360°-Video-Live-Meeting
 
 - Wir empfehlen, vor jeder Live-Tour – sofern es die Zeit erlaubt – eine aufgezeichnete 360°-Videotour durchzuführen, und zwar aus drei Gründen: (1) Um eine Ausweichlösung für die Live-Tour zu haben, (2) um Material zur Dokumentation und späteren Nachbereitung zu haben (zusätzlich zur aufgezeichneten Live-Tour) und (3) um mit dem Aufbau einer Bibliothek mit 360°-Videos all Ihrer Standorte zu beginnen, die für viele Anwendungsfälle hilfreich sein kann. 
-
 - Laden Sie alle Komponenten des Sets mindestens 90 Minuten vor dem Live-Meeting auf. Wir empfehlen, alle Geräte kontinuierlich aufzuladen, wenn sie nicht in Gebrauch sind. So sind alle Geräte stets einsatzbereit, auch für ungeplante Ad-hoc-Meetings.
-
 - Stellen Sie sicher, dass das Kit vollständig zusammengebaut ist (1. Stativfuß + 2. Ulanzi-Akku / Telesin-Ausziehstativ + 3. 360°-Kamera).
-
 - Vergewissern Sie sich, dass ein Workspace für die Durchführung eines Live-Meetings erstellt wurde und fügen Sie alle relevanten Assets hinzu.
-
 - Laden Sie alle Teilnehmer über Ihren Workspace zur Besprechung ein. Dadurch wird in den Kalendern aller Teilnehmer eine Einladung erstellt, die den Link zur Besprechung enthält.
-
-- Koppeln Sie Ihre Bluetooth-Kopfhörer oder den Lautsprecher, den Sie für Ihre Führung verwenden möchten, mit der Kamera und stellen Sie eine Verbindung her.
-
+- Koppeln und verbinden Sie Ihre Bluetooth-Kopfhörer oder den Lautsprecher, den Sie für Ihre Führung verwenden möchten, mit der Kamera.
 - Alle Smartphone-Nutzer vor Ort sollten sich über ein anderes Netzwerk als das der Kamera verbinden. Dadurch wird die Belastung der Netzwerkbandbreite der Kamera verringert.
-
 - Wenn Sie als Kameramann allein sind, nehmen Sie ein Smartphone mit, falls Sie die Smartphone-Kamera teilen und feine Details zeigen möchten.
-
 - Vergewissern Sie sich, dass die 360°-Kamera eine Verbindung zu Ihrem lokalen WLAN herstellen kann.
-
-- Planen Sie vor einem Avatour-Meeting die Route, die Sie durch die Einrichtung nehmen werden. Führen Sie ein Test-Avatour-Meeting mit der Kamera durch und überprüfen Sie, ob alle Bereiche eine Bandbreite von über 1 Mbit/s aufweisen. Dies können Sie auf dem Kamerabildschirm selbst sehen oder als Remote-Teilnehmer, indem Sie in den Einstellungen die Option „Bitrate anzeigen“ aktivieren.
-
+- Planen Sie vor einem Avatour-Meeting die Route, die Sie durch die Einrichtung nehmen werden. Führen Sie ein Test-Avatour-Meeting mit der Kamera durch und überprüfen Sie, ob in allen Bereichen Bitraten von über 1 Mbit/s vorliegen. Dies können Sie auf dem Kamerabildschirm selbst sehen oder als Remote-Teilnehmer, indem Sie in den Einstellungen die Option „Bitrate anzeigen“ aktivieren.
 - Sollten Sie feststellen, dass in einigen Bereichen nur wenig oder gar keine Bandbreite zur Verfügung steht, sollten Sie am besten Fotos oder eine Aufzeichnung machen. Diese können dann während des Meetings den Remote-Teilnehmern zur Ansicht präsentiert werden. Befolgen Sie dazu die obige Anleitung, in der unsere „Quick Capture“-Funktion für die Offline-Aufzeichnung und das Hochladen von Videos/Bildern erläutert wird.
-
 - Wenn Remote-Teilnehmer an der Besprechung teilnehmen, die Avatour noch nicht zuvor genutzt haben, geben Sie ihnen eine kurze Übersicht über die Plattform, ihre Funktionen (360°-Live-Video, Assets, Schnappschüsse, Anmerkungen, Spotlight) und die Besprechungstools.
-
 - Sie können zunächst eine andere Videokonferenzlösung (z. B. Teams, Zoom, Google Meet) nutzen, sollten jedoch die andere Videokonferenzanwendung vollständig schließen, bevor Sie zu Avatour wechseln. In einigen Fällen priorisieren diese anderen Anwendungen das Mikrofon, die Lautsprecher oder die Webcam Ihres Geräts, wodurch diese für Avatour deaktiviert werden. Lassen Sie außerdem Avatour NICHT gleichzeitig mit einer anderen Videokonferenz laufen, da dies die verfügbare Bandbreite verringert.
-
 - Wenn Sie die 360°-Kamera in einer Umgebung mit hohen Temperaturen einsetzen möchten, wird die Verwendung des Kühlmoduls empfohlen (nur Pilot Pano). Dies trägt dazu bei, das Risiko einer Überhitzung der Kamera und einer automatischen Abschaltung zu verringern.
 
 ### 6.3 Einsatz der Kamera vor Ort für ein 360°-Video-Live-Meeting
 
 - Achten Sie beim Bedienen der Kamera darauf, **langsam zu gehen** und **häufig anzuhalten, um die Kamera auf ihrem Stativ abzustellen**. Dies trägt dazu bei, (1) die Videoqualität zu verbessern, da durch den Verzicht auf unnötige Kamerabewegungen weniger Videodaten erzeugt werden, und (2) mögliche Videoausfälle zu verringern, wenn die Netzwerkverbindung der Kamera zwischen WLAN-Zugangspunkten (APs) wechselt.
-
 - Halten Sie die Kamera vor sich und über Augenhöhe. So können alle Remote-Teilnehmer den Großteil Ihrer Umgebung sehen.
-
-- In Fällen, in denen die Kamera stabil stehen muss, verwenden Sie das Stativ und stellen Sie die Kamera auf die richtige Höhe ein, am besten auf Augenhöhe.
-
+- In Fällen, in denen die Kamera stabil stehen bleiben muss, verwenden Sie das Stativ und stellen Sie die Kamera auf die richtige Höhe ein, am besten auf Augenhöhe.
 - Verbinden Sie die Kamera nach Möglichkeit immer mit Ihrem lokalen WLAN-Netzwerk. In Bereichen ohne WLAN-Zugang nutzen Sie den mitgelieferten oder Ihren eigenen Hotspot. Schalten Sie den Hotspot in Innenräumen immer aus, wenn er nicht genutzt wird, da sich die 360°-Kamera sonst mit dem Hotspot verbinden könnte, was in Innenräumen nicht erwünscht ist. Halten Sie den Hotspot immer in direkter Sichtlinie zur 360°-Kamera, stellen Sie ihn z. B. nicht in die Gesäßtasche Ihrer Hose, da Ihr eigener Körper sonst im Weg ist.
-
 - Wenn die Bitrate der Kamera unter 2 Mbit/s fällt, gehen Sie langsamer oder bleiben Sie ganz stehen, bis sich das Signal wieder stabilisiert hat. Dies geschieht in der Regel, wenn Sie von einem WLAN-Zugangspunkt zu einem anderen wechseln. 
-
 - Wenn Sie wissen, dass die Verbindung und die Videoqualität beim Wechsel zu einem bestimmten Ort abbrechen (Beispiel: beim Wechsel von einem Produktionsbereich in Innenräumen zu einem Außenbereich), informieren Sie die Remote-Teilnehmer im Voraus darüber.
-
 - Wenn Sie etwas sehr detailliert oder mit kleiner Schrift zeigen müssen, können Sie mit der 360°-Kamera ganz nah herangehen; außerdem können Sie Ihr eigenes Smartphone oder das eines Teilnehmers vor Ort nutzen, um an der Besprechung teilzunehmen und die (Rück-)Kamera Ihres bzw. dessen Smartphones einzublenden.
-
 - Wenn möglich, empfehlen wir, dass eine weitere Person vor Ort ist, um bei der oben beschriebenen Freigabe der Smartphone-Kamera zu helfen, da sich dies oft als hilfreich oder notwendig erweist.
-
 - Idealerweise sollten Smartphone-Nutzer vor Ort der Besprechung (1) im Vor-Ort-Modus und (2) über ein anderes Netzwerk als das der Kamera beitreten, um der 360°-Kamera keine wichtige Upload-Bandbreite wegzunehmen.
-
 - Alle Teilnehmer vor Ort, die über ihr Smartphone teilnehmen, sollten stummgeschaltet sein, sofern sie nicht gerade aktiv sprechen.
 
 ### 6.4 Bei der Bedienung der Kamera vor Ort für Schnellaufnahmen (Offline-360°-Videoaufzeichnung)
 
 - Die oben genannten, nicht auf die Netzwerkverbindung bezogenen Hinweise gelten im Allgemeinen auch für Offline-Aufnahmen (z. B. langsam vorgehen).
-
 - Verwenden Sie immer ein externes Bluetooth-Audio-Headset.
-
 - Überprüfen Sie bei Bedarf, ob das GPS funktioniert.
-
 - Antizipieren Sie, was die Zuschauer sehen möchten, z. B. Details: Gehen Sie mit der 360°-Kamera ganz nah heran und warten Sie einen Moment.
-
 - Stellen Sie die Kamera ab und richten Sie sie auf Dinge, die Sie hervorheben möchten. Wenn Sie die Richtungssperre auf „Nein“ setzen, können Sie mit der 360°-Kamera sogar auf etwas zeigen (z. B. mit dem vorderen Objektiv).  
+- Wenn Sie für einen KI-generierten Bericht aufnehmen, lesen Sie den nächsten Abschnitt.
 
-- Wenn Sie aufnehmen, um einen KI-generierten Bericht zu erhalten, und zudem Sprachbefehle verwenden, sprechen Sie laut und deutlich. Um der KI dabei zu helfen, Orte, Maße und Probleme zu identifizieren und Ihre Inspektionsvorlagen auszufüllen, nennen Sie diese ausdrücklich und verwenden Sie dabei dieselbe Terminologie, die in Ihrer Vorlage verwendet wird.
+### 6.5 Optimale Ergebnisse mit KI-Berichten erzielen {#ai-best-practice}
+
+Behalten Sie das Endergebnis im Blick: Ihren Bericht. Betrachten Sie Ihren Rundgang als eine aus Audio- und Videomaterial bestehende Vorlage – je klarer und besser strukturiert diese ist, desto besser kann die KI Ihren **Asset-Bericht** (Zusammenfassung, Übersicht nach Standorten, Notizen, Themen, Transkription) und, falls Sie eine Inspektionsvorlage verwenden, Ihren **Arbeitsbereichsbericht** erstellen.
+
+**Vor dem Rundgang**
+
+- Verwenden Sie immer ein externes Bluetooth-Audiogerät – ein klares Audiosignal ist für die KI-Verarbeitung entscheidend.
+- Planen Sie die Route, die Sie ablaufen möchten.
+- Wenn Sie einen Arbeitsbereichsbericht wünschen, laden Sie Ihre **Inspektionsvorlage** (unter „Konto“) hoch und wählen Sie diese in den Arbeitsbereichseinstellungen als **Berichtsvorlage** aus. Machen Sie sich mit den Abschnitten und Fragen vertraut.
+
+**Während des Rundgangs**
+
+- Nennen Sie zu Beginn des Rundgangs allgemeine Informationen (z. B. Name des Standorts, Größe des Standorts, Datum der Begehung).
+- Benennen Sie jeden Standortabschnitt (z. B. Raum, Bereich, Ebene), wenn Sie ihn betreten, und sagen Sie, wenn Sie ihn verlassen. Besuchen Sie einen Abschnitt nach dem anderen. Wenn Sie später zu einem Abschnitt zurückkehren, sagen Sie, dass Sie wieder dort sind – andernfalls könnte die KI Ihre Kommentare dem falschen Abschnitt zuordnen.
+- Kommentieren Sie Dinge, während Sie sich im richtigen Bereich befinden und diese im Blickfeld sind, damit Ihre Kommentare zum richtigen Zeitpunkt in der Zeitleiste verankert werden – und, sofern die KI das Objekt erkennen kann, sogar an der richtigen Position im Video.
+- Beschreiben Sie Probleme und erforderliche Maßnahmen klar und deutlich. Die KI erkennt solche Erwähnungen und erstellt daraus **KI-generierte Notizen (implizite verbale Belege)**.
+- Benennen Sie das konkrete Objekt, das Sie kommentieren, während es im Bild zu sehen ist – die KI nutzt dies, um die Notiz an dieser Stelle im Video zu positionieren.
+- Um sicherzustellen, dass an einer bestimmten Stelle eine Notiz erstellt wird, verwenden Sie einen Sprachbefehl („Notiz erstellen“, „Notiz machen“ oder „Notiz einfügen“), um eine **Sprachbefehl-Notiz** zu erstellen.
+- Wenn Sie eine Inspektionsvorlage verwenden, beziehen Sie sich auf deren Abschnitte und Fragen und verwenden Sie dieselbe Terminologie, damit die KI Ihre Kommentare diesen zuordnen kann.
+- Messungen können nicht direkt aus dem Video vorgenommen werden: Messen Sie mit einem geeigneten Gerät und lesen Sie die Werte laut vor, einschließlich der Einheiten.
+- Sprechen Sie laut und deutlich, machen Sie zwischen den einzelnen Punkten kurze Pausen und vermeiden Sie Nebengespräche – alles, was gesagt wird, fließt in die Transkription ein.
+
+**Nach dem Rundgang**
+
+- Wählen Sie beim Hochladen aus der Galerie **KI-Zusammenfassung** und **Sprachverbesserung** aus.
+- Genehmigen Sie die von der KI generierten Notizen im **Workspace-Dashboard**, ordnen Sie sie dann ein und finalisieren Sie sie zusammen mit Ihren Sprachbefehlsnotizen.
+- Überprüfen Sie die Zusammenfassungen und den Arbeitsbereichsbericht und nehmen Sie bei Bedarf Änderungen vor. Die KI-Ergebnisse sind Entwürfe, die Sie überprüfen müssen.
+
+Je mehr Unterstützung Sie der KI während der Durchführung geben, desto weniger Bearbeitungsaufwand erfordert Ihr Abschlussbericht.
 
 
-> Hinweis: Die meisten Avatour-Funktionen stehen auch für 2D-Videos zur Verfügung.
+

@@ -13,6 +13,8 @@ Definitions of key Avatour terms and concepts frequently used.
 4. Website  
 Have a look especially at [Avatour Features](https://avatour.com/features) along with the dedicated Use Cases and Industries sections to learn how Avatour can support your specific needs.
 
+> **360° and 2D video:** Avatour is built for 360° video, but 2D video is fully supported too – live and recorded. You can run meetings with a standard camera such as a smartphone, upload 2D videos from any camera, and use the collaboration and AI features with them. Only a few features that are specific to 360° video, such as Point-of-View (POV) indicators, don't apply to 2D video.
+
 ## 2. Avatour User Types  {#avatour-user-types}
 
 ### 2.1 Meeting Attendees (No Account required)
@@ -638,68 +640,71 @@ For your first uses and getting familiar with the Avatour Web Console and the Av
 ### 6.2 Before a 360° Video Live Meeting
 
 - We recommend to do a recorded 360° video tour before any live tour if time allows for three reasons: (1) Have a fallback solution for the live tour, (2) have something for documentation and later review (on top of the recorded live tour) and (3) start to create a library of 360° videos of all your sites which can be helpful for many use cases. 
-
 - All kit components charged for at least 90 minutes before the live meeting. We recommend to have all devices on continuous charge when not in use. Like that all devices will always be ready, also for unplanned ad hoc meetings.
-
 - Have the kit fully assembled (1. tripod base + 2. Ulanzi battery / Telesin extendable stick + 3. 360° cam).
-
 - Confirm a Workspace is created for hosting a live meeting and include all relevant Assets.
-
 - Invite all participants to the meeting through your Workspace. This creates an invite on all participants calendars, and includes the meeting invite link.
-
 - Pair and connect your bluetooth headphones or speaker you plan to use for your tour to the camera.
-
 - All onsite smartphone users should connect from a different network than the camera’s network. This will reduce the load on the camera’s network bandwidth.
-
 - If you are alone as a camera operator, take a smartphone with you in the case you want to smartphone camera-share and show fine details.
-
 - Confirm the 360 camera can connect to your local WiFi.
-
 - Prior to an Avatour meeting, plan out the route you will take through the facility. Do a test Avatour meeting with the camera, and check that all areas have bitrates above 1 Mbps bandwidth. This can be seen on the camera screen itself, or as a remote participant by going to Settings and activating Show Bitrate.
-
 - If you notice some areas have little to no bandwidth, it is best to take images or a recording. These can then be presented during the meeting for remote participants to review. You can follow the guide above that explains our Quick Capture for offline recording and uploading videos/images.
-
 - If you have remote participants joining the meeting who have not used Avatour before, provide them with a short summary of the platform, its functionality (360 live video, assets, snapshots, annotations, spotlight) and the meeting tools.
-
 - You can start in another video conferencing solution (e.g. Teams, Zoom, Google Meet) but before moving over to Avatour, completely close the other video conference application. In some cases, these other applications will prioritize your device’s microphone/speakers/webcam, causing them to be disabled for Avatour. Additionally, do NOT run Avatour AND another video conference at the same time as this will reduce available bandwidth.
-
 - If you are planning to use the 360 camera in a high temperature environment, it’s recommended to use the cooling module (Pilot Pano only). This will help reduce the chances of the camera overheating and shutting down automatically.
 
 ### 6.3 When Operating the Cam Onsite for a 360° Video Live Meeting
 
 - When operating the camera, make sure that you **walk slowly** and **stop frequently setting the cam down on its tripod**. This helps with (1) video quality as you produce less video data by not moving the camera around unnecessarily and (2) reduces any potential video downtime when the camera’s network connection switches between WiFi Access Points (APs).
-
 - Hold the camera out in front of you, and above eye level. This allows all remote participants to see the majority of your surrounding area.
-
 - For instances where the camera needs to remain stable, use the tripod stand and extend the camera to the correct height, best to eye-level.
-
 - Always connect the camera to your local WiFi network where possible. For areas without WiFi access, use the provided or your own hotspot. Always keep the hotspot switched off when not in use indoors as otherwise the 360° cam could connect to the hotspot which we do not want indoors. Always keep the hotspot in a direct  line to the 360° camera, e.g. do not put the hotspot in your trousers' back pocket as your own body will be in the way.
-
 - When the camera bitrate starts to drop below 2 Mbps, walk slower or stop completely until the signal stabilizes again. This usually happens when you change from one WiFi Access Point to another. 
-
 - If you know the connectivity and video will drop when moving to a specific location (Example: moving from an indoor production area to an outdoor area), let the remote participants know in advance.
-
 - If needing to show something in high detail or small writing, you can go very close with the 360° cam and you can also use your own or an onsite participant's smartphone to join the meeting and present your / their phone’s (back-facing) camera.
-
 - If possible we recommend that one additional person is onsite to help with the above described smartphone camera share as this often proves to be helpful / needed.
-
 - Ideally onsite smartphone users should join the meeting (1) in onsite mode and (2) on a different network from that the camera is using to not take away crucial upload bandwidth from the 360° cam.
-
 - All onsite participants joining from their smartphone should be muted, unless actively speaking.
 
 ### 6.4 When Operating the Cam Onsite for Quick Capture (offline 360° video recording)
 
 - The non-connectivity related advice above in general also apply to offline recording (e.g. go slowly)
-
 - Always use an external bluetooth audio headset.
-
 - Check that GPS is working when required.
-
 - Anticipate what viewers will want to see, e.g. details, go very close with the 360° cam and wait for a few moments.
-
 - Set the camera down and point to things you want to highlight. If you set Direction Lock to No you can even point to something with the 360° cam (e.g. using the front lens).  
+- If you record for an AI-generated report, see the next section.
 
-- If you are recording to have an AI generated report and you also use voice commands speak loud and clear. To help AI identify locations, measures, issues and to fill your inspection templates mention those explicitly and use the same terminology as is used in your template.
+### 6.5 Getting the Best Results from AI Reports {#ai-best-practice}
+
+Have the end in mind: your report. Think of your walkthrough as a prompt made of audio and video – the clearer and better structured it is, the better the AI can generate your **asset report** (executive summary, summary by locations, notes, topics, transcription) and, if you use an inspection template, your **workspace report**.
+
+**Before the walkthrough**
+
+- Always use an external Bluetooth audio device – a clear audio signal is crucial for AI processing.
+- Plan the route you want to walk.
+- If you want a workspace report, upload your **inspection template** (under Account) and select it as **Report Template** in the Workspace settings. Get familiar with its sections and questions.
+
+**During the walkthrough**
+
+- Mention general information (e.g. site name, site size, date of inspection) at the beginning of the walkthrough.
+- Name each site section (e.g. room, area, level) when you enter it, and say when you leave it. Visit one section after the other. If you return to a section later, say that you are back in it – otherwise the AI might assign your comments to the wrong section.
+- Comment on things while you are in the right section and while they are in view, so your comments are anchored at the right moment in the timeline – and, if the AI can detect the object, even at the right position in the video.
+- Describe issues and required actions clearly. The AI detects such mentions and creates **AI Generated Notes (Implicit Verbal Evidence)** from them.
+- Name the concrete object you are commenting on while it is in view – the AI uses this to position the note at that object in the video.
+- To make sure a note is created at a specific point, use a voice command ("make a note", "take a note" or "insert note") to create a **Voice Command Note**.
+- If you use an inspection template, refer to its sections and questions and use the same terminology, so the AI can match your comments to them.
+- Measurements cannot be taken from the video: measure with a suitable device and read the values out loud, including units.
+- Speak loud and clear, pause briefly between items and avoid side conversations – everything said becomes part of the transcription.
+
+**After the walkthrough**
+
+- When uploading from the Gallery, select **AI summarization** and **Enhance Speech**.
+- Approve the AI Generated Notes in the **Workspace Dashboard**, then position and finalize them together with your Voice Command Notes.
+- Check the summaries and the workspace report and edit where needed. AI outputs are drafts for your review.
+
+The more support you give the AI during the walkthrough, the less editing your final report will need.
 
 
-> N.B.: Most Avatour features are equally available for 2D videos.
+

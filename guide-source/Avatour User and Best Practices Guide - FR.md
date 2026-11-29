@@ -2,16 +2,18 @@
 
 ## 1. À l'attention de tous les utilisateurs d'Avatour {#for-all-avatour-users}
 
-Si vous découvrez Avatour, les ressources suivantes vous offrent une introduction utile à la plateforme et à ses fonctionnalités :
+Si vous découvrez Avatour, les ressources suivantes vous proposeront une introduction utile à la plateforme et à ses fonctionnalités :
 
 1. [Vidéo « Comment fonctionne Avatour »](https://avatour.com/how-it-works)  
 Un bref aperçu des principales fonctionnalités d'Avatour et de la manière dont la plateforme permet une collaboration à distance immersive.
 2. [FAQ](https://avatour.com/faqs)  
 Réponses aux questions fréquemment posées.
 3. [Glossaire](https://avatour.com/glossary)  
-Définitions des termes et concepts clés d'Avatour fréquemment utilisés.
+Définitions des termes et concepts clés d’Avatour fréquemment utilisés.
 4. Site web  
-Consultez en particulier la page [Fonctionnalités d'Avatour](https://avatour.com/features) ainsi que les sections dédiées aux cas d'utilisation et aux secteurs d'activité pour découvrir comment Avatour peut répondre à vos besoins spécifiques.
+Consultez en particulier la rubrique [Fonctionnalités d’Avatour](https://avatour.com/features) ainsi que les sections dédiées aux cas d’utilisation et aux secteurs d’activité pour découvrir comment Avatour peut répondre à vos besoins spécifiques.
+
+> **Vidéos à 360° et 2D :** Avatour est conçu pour les vidéos à 360°, mais les vidéos 2D sont également entièrement prises en charge, qu’elles soient en direct ou enregistrées. Vous pouvez organiser des réunions avec une caméra standard, telle qu’un smartphone, importer des vidéos 2D depuis n’importe quelle caméra et utiliser les fonctionnalités de collaboration et d’IA avec celles-ci. Seules quelques fonctionnalités spécifiques à la vidéo à 360°, telles que les indicateurs de point de vue (POV), ne s’appliquent pas à la vidéo 2D.
 
 ## 2. Types d'utilisateurs d'Avatour  {#avatour-user-types}
 
@@ -629,73 +631,76 @@ Pour vos premières utilisations et pour vous familiariser avec la console Web A
 1. Emportez le kit chez vous et testez-le avec votre famille et vos amis en utilisant votre connexion Internet domestique.
 2. Apportez le kit au bureau et connectez-vous au réseau de l’entreprise (des problèmes spécifiques à l’entreprise peuvent survenir, par exemple liés aux pare-feu d’entreprise, mais vous savez déjà, grâce à la première étape, qu’Avatour fonctionne et qu’il s’agit là d’un sujet à régler par votre équipe informatique avec l’aide d’Avatour).
 3. Commencez à utiliser Avatour sur place (en dehors de vos bureaux), sur le lieu de réunion où les participants à distance devraient normalement se rendre. D’autres problèmes de connectivité pourraient survenir ; Avatour vous aidera en collaboration avec votre équipe informatique.
-4. Commencez à l’utiliser avec des participants à distance, tant internes qu’externes.
+4. Commencez à utiliser la solution avec des participants à distance, tant internes qu’externes.
 
 ### 6.2 Avant une réunion en direct avec vidéo à 360°
 
-- Nous vous recommandons de réaliser une visite guidée en vidéo à 360° enregistrée avant toute visite en direct si le temps le permet, et ce pour trois raisons : (1) Disposer d’une solution de secours pour la visite en direct, (2) disposer d’un support de documentation et de révision ultérieure (en plus de la visite en direct enregistrée) et (3) commencer à créer une bibliothèque de vidéos à 360° de tous vos sites, ce qui peut s’avérer utile dans de nombreux cas de figure. 
-
+- Nous vous recommandons de réaliser une visite guidée enregistrée en vidéo à 360° avant toute visite en direct si le temps le permet, et ce pour trois raisons : (1) Disposer d’une solution de secours pour la visite en direct, (2) disposer d’un support de documentation et de révision ultérieure (en plus de la visite en direct enregistrée) et (3) commencer à créer une bibliothèque de vidéos à 360° de tous vos sites, ce qui peut s’avérer utile dans de nombreux cas de figure. 
 - Chargez tous les composants du kit pendant au moins 90 minutes avant la réunion en direct. Nous vous recommandons de laisser tous les appareils en charge continue lorsqu’ils ne sont pas utilisés. Ainsi, tous les appareils seront toujours prêts, même pour des réunions imprévues et ponctuelles.
-
 - Assurez-vous que le kit est entièrement assemblé (1. socle de trépied + 2. batterie Ulanzi / perche télescopique Telesin + 3. caméra à 360°).
-
-- Vérifiez qu’un espace de travail a bien été créé pour accueillir une réunion en direct et incluez-y tous les éléments pertinents.
-
+- Vérifiez qu’un espace de travail a été créé pour accueillir une réunion en direct et incluez-y tous les éléments pertinents.
 - Invitez tous les participants à la réunion via votre espace de travail. Cela génère une invitation sur les agendas de tous les participants et inclut le lien d’invitation à la réunion.
-
 - Appairez et connectez à la caméra le casque ou l’enceinte Bluetooth que vous prévoyez d’utiliser pour votre visite guidée.
-
 - Tous les utilisateurs de smartphones présents sur place doivent se connecter à un réseau différent de celui de la caméra. Cela permettra de réduire la charge sur la bande passante du réseau de la caméra.
-
 - Si vous êtes seul en tant qu’opérateur caméra, emportez un smartphone avec vous au cas où vous souhaiteriez partager l’écran de votre smartphone pour montrer des détails précis.
-
 - Vérifiez que la caméra à 360° peut se connecter à votre réseau Wi-Fi local.
-
-- Avant une réunion Avatour, planifiez l’itinéraire que vous emprunterez dans les locaux. Effectuez une réunion Avatour test avec la caméra et vérifiez que toutes les zones disposent d’un débit supérieur à 1 Mbps. Vous pouvez le vérifier directement sur l’écran de la caméra ou, en tant que participant à distance, en allant dans les Paramètres et en activant l’option « Afficher le débit ».
-
+- Avant une réunion Avatour, planifiez l’itinéraire que vous emprunterez dans les locaux. Effectuez une réunion Avatour test avec la caméra et vérifiez que toutes les zones disposent d’un débit supérieur à 1 Mbps. Vous pouvez consulter cette information directement sur l’écran de la caméra ou, en tant que participant à distance, en vous rendant dans les Paramètres et en activant l’option « Afficher le débit ».
 - Si vous constatez que certaines zones disposent d’une bande passante faible, voire inexistante, il est préférable de prendre des photos ou d’effectuer un enregistrement. Ceux-ci pourront ensuite être présentés pendant la réunion afin que les participants à distance puissent les examiner. Vous pouvez suivre le guide ci-dessus qui explique notre fonctionnalité « Quick Capture » pour l’enregistrement hors ligne et le téléchargement de vidéos/images.
-
 - Si des participants à distance qui n’ont jamais utilisé Avatour auparavant rejoignent la réunion, fournissez-leur un bref résumé de la plateforme, de ses fonctionnalités (vidéo 360° en direct, ressources, instantanés, annotations, mise en avant) et des outils de réunion.
-
-- Vous pouvez commencer par une autre solution de visioconférence (par exemple Teams, Zoom, Google Meet), mais avant de basculer vers Avatour, fermez complètement l’autre application de visioconférence. Dans certains cas, ces autres applications donneront la priorité au microphone, aux haut-parleurs ou à la webcam de votre appareil, ce qui les désactivera pour Avatour. De plus, n’utilisez PAS Avatour ET une autre solution de visioconférence en même temps, car cela réduirait la bande passante disponible.
-
+- Vous pouvez commencer sur une autre solution de visioconférence (par exemple Teams, Zoom, Google Meet), mais avant de basculer vers Avatour, fermez complètement l’autre application de visioconférence. Dans certains cas, ces autres applications donneront la priorité au microphone, aux haut-parleurs ou à la webcam de votre appareil, ce qui les désactivera pour Avatour. De plus, n’utilisez PAS Avatour ET une autre solution de visioconférence en même temps, car cela réduirait la bande passante disponible.
 - Si vous prévoyez d’utiliser la caméra 360° dans un environnement à haute température, il est recommandé d’utiliser le module de refroidissement (Pilot Pano uniquement). Cela permettra de réduire les risques de surchauffe de la caméra et de son arrêt automatique.
 
 ### 6.3 Utilisation de la caméra sur site pour une réunion vidéo en direct à 360°
 
-- Lorsque vous utilisez la caméra, veillez à **marcher lentement** et à **vous arrêter fréquemment pour poser la caméra sur son trépied**. Cela permet (1) d’améliorer la qualité vidéo, car vous générez moins de données vidéo en évitant de déplacer inutilement la caméra, et (2) de réduire les éventuels temps d’interruption vidéo lorsque la connexion réseau de la caméra bascule d’un point d’accès Wi-Fi (AP) à un autre.
-
+- Lorsque vous utilisez la caméra, veillez à **marcher lentement** et à **vous arrêter fréquemment pour poser la caméra sur son trépied**. Cela permet (1) d’améliorer la qualité vidéo, car vous générez moins de données vidéo en évitant de déplacer inutilement la caméra, et (2) de réduire les éventuels temps d’interruption vidéo lorsque la connexion réseau de la caméra bascule entre différents points d’accès Wi-Fi (AP).
 - Tenez la caméra devant vous, au-dessus du niveau des yeux. Cela permet à tous les participants à distance de voir la majeure partie de votre environnement.
-
 - Lorsque la caméra doit rester stable, utilisez le trépied et réglez-la à la bonne hauteur, de préférence au niveau des yeux.
-
 - Connectez toujours la caméra à votre réseau Wi-Fi local lorsque cela est possible. Dans les zones sans accès Wi-Fi, utilisez le hotspot fourni ou le vôtre. Veillez à toujours éteindre le hotspot lorsqu’il n’est pas utilisé à l’intérieur, car sinon la caméra à 360° pourrait s’y connecter, ce que nous voulons éviter en intérieur. Veillez à ce que le hotspot soit toujours en ligne directe avec la caméra à 360°, par exemple, ne le placez pas dans la poche arrière de votre pantalon, car votre corps ferait obstacle.
-
 - Lorsque le débit de la caméra commence à descendre en dessous de 2 Mbps, marchez plus lentement ou arrêtez-vous complètement jusqu’à ce que le signal se stabilise à nouveau. Cela se produit généralement lorsque vous passez d’un point d’accès Wi-Fi à un autre. 
-
-- Si vous savez que la connexion et la vidéo vont se dégrader lorsque vous vous déplacerez vers un endroit précis (par exemple : en passant d’une zone de production intérieure à une zone extérieure), prévenez les participants à distance à l’avance.
-
-- Si vous devez montrer un détail très précis ou un texte en petits caractères, vous pouvez vous approcher très près avec la caméra à 360° ; vous pouvez également utiliser votre propre smartphone ou celui d’un participant sur place pour rejoindre la réunion et présenter la caméra (arrière) de votre téléphone ou du sien.
-
+- Si vous savez que la connexion et la vidéo vont se dégrader lorsque vous vous déplacez vers un endroit précis (par exemple : en passant d’une zone de production intérieure à une zone extérieure), prévenez les participants à distance à l’avance.
+- Si vous devez montrer un élément très détaillé ou comportant du texte en petits caractères, vous pouvez vous approcher très près avec la caméra à 360° ; vous pouvez également utiliser votre propre smartphone ou celui d’un participant sur place pour rejoindre la réunion et présenter la caméra (arrière) de votre téléphone ou du sien.
 - Si possible, nous recommandons qu’une personne supplémentaire soit présente sur place pour aider au partage de la caméra du smartphone décrit ci-dessus, car cela s’avère souvent utile, voire nécessaire.
-
-- Idéalement, les utilisateurs de smartphones présents sur place devraient rejoindre la réunion (1) en mode « sur place » et (2) sur un réseau différent de celui utilisé par la caméra, afin de ne pas priver la caméra à 360° d’une bande passante de téléchargement essentielle.
-
+- Idéalement, les utilisateurs de smartphones présents sur place devraient rejoindre la réunion (1) en mode « sur place » et (2) sur un réseau différent de celui utilisé par la caméra, afin de ne pas priver la caméra à 360° de la bande passante de téléchargement indispensable.
 - Tous les participants présents sur place qui se connectent depuis leur smartphone doivent être mis en sourdine, sauf s’ils prennent activement la parole.
 
 ### 6.4 Utilisation de la caméra sur place pour une capture rapide (enregistrement vidéo à 360° hors ligne)
 
 - Les conseils ci-dessus, qui ne concernent pas la connectivité, s’appliquent également de manière générale à l’enregistrement hors ligne (par exemple, procédez lentement).
-
 - Utilisez toujours un casque audio Bluetooth externe.
-
 - Vérifiez que le GPS fonctionne lorsque cela est nécessaire.
-
 - Anticipez ce que les spectateurs voudront voir, par exemple des détails : approchez-vous au plus près avec la caméra à 360° et attendez quelques instants.
+- Posez la caméra et pointez-la vers les éléments que vous souhaitez mettre en avant. Si vous réglez le verrouillage de direction sur « Non », vous pouvez même pointer vers quelque chose avec la caméra à 360° (par exemple, en utilisant l’objectif avant).  
+- Si vous effectuez un enregistrement pour un rapport généré par l’IA, consultez la section suivante.
 
-- Posez la caméra et pointez-la vers les éléments que vous souhaitez mettre en avant. Si vous réglez le verrouillage de la direction sur « Non », vous pouvez même pointer vers quelque chose avec la caméra à 360° (par exemple en utilisant l’objectif avant).  
+### 6.5 Obtenir les meilleurs résultats avec les rapports générés par l’IA {#ai-best-practice}
 
-- Si vous effectuez un enregistrement dans le but d’obtenir un rapport généré par l’IA et que vous utilisez également des commandes vocales, parlez fort et clairement. Pour aider l’IA à identifier les emplacements, les mesures et les problèmes, et pour remplir vos modèles d’inspection, mentionnez-les explicitement et utilisez la même terminologie que celle employée dans votre modèle.
+Gardez à l’esprit l’objectif final : votre rapport. Considérez votre visite guidée comme une instruction composée d’éléments audio et vidéo : plus elle est claire et bien structurée, plus l’IA sera en mesure de générer efficacement votre **rapport sur les actifs** (résumé exécutif, synthèse par emplacement, notes, thèmes, transcription) et, si vous utilisez un modèle d’inspection, votre **rapport sur l’espace de travail**.
+
+**Avant la visite guidée**
+
+- Utilisez toujours un périphérique audio Bluetooth externe : un signal audio clair est essentiel pour le traitement par l’IA.
+- Planifiez l’itinéraire que vous souhaitez suivre.
+- Si vous souhaitez obtenir un rapport sur l’espace de travail, téléchargez votre **modèle d’inspection** (dans la rubrique « Compte ») et sélectionnez-le comme **modèle de rapport** dans les paramètres de l’espace de travail. Familiarisez-vous avec ses sections et ses questions.
+
+**Pendant la visite**
+
+- Indiquez les informations générales (par exemple : nom du site, superficie du site, date de l’inspection) au début de la visite.
+- Nommez chaque section du site (par exemple : pièce, zone, niveau) lorsque vous y entrez, et précisez quand vous en sortez. Visitez les sections les unes après les autres. Si vous revenez dans une section plus tard, indiquez que vous y êtes de retour – sinon, l’IA risque d’attribuer vos commentaires à la mauvaise section.
+- Faites des commentaires sur les éléments lorsque vous vous trouvez dans la bonne section et qu’ils sont visibles, afin que vos commentaires soient ancrés au bon moment dans la chronologie – et, si l’IA peut détecter l’objet, même à la bonne position dans la vidéo.
+- Décrivez clairement les problèmes et les actions requises. L’IA détecte ces mentions et crée à partir de celles-ci des **notes générées par l’IA (preuves verbales implicites)**.
+- Nommez l’objet concret sur lequel vous commentez tant qu’il est à l’écran : l’IA s’en sert pour positionner la note sur cet objet dans la vidéo.
+- Pour vous assurer qu’une note est créée à un endroit précis, utilisez une commande vocale (« créer une note », « prendre une note » ou « insérer une note ») afin de générer une **note par commande vocale**.
+- Si vous utilisez un modèle d’inspection, référez-vous à ses sections et à ses questions et utilisez la même terminologie, afin que l’IA puisse associer vos commentaires à celles-ci.
+- Il n’est pas possible de prendre des mesures à partir de la vidéo : mesurez à l’aide d’un appareil adapté et lisez les valeurs à voix haute, en précisant les unités.
+- Parlez fort et clairement, marquez une brève pause entre chaque élément et évitez les conversations parallèles – tout ce qui est dit est intégré à la transcription.
+
+**Après la visite**
+
+- Lors du téléchargement depuis la Galerie, sélectionnez **Résumé généré par l’IA** et **Amélioration de la parole**.
+- Validez les notes générées par l’IA dans le **Tableau de bord de l’espace de travail**, puis positionnez-les et finalisez-les avec vos notes par commande vocale.
+- Vérifiez les résumés et le rapport de l’espace de travail, puis modifiez-les si nécessaire. Les résultats générés par l’IA sont des brouillons destinés à être relus.
+
+Plus vous aiderez l’IA pendant la démonstration, moins votre rapport final nécessitera de modifications.
 
 
-> N.B. : La plupart des fonctionnalités d’Avatour sont également disponibles pour les vidéos 2D.
+

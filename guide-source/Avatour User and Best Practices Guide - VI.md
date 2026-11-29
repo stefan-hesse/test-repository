@@ -2,7 +2,7 @@
 
 ## 1. Dành cho tất cả người dùng Avatour {#for-all-avatour-users}
 
-Nếu bạn là người mới sử dụng Avatour, các tài liệu sau đây sẽ cung cấp những thông tin giới thiệu hữu ích về nền tảng này và các tính năng của nó:
+Nếu bạn là người mới sử dụng Avatour, các tài liệu sau đây sẽ cung cấp những thông tin hữu ích để làm quen với nền tảng này và các tính năng của nó:
 
 1. [Video "Cách thức hoạt động của Avatour"](https://avatour.com/how-it-works)  
 Một bản tóm tắt ngắn gọn về các tính năng chính của Avatour và cách nền tảng này hỗ trợ hợp tác từ xa mang lại trải nghiệm đắm chìm.
@@ -11,7 +11,9 @@ Các câu trả lời cho những câu hỏi thường gặp.
 3. [Thuật ngữ](https://avatour.com/glossary)  
 Định nghĩa các thuật ngữ và khái niệm chính của Avatour thường được sử dụng.
 4. Trang web  
-Hãy đặc biệt tham khảo [Các tính năng của Avatour](https://avatour.com/features) cùng với các phần dành riêng cho Các trường hợp sử dụng và Ngành nghề để tìm hiểu cách Avatour có thể hỗ trợ các nhu cầu cụ thể của bạn.
+Hãy đặc biệt xem qua [Các tính năng của Avatour](https://avatour.com/features) cùng với các phần dành riêng cho Các trường hợp sử dụng và Ngành nghề để tìm hiểu cách Avatour có thể hỗ trợ các nhu cầu cụ thể của bạn.
+
+> **Video 360° và 2D:** Avatour được thiết kế dành cho video 360°, nhưng video 2D cũng được hỗ trợ đầy đủ – cả trực tiếp lẫn đã ghi sẵn. Bạn có thể tổ chức các cuộc họp bằng máy ảnh tiêu chuẩn như điện thoại thông minh, tải lên video 2D từ bất kỳ máy ảnh nào và sử dụng các tính năng cộng tác và AI với chúng. Chỉ có một số tính năng dành riêng cho video 360°, chẳng hạn như chỉ báo Góc nhìn (POV), là không áp dụng cho video 2D.
 
 ## 2. Các loại người dùng Avatour  {#avatour-user-types}
 
@@ -633,69 +635,72 @@ Tính năng này dành cho các trường hợp như khi bạn muốn điều kh
 
 ### 6.2 Trước khi tổ chức cuộc họp trực tiếp bằng video 360°
 
-- Chúng tôi khuyến nghị thực hiện một chuyến tham quan video 360° được ghi lại trước bất kỳ chuyến tham quan trực tiếp nào nếu thời gian cho phép, vì ba lý do sau: (1) Có giải pháp dự phòng cho buổi tham quan trực tiếp, (2) có tài liệu để lưu trữ và xem lại sau này (bên cạnh bản ghi lại của buổi tham quan trực tiếp) và (3) bắt đầu xây dựng thư viện video 360° của tất cả các địa điểm của quý vị, điều này có thể hữu ích cho nhiều trường hợp sử dụng. 
-
-- Tất cả các thành phần của bộ thiết bị phải được sạc ít nhất 90 phút trước cuộc họp trực tiếp. Chúng tôi khuyến nghị nên để tất cả các thiết bị ở chế độ sạc liên tục khi không sử dụng. Nhờ đó, mọi thiết bị sẽ luôn sẵn sàng, kể cả cho các cuộc họp đột xuất không theo kế hoạch.
-
+- Chúng tôi khuyến nghị thực hiện một chuyến tham quan video 360° được ghi lại trước bất kỳ chuyến tham quan trực tiếp nào nếu thời gian cho phép, vì ba lý do sau: (1) Có giải pháp dự phòng cho buổi tham quan trực tiếp, (2) có tài liệu để lưu trữ và xem lại sau này (bên cạnh bản ghi lại buổi tham quan trực tiếp) và (3) bắt đầu xây dựng thư viện video 360° của tất cả các địa điểm của quý vị, điều này có thể hữu ích cho nhiều trường hợp sử dụng. 
+- Tất cả các thành phần của bộ thiết bị phải được sạc ít nhất 90 phút trước cuộc họp trực tiếp. Chúng tôi khuyến nghị nên để tất cả các thiết bị ở chế độ sạc liên tục khi không sử dụng. Như vậy, tất cả các thiết bị sẽ luôn sẵn sàng, kể cả cho các cuộc họp đột xuất không theo kế hoạch.
 - Lắp ráp đầy đủ bộ thiết bị (1. chân đế tripod + 2. pin Ulanzi / gậy kéo dài Telesin + 3. camera 360°).
-
 - Xác nhận đã tạo Workspace để tổ chức cuộc họp trực tiếp và bao gồm tất cả các tài nguyên liên quan.
-
 - Mời tất cả người tham gia vào cuộc họp thông qua Không gian làm việc của bạn. Thao tác này sẽ tạo lời mời trên lịch của tất cả người tham gia và bao gồm liên kết mời tham gia cuộc họp.
-
 - Ghép nối và kết nối tai nghe Bluetooth hoặc loa mà bạn dự định sử dụng cho chuyến tham quan với camera.
-
 - Tất cả người dùng điện thoại thông minh tại hiện trường nên kết nối từ một mạng khác với mạng của camera. Điều này sẽ giảm tải cho băng thông mạng của camera.
-
-- Nếu bạn là người điều khiển camera một mình, hãy mang theo điện thoại thông minh phòng trường hợp muốn chia sẻ màn hình điện thoại để hiển thị các chi tiết nhỏ.
-
+- Nếu bạn là người điều khiển camera một mình, hãy mang theo điện thoại thông minh phòng trường hợp bạn muốn chia sẻ màn hình điện thoại và hiển thị các chi tiết nhỏ.
 - Xác nhận camera 360° có thể kết nối với mạng Wi-Fi cục bộ của bạn.
-
-- Trước khi bắt đầu cuộc họp Avatour, hãy lên kế hoạch lộ trình di chuyển trong cơ sở. Thực hiện một cuộc họp Avatour thử nghiệm với camera và kiểm tra xem tất cả các khu vực đều có tốc độ bit trên 1 Mbps. Thông tin này có thể xem trực tiếp trên màn hình camera hoặc, đối với người tham gia từ xa, bằng cách vào Cài đặt và kích hoạt tùy chọn “Hiển thị tốc độ bit”.
-
-- Nếu phát hiện một số khu vực có băng thông thấp hoặc không có băng thông, tốt nhất bạn nên chụp ảnh hoặc quay video. Những nội dung này sau đó có thể được trình chiếu trong cuộc họp để người tham gia từ xa xem xét. Bạn có thể tham khảo hướng dẫn ở trên giải thích về tính năng “Quick Capture” để ghi hình ngoại tuyến và tải lên video/hình ảnh.
-
+- Trước khi bắt đầu cuộc họp Avatour, hãy lên kế hoạch lộ trình di chuyển trong cơ sở. Thực hiện một cuộc họp Avatour thử nghiệm với máy quay và kiểm tra xem tất cả các khu vực đều có tốc độ bit trên 1 Mbps. Thông tin này có thể xem trực tiếp trên màn hình máy quay, hoặc đối với người tham gia từ xa, hãy vào phần Cài đặt và kích hoạt tùy chọn “Hiển thị tốc độ bit”.
+- Nếu phát hiện một số khu vực có băng thông thấp hoặc không có, tốt nhất bạn nên chụp ảnh hoặc quay video. Những tài liệu này sau đó có thể được trình chiếu trong cuộc họp để người tham gia từ xa xem xét. Bạn có thể tham khảo hướng dẫn ở trên giải thích về tính năng “Quick Capture” để ghi hình và tải lên video/hình ảnh ngoại tuyến.
 - Nếu có người tham gia từ xa tham gia cuộc họp mà trước đây chưa từng sử dụng Avatour, hãy cung cấp cho họ một bản tóm tắt ngắn gọn về nền tảng này, các tính năng của nó (video trực tiếp 360 độ, tài nguyên, ảnh chụp nhanh, chú thích, tính năng Spotlight) và các công cụ hỗ trợ cuộc họp.
-
-- Bạn có thể bắt đầu bằng một giải pháp hội nghị video khác (ví dụ: Teams, Zoom, Google Meet), nhưng trước khi chuyển sang Avatour, hãy đóng hoàn toàn ứng dụng hội nghị video kia. Trong một số trường hợp, các ứng dụng khác này sẽ ưu tiên sử dụng micrô/loa/webcam của thiết bị, dẫn đến việc các thiết bị này bị vô hiệu hóa khi sử dụng Avatour. Ngoài ra, KHÔNG nên chạy Avatour VÀ một ứng dụng hội nghị video khác cùng lúc vì điều này sẽ làm giảm băng thông khả dụng.
-
+- Bạn có thể bắt đầu bằng một giải pháp hội nghị video khác (ví dụ: Teams, Zoom, Google Meet), nhưng trước khi chuyển sang Avatour, hãy đóng hoàn toàn ứng dụng hội nghị video kia. Trong một số trường hợp, các ứng dụng này sẽ ưu tiên sử dụng micrô/loa/webcam của thiết bị, dẫn đến việc chúng bị vô hiệu hóa khi sử dụng Avatour. Ngoài ra, KHÔNG nên chạy Avatour CÙNG LÚC với một ứng dụng hội nghị video khác vì điều này sẽ làm giảm băng thông khả dụng.
 - Nếu bạn dự định sử dụng camera 360° trong môi trường có nhiệt độ cao, nên sử dụng mô-đun làm mát (chỉ dành cho Pilot Pano). Điều này sẽ giúp giảm nguy cơ camera quá nhiệt và tự động tắt nguồn.
 
 ### 6.3 Khi vận hành camera tại hiện trường cho cuộc họp video trực tiếp 360°
 
-- Khi vận hành camera, hãy đảm bảo rằng bạn **đi chậm** và **thường xuyên dừng lại để đặt camera xuống chân máy**. Điều này giúp (1) cải thiện chất lượng video vì bạn tạo ra ít dữ liệu video hơn do không di chuyển máy ảnh một cách không cần thiết và (2) giảm thiểu thời gian gián đoạn video tiềm ẩn khi kết nối mạng của máy ảnh chuyển đổi giữa các điểm truy cập Wi-Fi (AP).
-
+- Khi vận hành camera, hãy đảm bảo rằng bạn **đi chậm** và **thường xuyên dừng lại để đặt camera xuống chân máy**. Điều này giúp (1) cải thiện chất lượng video vì bạn sẽ tạo ra ít dữ liệu video hơn do không di chuyển máy ảnh một cách không cần thiết và (2) giảm thiểu thời gian gián đoạn video tiềm ẩn khi kết nối mạng của máy ảnh chuyển đổi giữa các điểm truy cập Wi-Fi (AP).
 - Giữ camera trước mặt và cao hơn tầm mắt. Điều này giúp tất cả người tham gia từ xa có thể nhìn thấy phần lớn khu vực xung quanh bạn.
-
 - Trong trường hợp cần giữ camera ổn định, hãy sử dụng chân máy và điều chỉnh camera lên độ cao phù hợp, tốt nhất là ngang tầm mắt.
-
-- Luôn kết nối camera với mạng WiFi cục bộ khi có thể. Đối với các khu vực không có kết nối WiFi, hãy sử dụng điểm phát sóng được cung cấp hoặc của riêng bạn. Luôn tắt điểm phát sóng khi không sử dụng trong nhà, vì nếu không, camera 360° có thể kết nối với điểm phát sóng này – điều mà chúng ta không mong muốn trong nhà. Luôn đặt điểm phát sóng trong đường truyền trực tiếp với camera 360°, ví dụ: không nên để điểm phát sóng trong túi sau quần vì cơ thể bạn sẽ cản trở tín hiệu.
-
-- Khi tốc độ truyền dữ liệu của camera bắt đầu giảm xuống dưới 2 Mbps, hãy đi chậm lại hoặc dừng hẳn cho đến khi tín hiệu ổn định trở lại. Điều này thường xảy ra khi bạn chuyển từ điểm truy cập Wi-Fi này sang điểm truy cập khác. 
-
-- Nếu bạn biết kết nối và video sẽ bị gián đoạn khi di chuyển đến một vị trí cụ thể (Ví dụ: di chuyển từ khu vực sản xuất trong nhà sang khu vực ngoài trời), hãy thông báo trước cho những người tham gia từ xa.
-
-- Nếu cần trình chiếu nội dung có chi tiết cao hoặc chữ viết nhỏ, bạn có thể tiến lại rất gần với camera 360° và cũng có thể sử dụng điện thoại thông minh của chính mình hoặc của một người tham gia tại chỗ để tham gia cuộc họp và chia sẻ camera (mặt sau) của điện thoại đó.
-
-- Nếu có thể, chúng tôi khuyến nghị nên có thêm một người tại hiện trường để hỗ trợ việc chia sẻ camera điện thoại thông minh như đã mô tả ở trên, vì điều này thường rất hữu ích hoặc cần thiết.
-
+- Luôn kết nối camera với mạng WiFi cục bộ khi có thể. Đối với các khu vực không có kết nối WiFi, hãy sử dụng điểm phát sóng được cung cấp hoặc của riêng bạn. Luôn tắt điểm phát sóng khi không sử dụng trong nhà, vì nếu không, camera 360° có thể kết nối với điểm phát sóng này – điều mà chúng ta không mong muốn trong nhà. Luôn đặt điểm phát sóng trong đường thẳng trực tiếp với camera 360°, ví dụ: không nên để điểm phát sóng trong túi sau quần vì cơ thể bạn sẽ cản trở tín hiệu.
+- Khi tốc độ truyền dữ liệu của camera bắt đầu giảm xuống dưới 2 Mbps, hãy đi chậm lại hoặc dừng hẳn cho đến khi tín hiệu ổn định trở lại. Tình trạng này thường xảy ra khi bạn chuyển từ điểm truy cập Wi-Fi này sang điểm truy cập khác. 
+- Nếu bạn biết kết nối và chất lượng video sẽ bị gián đoạn khi di chuyển đến một vị trí cụ thể (Ví dụ: di chuyển từ khu vực sản xuất trong nhà sang khu vực ngoài trời), hãy thông báo trước cho những người tham gia từ xa.
+- Nếu cần trình chiếu nội dung có chi tiết cao hoặc chữ nhỏ, bạn có thể tiến lại rất gần với camera 360° và cũng có thể sử dụng điện thoại thông minh của chính mình hoặc của một người tham gia tại hiện trường để tham gia cuộc họp và chia sẻ camera (mặt sau) của điện thoại đó.
+- Nếu có thể, chúng tôi khuyến nghị nên có thêm một người tại hiện trường để hỗ trợ việc chia sẻ camera điện thoại thông minh như đã mô tả ở trên, vì điều này thường rất hữu ích và cần thiết.
 - Tốt nhất, người dùng điện thoại thông minh tại hiện trường nên tham gia cuộc họp (1) ở chế độ tại hiện trường và (2) trên mạng khác với mạng mà camera đang sử dụng để không chiếm dụng băng thông tải lên quan trọng của camera 360°.
-
 - Tất cả người tham gia tại hiện trường tham gia qua điện thoại thông minh nên được tắt tiếng, trừ khi đang phát biểu.
 
 ### 6.4 Khi vận hành camera tại hiện trường để quay nhanh (quay video 360° ngoại tuyến)
 
 - Các lời khuyên không liên quan đến kết nối ở trên nói chung cũng áp dụng cho việc quay ngoại tuyến (ví dụ: di chuyển chậm rãi)
-
 - Luôn sử dụng tai nghe Bluetooth ngoài.
-
 - Kiểm tra xem GPS có hoạt động không khi cần thiết.
-
 - Dự đoán những gì người xem muốn thấy, ví dụ: các chi tiết, hãy đưa camera 360° lại rất gần và chờ một lúc.
+- Đặt máy ảnh xuống và hướng về những thứ bạn muốn làm nổi bật. Nếu bạn đặt "Khóa hướng" thành "Không", bạn thậm chí có thể chỉ vào một vật thể nào đó bằng camera 360° (ví dụ: sử dụng ống kính phía trước).  
+- Nếu bạn quay phim để tạo báo cáo do AI sinh ra, hãy xem phần tiếp theo.
 
-- Đặt máy quay xuống và hướng về những vật thể bạn muốn làm nổi bật. Nếu bạn đặt "Khóa hướng" thành "Không", bạn thậm chí có thể dùng camera 360° để chỉ vào một vật thể (ví dụ: sử dụng ống kính phía trước).  
+### 6.5 Cách đạt được kết quả tốt nhất từ các báo cáo AI {#ai-best-practice}
 
-- Nếu bạn đang quay để tạo báo cáo do AI sinh ra và cũng sử dụng lệnh giọng nói, hãy nói to và rõ ràng. Để giúp AI xác định vị trí, số đo, các vấn đề và điền vào các mẫu kiểm tra của bạn, hãy đề cập rõ ràng đến những thông tin đó và sử dụng cùng thuật ngữ như trong mẫu của bạn.
+Hãy luôn hướng đến mục tiêu cuối cùng: báo cáo của bạn. Hãy coi quá trình đi kiểm tra của bạn như một lời nhắc được tạo thành từ âm thanh và video – càng rõ ràng và có cấu trúc tốt, AI càng có thể tạo ra **báo cáo tài sản** (tóm tắt điều hành, tóm tắt theo vị trí, ghi chú, chủ đề, bản ghi âm) và, nếu bạn sử dụng mẫu kiểm tra, **báo cáo không gian làm việc** của bạn càng tốt.
+
+**Trước khi thực hiện quá trình đi kiểm tra**
+
+- Luôn sử dụng thiết bị âm thanh Bluetooth bên ngoài – tín hiệu âm thanh rõ ràng là yếu tố quan trọng đối với quá trình xử lý của AI.
+- Lập kế hoạch lộ trình bạn muốn đi.
+- Nếu bạn muốn có báo cáo không gian làm việc, hãy tải lên **mẫu kiểm tra** của bạn (trong phần Tài khoản) và chọn nó làm **Mẫu báo cáo** trong cài đặt Không gian làm việc. Hãy làm quen với các phần và câu hỏi trong đó.
+
+**Trong quá trình đi kiểm tra**
+
+- Nêu thông tin chung (ví dụ: tên địa điểm, diện tích địa điểm, ngày kiểm tra) ngay từ đầu quá trình đi kiểm tra.
+- Đặt tên cho từng khu vực tại công trường (ví dụ: phòng, khu vực, tầng) khi bạn bước vào và nói rõ khi rời khỏi. Thăm từng khu vực lần lượt. Nếu bạn quay lại một khu vực sau đó, hãy nói rằng bạn đã quay lại khu vực đó – nếu không, AI có thể gán các nhận xét của bạn vào khu vực sai.
+- Bình luận về các vật thể khi bạn đang ở đúng khu vực và khi chúng nằm trong tầm nhìn, để các bình luận của bạn được gắn với thời điểm chính xác trên dòng thời gian – và, nếu AI có thể phát hiện vật thể, thậm chí tại vị trí chính xác trong video.
+- Mô tả các vấn đề và hành động cần thực hiện một cách rõ ràng. Trí tuệ nhân tạo (AI) sẽ phát hiện các đề cập này và tạo ra **Ghi chú do AI tạo ra (Bằng chứng lời nói ngầm)** từ đó.
+- Nêu tên đối tượng cụ thể mà bạn đang bình luận khi nó đang hiển thị trên màn hình – AI sẽ sử dụng thông tin này để định vị ghi chú tại đối tượng đó trong video.
+- Để đảm bảo ghi chú được tạo tại một điểm cụ thể, hãy sử dụng lệnh thoại (“tạo ghi chú”, “ghi chú” hoặc “chèn ghi chú”) để tạo **Ghi chú bằng lệnh thoại**.
+- Nếu bạn sử dụng mẫu kiểm tra, hãy tham khảo các phần và câu hỏi trong đó và sử dụng cùng thuật ngữ, để AI có thể khớp các nhận xét của bạn với chúng.
+- Không thể đo lường trực tiếp từ video: hãy đo bằng thiết bị phù hợp và đọc to các giá trị, bao gồm cả đơn vị.
+- Nói to và rõ ràng, tạm dừng ngắn giữa các mục và tránh nói chuyện riêng – mọi lời nói đều được ghi lại trong bản chép lời.
+
+**Sau khi hoàn tất quá trình kiểm tra**
+
+- Khi tải lên từ Thư viện, hãy chọn **Tóm tắt bằng AI** và **Nâng cao chất lượng giọng nói**.
+- Phê duyệt các Ghi chú do AI tạo ra trong **Bảng điều khiển Không gian làm việc**, sau đó sắp xếp và hoàn thiện chúng cùng với các Ghi chú bằng Lệnh Giọng nói của bạn.
+- Kiểm tra các bản tóm tắt và báo cáo không gian làm việc, đồng thời chỉnh sửa nếu cần. Các kết quả do AI tạo ra chỉ là bản nháp để bạn xem xét.
+
+Bạn càng hỗ trợ AI nhiều trong quá trình hướng dẫn, báo cáo cuối cùng của bạn sẽ càng ít cần chỉnh sửa.
 
 
-> Lưu ý: Hầu hết các tính năng của Avatour cũng có sẵn cho video 2D.
+
