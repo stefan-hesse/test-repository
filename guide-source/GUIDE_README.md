@@ -118,6 +118,11 @@ Every time you push a change to the English source file, the build script automa
 
 **Cost:** The Avatour account is on **DeepL API Pro** — no volume restrictions, pay-as-you-go at €22 per 1,000,000 characters (price as shown in the DeepL account at the time of writing — verify on deepl.com). DeepL bills the source characters sent for each target language. The English guide is roughly 50,000 characters, so a full re-translation of all nine target languages is very approximately 450,000 characters (about €10). Normal edits only send the changed sections and cost a fraction of that.
 
+**What a change costs.** The unit of translation is the whole `##` section: a change anywhere inside a `##` section re-translates that complete section in all nine languages, even if you only changed one word or only the formatting (for example removing blank lines between bullets). In the guide as of September 2026 the seven `##` sections range from about 700 to 14,400 characters, which is roughly €0.15 to €2.85 per section for all nine languages at €22 per million characters (check the current section sizes and price before relying on these figures). So:
+- Do all edits to one `##` section together and commit once. A formatting tidy-up in a second commit translates the same section again.
+- Several commits on the same day that touch the same section pay for that section each time.
+- A hand correction in a translated Markdown file is overwritten as soon as the English text of that section changes and the section is translated again.
+
 **If translation is skipped:** The build log will show `[TRANSLATE] 0 section(s) changed` — this is normal if your push only changed `build.py` or other non-content files. The HTML is still rebuilt correctly.
 
 **DeepL API key:** Stored as a GitHub Actions secret named `DEEPL_API_KEY`. Managed at deepl.com under the Avatour company account.
@@ -147,6 +152,8 @@ Every time you push a change to the English source file, the build script automa
 - **Actions → Test DeepL glossary → Run workflow** runs these tests and then a live check against the real DeepL API (a few cents at most; it creates the real glossaries and changes nothing in the repository). Run it after every change to the translation code or the glossary. A green run means both passed; the run summary shows a table per language.
 - First live run (15 November 2026): green; the glossary was accepted for IT, ES, FR, DE, PT, VI, ZH and KO (PT-BR and ZH-HANS work with the `pt` and `zh` glossaries), Thai reported as "no glossary possible", and the brand-name check found no problems in the existing language files (the Korean file had been corrected by hand that day).
 - **What the live test does not prove:** the short test sentences did not trigger the original Korean problem (DeepL kept "Avatour" in them even without a glossary), so the protective effect of the glossary rests on how DeepL glossaries work and on the brand-name check as a safety net, not on a live demonstration.
+
+**First use on real text (November 2026).** After English edits in sections 1 and 6, the build translated both sections into all nine languages with the glossaries. The run was reported as successful and the Korean page showed "Avatour" in Latin letters in the title, the headings, the sidebar and the body text. The hand corrections that had been made in `KO.md` inside those two sections were replaced by the new translation, as expected (see "What a change costs").
 
 **Not covered yet:** agreeing one translation per language for role terms such as Host (Chinese currently uses both 主机 and 主持人 and Vietnamese both "chủ trì" and "Chủ nhà" for the same role — to be confirmed by a native speaker). Once decided, they go into the CSV as new rows.
 
@@ -301,7 +308,7 @@ Rules for anchor IDs: lowercase only, hyphens instead of spaces, no special char
 
 ---
 
-## ⚠️ The three rules that matter most
+## ⚠️ The rules that matter most
 
 ### 1. Always put a space after `#` in headings
 
@@ -370,6 +377,28 @@ The pipeline uses the Python `markdown` library, which requires exactly **4 spac
 ```
 
 No blank lines are needed between a parent item and its children — the 4-space indent is sufficient.
+
+### 5. Bullet lists: use `-`, keep them tight, leave a blank line before the first bullet
+
+- **Use `-` for bullets**, not `*` or `+`. `-` is the style used throughout the guide and in all translations so far.
+- **No blank lines between the bullets of one list** (a "tight" list). Blank lines between bullets make a "loose" list in which every item becomes a paragraph with extra spacing. The guide uses tight lists; section 6 was brought in line in November 2026.
+- **Leave a blank line before the first bullet** (after a paragraph, a heading or a bold label such as `**Before the walkthrough**`) and after the last bullet. The Python `markdown` library the build uses does not start a list directly after a paragraph line, so without that blank line the bullets can end up inside the paragraph. Check the MacDown preview if in doubt.
+
+✅ Correct:
+```markdown
+**Before the walkthrough**
+
+- Always use an external Bluetooth audio device.
+- Plan the route you want to walk.
+```
+❌ Wrong — `*` bullets and blank lines between the bullets:
+```markdown
+**Before the walkthrough**
+
+* Always use an external Bluetooth audio device.
+
+* Plan the route you want to walk.
+```
 
 ---
 
@@ -559,6 +588,12 @@ An earlier version of `build.py` contained a function called `normalise_list_ind
 The `sane_lists` extension was active in the `markdown` library configuration. It enforces stricter list parsing rules and required blank lines between a parent list item and its children to recognise nesting correctly. This conflicted with standard Markdown behaviour and with MacDown's rendering.
 
 **Fix:** `sane_lists` was removed from the extensions list. Nested lists now work without blank lines between levels, consistent with MacDown and standard Markdown.
+
+---
+
+## Ideas considered but not built
+
+**Search field in the user guide (November 2026).** A search box in the embedded guide was designed, built and tested in a simulated browser (50 automated tests), but never deployed or committed, because an AI help assistant is being developed instead. The approach, if it is ever wanted again: a client-side search of the headings and text of the current language page, pinned at the top right inside the iframe (the embedded page is built for a fixed-height frame, so fixed elements stay visible while the guide scrolls inside it), with no Webflow changes needed. A search box in the Webflow button row was discussed as an alternative; it would need the box and an extended `<head>` script on every Webflow guide page, and a message between the Webflow page and the frame because the frame cannot be read from the Webflow page.
 
 ---
 
