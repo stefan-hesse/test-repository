@@ -10,7 +10,8 @@ What it does
   2. Creates the DeepL glossaries exactly as the build does (first time) and runs the same
      step again (must reuse them, not create new ones).
   3. Translates two short test texts into every language, with and without the glossary,
-     and checks that the brand name 'Avatour' is kept wherever a glossary is in use.
+     and checks that every protected term of the CSV (the brand name 'Avatour' and the app names
+     'Avatour Camera Control App' and 'Avatour 360° Camera App') is kept wherever a glossary is in use.
   4. Runs the brand-name check on the existing language files.
 Cost: a few thousand characters in total (a few cents at most).
 Exit code 0 = everything as expected, 1 = something needs attention.
@@ -21,8 +22,18 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.dont_write_bytecode = True
 import build
 
-TEXTS = ["Avatour User Types", "Avatour hosts the meeting. Join an Avatour meeting from any browser."]
-BRAND = "Avatour"
+TEXTS = [
+    "Avatour User Types",
+    "Avatour hosts the meeting. Join an Avatour meeting from any browser.",
+    "Open the Avatour 360° Camera App on the camera and the Avatour Camera Control App on your phone to start a Quick Capture.",
+    "Download the Avatour Camera Control App from the app store.",
+]
+
+
+def terms_ok(text, terms):
+    """Returns (number of terms kept as often as in English, list of terms that are not)."""
+    missing = [t for t in terms if text.count(t) < sum(x.count(t) for x in TEXTS)]
+    return len(terms) - len(missing), missing
 
 
 def capture(fn, *args):
@@ -42,7 +53,6 @@ def main():
         print("DEEPL_API_KEY is not set - cannot run the live check.")
         return 1
     problems, rows = [], []
-    expected_brand = sum(t.count(BRAND) for t in TEXTS)
 
     print("\n== 1. Glossary file ==")
     try:
@@ -81,23 +91,25 @@ def main():
             problems.append(f"{c.upper()}: plain translation failed ({e})")
             rows.append((c, "error", "-", "FAIL"))
             continue
-        kept_plain = plain.count(BRAND)
+        terms = build.protected_terms(targets, c)
+        n_terms = len(terms)
+        kept_plain, _ = terms_ok(plain, terms)
         if c in ids:
             try:
                 with_g = translate_all(code, api_key, ids[c])
             except Exception as e:
                 problems.append(f"{c.upper()}: translation with glossary failed ({e})")
-                rows.append((c, f"{kept_plain}/{expected_brand}", "error", "FAIL"))
+                rows.append((c, f"{kept_plain}/{n_terms}", "error", "FAIL"))
                 continue
-            kept_g = with_g.count(BRAND)
-            ok = kept_g == expected_brand
+            kept_g, missing = terms_ok(with_g, terms)
+            ok = not missing
             if not ok:
-                problems.append(f"{c.upper()}: with glossary {BRAND} appears {kept_g}x instead of {expected_brand}x: {with_g}")
-            rows.append((c, f"{kept_plain}/{expected_brand}", f"{kept_g}/{expected_brand}", "OK" if ok else "FAIL"))
+                problems.append(f"{c.upper()}: with glossary these protected terms were changed or lost: {', '.join(missing)} -> {with_g}")
+            rows.append((c, f"{kept_plain}/{n_terms}", f"{kept_g}/{n_terms}", "OK" if ok else "FAIL"))
             print(f"  {c.upper():3} without glossary: {plain}\n      with glossary:    {with_g}")
         else:
             reason = "no glossary possible" if c in build.GLOSSARY_UNSUPPORTED else "no glossary"
-            rows.append((c, f"{kept_plain}/{expected_brand}", reason, "info"))
+            rows.append((c, f"{kept_plain}/{n_terms}", reason, "info"))
             print(f"  {c.upper():3} ({reason}): {plain}")
 
     print("\n== 4. Brand-name check of the existing language files ==")
@@ -106,7 +118,7 @@ def main():
     qa_warnings = [l for l in qa.splitlines() if l.startswith("::warning::")]
 
     print("\n== Result ==")
-    print(f"  {'lang':5}{'Avatour kept (no glossary)':28}{'Avatour kept (glossary)':26}status")
+    print(f"  {'lang':5}{'terms kept (no glossary)':28}{'terms kept (glossary)':26}status")
     for c, a, b, st in rows:
         print(f"  {c.upper():5}{a:28}{b:26}{st}")
     if qa_warnings:
@@ -115,7 +127,7 @@ def main():
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary:
         with open(summary, "a", encoding="utf-8") as f:
-            f.write("### DeepL glossary live check\n\n| language | Avatour kept without glossary | with glossary | status |\n|---|---|---|---|\n")
+            f.write("### DeepL glossary live check\n\n| language | protected terms kept without glossary | with glossary | status |\n|---|---|---|---|\n")
             for c, a, b, st in rows:
                 f.write(f"| {c.upper()} | {a} | {b} | {st} |\n")
             f.write(f"\nBrand-name check of existing files: {'**' + str(len(qa_warnings)) + ' file(s) with problems**' if qa_warnings else 'no problems'}\n")
@@ -124,7 +136,7 @@ def main():
         for p in problems:
             print(f"   - {p}")
         return 1
-    print("\n  RESULT: PASS - glossaries are accepted by DeepL and the brand name is kept.")
+    print("\n  RESULT: PASS - glossaries are accepted by DeepL and all protected terms (brand and app names) are kept.")
     return 0
 
 

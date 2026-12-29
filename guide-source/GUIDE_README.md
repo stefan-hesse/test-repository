@@ -53,7 +53,7 @@ test-repository/
     Avatour User and Best Practices Guide - EN-prev.md ← Auto-generated snapshot for change detection — do not edit
     GUIDE_README.md                 ← This document
     build.py                        ← Build script — do not edit unless needed
-    deepl-glossary.csv              ← Terms DeepL must keep or translate in a fixed way (e.g. the brand name Avatour) — this one you may edit
+    deepl-glossary.csv              ← Terms DeepL must keep or translate in a fixed way (the brand name Avatour and the two app names) — this one you may edit
     deepl_glossary_check.py         ← Live check of the glossary against DeepL (started from GitHub Actions)
     tests/
       test_deepl_glossary.py        ← Automated tests for the glossary and the brand-name check
@@ -133,25 +133,35 @@ Every time you push a change to the English source file, the build script automa
 
 **The problem it solves.** Headings are sent to DeepL as short separate texts. Without context DeepL sometimes writes the brand name in the target script, for example "아바투어" instead of "Avatour" in Korean (found on 15 November 2026 in 7 places of the Korean guide, in headings, body text and an image caption). It was inconsistent: the same name stayed "Avatour" in most places.
 
+**Terms in the glossary now** (all ten language columns hold the same text as the English term, i.e. "keep exactly as is"):
+
+| English term | Where it is used |
+|---|---|
+| `Avatour` | Brand name, everywhere |
+| `Avatour Camera Control App` | The iOS/Android phone app (section 5.4 and other sections) |
+| `Avatour 360° Camera App` | The app on the Pano X V2 camera |
+
+Added on 29 December 2026: the two app names. A different spelling in the English guide (for example "Avatour Camera App" or "Camera Control App" without "Avatour") is **not** in the glossary and **not** covered by the brand-name check, which counts the exact written form. If you rename an app in the English guide, add or change the row in the CSV as well.
+
 **How it works now**
-- The terms live in `guide-source/deepl-glossary.csv`. The first column is `en`, then one column per language code (`it, es, fr, de, pt, vi, zh, ko, th`). A cell holds the agreed translation. **The same word as in English means "keep as is"** (that is how `Avatour` is set up). An empty cell means no rule for that language.
+- The terms live in `guide-source/deepl-glossary.csv`. The first column is `en`, then one column per language code (`it, es, fr, de, pt, vi, zh, ko, th`). A cell holds the agreed translation. **The same word as in English means "keep as is"** (that is how `Avatour` and the two app names are set up). An empty cell means no rule for that language.
 - Whenever the build translates something, it makes sure DeepL has an up-to-date glossary for each language (named `avatour-guide-xx-<fingerprint>`) and uses it for the translation. If the CSV changes, a new glossary is created automatically and the outdated one is removed. Only glossaries with this name pattern are ever touched.
-- **Thai** is the exception: DeepL does not offer glossaries for Thai (DeepL API documentation, November 2026), so Thai is translated without one. The brand-name check below still covers Thai.
+- **Thai** is the exception: DeepL does not offer glossaries for Thai (DeepL API documentation: glossaries work "with the exception of Thai"; checked again on 29 December 2026), so Thai is translated without one. The Thai column in the CSV is therefore not sent to DeepL. It is still used by the brand-name check below, which covers Thai for all three terms. If the check reports a translated app name in the Thai file, correct it by hand in `TH.md` (as was done for Korean).
 - The build never fails because of the glossary. If DeepL rejects a glossary or the API has a problem, the text is translated without it and a yellow warning appears on the Actions run. DeepL calls are also retried automatically on temporary errors.
 
 **Adding or changing a term**
-1. Edit `deepl-glossary.csv` (plain text, UTF-8; a text editor is safest). One row per English term, no term twice, no tabs or line breaks inside a cell, at most 1024 bytes per cell. Example row: `Avatour,Avatour,Avatour,...` (one cell per language column).
+1. Edit `deepl-glossary.csv` (plain text, UTF-8; a text editor is safest). One row per English term, no term twice, no tabs or line breaks inside a cell, at most 1024 bytes per cell. Example row: `Avatour Camera Control App,Avatour Camera Control App,...` (the term, then one cell per language column — ten cells with the same text for a term that must stay in English). A term that contains a comma needs quotes around the cell.
 2. Commit and push. The glossary is updated at the next translation.
 3. **It only affects text translated from now on.** Existing translations stay as they are. To apply a new or changed term to existing text in a language, that language has to be translated again, with the same two-push procedure as when adding a language (only that language active, `EN-prev.md` deleted in the same commit as the `build.py` change).
 4. Run **Actions → Test DeepL glossary → Run workflow** and check the result (see below).
 
-**Brand-name check (automatic).** At every build, the log shows "Step 1b: Brand-name check". For each language and each protected term (term with the same translation as English) it compares, section by section, how often the term appears in English and in the translation. A **yellow warning on the Actions run** means a translation has fewer occurrences than English, so something was transliterated or dropped. Warnings never fail the build. To fix one, correct the translated Markdown file by hand (it is reused as long as the English text of that section does not change) or translate that language again.
+**Brand-name check (automatic).** At every build, the log shows "Step 1b: Brand-name check". For each language and each protected term (term with the same translation as English: `Avatour` and the two app names) it compares, section by section, how often the term appears in English and in the translation. Each term is counted separately, so a translated app name is reported even when the word "Avatour" itself survived (for example German "Avatour-Kamera-Steuerungs-App"). A **yellow warning on the Actions run** means a translation has fewer occurrences than English, so something was transliterated or dropped. Warnings never fail the build. To fix one, correct the translated Markdown file by hand (it is reused as long as the English text of that section does not change) or translate that language again.
 
 **Tests**
-- 39 automated tests (`guide-source/tests/`) check the glossary logic against a simulated DeepL, so they cost nothing.
-- **Actions → Test DeepL glossary → Run workflow** runs these tests and then a live check against the real DeepL API (a few cents at most; it creates the real glossaries and changes nothing in the repository). Run it after every change to the translation code or the glossary. A green run means both passed; the run summary shows a table per language.
+- 48 automated tests (`guide-source/tests/`) check the glossary logic against a simulated DeepL, so they cost nothing. Since 29 December 2026 they also read the real `deepl-glossary.csv` and fail if a language column or one of the three protected terms is missing, and they check that a translated app name is reported by the brand-name check.
+- **Actions → Test DeepL glossary → Run workflow** runs these tests and then a live check against the real DeepL API (a few cents at most; it creates the real glossaries and changes nothing in the repository). Run it after every change to the translation code or the glossary. A green run means both passed; the run summary shows a table per language with how many of the three protected terms were kept (for example `3/3`). Since 29 December 2026 the live test sentences contain both app names.
 - First live run (15 November 2026): green; the glossary was accepted for IT, ES, FR, DE, PT, VI, ZH and KO (PT-BR and ZH-HANS work with the `pt` and `zh` glossaries), Thai reported as "no glossary possible", and the brand-name check found no problems in the existing language files (the Korean file had been corrected by hand that day).
-- **What the live test does not prove:** the short test sentences did not trigger the original Korean problem (DeepL kept "Avatour" in them even without a glossary), so the protective effect of the glossary rests on how DeepL glossaries work and on the brand-name check as a safety net, not on a live demonstration.
+- **What the live test does not prove** (also true for the app names): the short test sentences did not trigger the original Korean problem (DeepL kept "Avatour" in them even without a glossary), so the protective effect of the glossary rests on how DeepL glossaries work and on the brand-name check as a safety net, not on a live demonstration.
 
 **First use on real text (November 2026).** After English edits in sections 1 and 6, the build translated both sections into all nine languages with the glossaries. The run was reported as successful and the Korean page showed "Avatour" in Latin letters in the title, the headings, the sidebar and the body text. The hand corrections that had been made in `KO.md` inside those two sections were replaced by the new translation, as expected (see "What a change costs").
 
@@ -189,7 +199,7 @@ Used for Thai, Vietnamese, Chinese and Korean. Takes two pushes so that DeepL on
 1. **Check DeepL support** and the target-language code in the DeepL API documentation (for example `KO` for Korean; Chinese has two variants, `ZH-HANS` Simplified and `ZH-HANT` Traditional).
 2. **Edit `build.py`:**
     - Add the language to the two dictionaries `DEEPL_TARGET_CODES` and `LANGUAGE_NAMES` (just above `run_auto_translate()`)
-    - Add a column for the language to `deepl-glossary.csv` (the same word as in English for `Avatour`), unless DeepL has no glossaries for it (Thai has none; check the list of glossary languages in the DeepL API documentation)
+    - Add a column for the language to `deepl-glossary.csv` (the same text as in English in every row: `Avatour` and the two app names), unless DeepL has no glossaries for it (Thai has none; check the list of glossary languages in the DeepL API documentation)
     - Add an entry to the `LANGUAGES` list (`code`, `suffix`, `source`, `webflow`, `title`)
     - If the script is not Latin-based, add a Google Font that covers it to the `@import` line and to every `font-family` stack (done so far: Sarabun for Thai, Noto Sans SC for Chinese, Noto Sans KR for Korean). Vietnamese renders correctly with the existing Roboto stack.
 3. **Push 1 — translate only the new language** (one single commit):

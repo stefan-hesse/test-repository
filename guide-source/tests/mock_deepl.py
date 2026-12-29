@@ -4,9 +4,15 @@ It follows the DeepL API documentation (November 2026):
   GET/POST /v3/glossaries, GET/DELETE /v3/glossaries/{id}, POST /v2/translate.
 It also reproduces the real-world problem this project is protecting against:
 Korean text translated WITHOUT a glossary has "Avatour" turned into "아바투어".
+German text translated WITHOUT a glossary has the two app names translated into compound words
+while "Avatour" itself survives (the kind of damage the brand-name check alone would not see).
 """
 import json, threading, uuid, urllib.parse
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+
+# What the fake DeepL does to the app names in German when no glossary protects them.
+APP_NAME_DAMAGE = {"Avatour Camera Control App": "Avatour-Kamera-Steuerungs-App",
+                   "Avatour 360° Camera App": "Avatour-360°-Kamera-App"}
 
 # Glossary languages DeepL documents (Thai is NOT among them).
 GLOSSARY_LANGS = set("ar bg cs da de el en es et fi fr he hu id it ja ko lt lv nb nl pl pt ro ru sk sl sv tr uk vi zh".split())
@@ -149,4 +155,8 @@ class MockDeepL:
         out = text
         if root == "ko" and "Avatour" not in kept:      # the real-world problem
             out = out.replace("Avatour", "아바투어")
+        if root == "de":
+            for name, damaged in APP_NAME_DAMAGE.items():
+                if name not in kept:
+                    out = out.replace(name, damaged)
         return h._send(200, {"translations": [{"detected_source_language": "EN", "text": out}]})

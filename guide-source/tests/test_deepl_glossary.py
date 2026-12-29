@@ -120,6 +120,26 @@ class TestGlossaryFile(unittest.TestCase):
         self.assertTrue(a.startswith("avatour-guide-ko-"))
 
 
+class TestRealGlossaryFile(unittest.TestCase):
+    """Checks the glossary file that is really in the repository (guide-source/deepl-glossary.csv)."""
+    PROTECTED = ["Avatour", "Avatour Camera Control App", "Avatour 360° Camera App"]
+
+    @classmethod
+    def setUpClass(cls):
+        cls.targets = build.read_glossary_file(os.path.join(HERE, '..', 'deepl-glossary.csv'))
+
+    def test_file_is_valid_and_has_a_column_for_every_language_of_the_build(self):
+        self.assertIsNotNone(self.targets)
+        self.assertEqual(set(self.targets), set(build.DEEPL_TARGET_CODES))
+
+    def test_brand_and_app_names_are_protected_in_every_language_including_thai(self):
+        for code in build.DEEPL_TARGET_CODES:
+            self.assertEqual(build.protected_terms(self.targets, code), self.PROTECTED, code)
+
+    def test_every_language_has_the_same_number_of_rows(self):
+        self.assertEqual(len({len(v) for v in self.targets.values()}), 1)
+
+
 class TestHttpAndTranslate(BaseCase):
     def test_retries_server_errors_then_succeeds(self):
         self.server.fail("POST", "/v2/translate", 500, times=2)
@@ -265,6 +285,27 @@ class TestQA(unittest.TestCase):
         bad = EN_GUIDE.replace("Welcome to Avatour. Avatour helps", "Welcome to X. Avatour helps")
         self.assertEqual(len(build.qa_check_language(EN_GUIDE, bad, ["Avatour"])), 1)
 
+    APPS = ["Avatour", "Avatour Camera Control App", "Avatour 360° Camera App"]
+    EN_APPS = EN_GUIDE + "\n## 4. Apps {#apps}\n\nUse the Avatour Camera Control App on your phone and the Avatour 360° Camera App on the camera.\n"
+
+    def test_app_names_ok_when_kept(self):
+        self.assertEqual(build.qa_check_language(self.EN_APPS, self.EN_APPS.replace("Welcome", "Willkommen"), self.APPS), [])
+
+    def test_a_translated_app_name_is_flagged_even_though_the_brand_name_survives(self):
+        bad = self.EN_APPS.replace("Avatour Camera Control App", "Avatour-Kamera-Steuerungs-App")
+        issues = build.qa_check_language(self.EN_APPS, bad, self.APPS)
+        self.assertEqual(len(issues), 1)
+        self.assertIn("'Avatour Camera Control App'", issues[0])
+        self.assertIn("4. Apps", issues[0])
+
+    def test_both_app_names_flagged_separately(self):
+        bad = self.EN_APPS.replace("Avatour Camera Control App", "X1").replace("Avatour 360° Camera App", "X2")
+        issues = build.qa_check_language(self.EN_APPS, bad, self.APPS)
+        text = "\n".join(issues)
+        self.assertIn("'Avatour Camera Control App'", text)
+        self.assertIn("'Avatour 360° Camera App'", text)
+        self.assertEqual(len(issues), 3)      # the brand name is flagged too: its only occurrences there were inside the app names
+
     def test_different_section_structure_falls_back_to_totals(self):
         bad = EN_GUIDE.replace("## 3. Other {#other}", "").replace("Avatour", "XXX", 2)
         issues = build.qa_check_language(EN_GUIDE, bad, ["Avatour"])
@@ -370,6 +411,73 @@ class TestEndToEnd(BaseCase):
         for name in ("avatour-guide.html", "avatour-guide-embed.html", "avatour-guide-print.html",
                      "avatour-guide-ko.html", "avatour-guide-embed-ko.html", "avatour-guide-print-th.html"):
             self.assertTrue(os.path.exists(os.path.join("dist", name)), name)
+
+
+class TestAppNamesEndToEnd(BaseCase):
+    """The two app names must survive translation exactly like the brand name (German is where the
+    fake DeepL damages them when no glossary is used; Thai has no glossary at all)."""
+    APPS = ["Avatour Camera Control App", "Avatour 360° Camera App"]
+    EN = EN_GUIDE + ("\n## 4. Apps {#apps}\n\nUse the Avatour Camera Control App on your phone "
+                     "and the Avatour 360° Camera App on the camera.\n")
+    CSV = ("en,it,de,ko,th\nAvatour,Avatour,Avatour,Avatour,Avatour\n"
+           "Avatour Camera Control App,Avatour Camera Control App,Avatour Camera Control App,Avatour Camera Control App,Avatour Camera Control App\n"
+           "Avatour 360° Camera App,Avatour 360° Camera App,Avatour 360° Camera App,Avatour 360° Camera App,Avatour 360° Camera App\n")
+
+    def setUp(self):
+        super().setUp()
+        self.tmp = tempfile.mkdtemp()
+        self.addCleanup(shutil.rmtree, self.tmp)
+        self.cwd = os.getcwd()
+        os.chdir(self.tmp)
+        self.addCleanup(os.chdir, self.cwd)
+        os.makedirs("guide-source")
+        langs = [lang("en", self.tmp)] + [lang(c, self.tmp) for c in ("de", "ko", "th")]
+        for p in (mock.patch.object(build, 'LANGUAGES', langs),
+                  mock.patch.dict(os.environ, {"DEEPL_API_KEY": "test-key"}),
+                  mock.patch.object(build, 'GLOSSARY_FILE', "guide-source/deepl-glossary.csv")):
+            p.start()
+            self.addCleanup(p.stop)
+        self.write("guide-source/Avatour User and Best Practices Guide.md", self.EN)
+        self.write("guide-source/deepl-glossary.csv", self.CSV)
+
+    def write(self, path, text):
+        with open(path, 'w', encoding='utf-8') as f:
+            f.write(text)
+
+    def read(self, path):
+        with open(path, encoding='utf-8') as f:
+            return f.read()
+
+    def test_with_glossary_both_app_names_stay_in_english(self):
+        capture(build.run_auto_translate)
+        de = self.read("guide-source/Guide - DE.md")
+        for name in self.APPS:
+            self.assertIn(name, de)
+        self.assertNotIn("Steuerungs", de)
+        self.assertNotIn("Kamera-App", de)
+        sent = [p["params"]["dictionaries"][0]["entries"] for p in self.server.calls("POST", "/v3/glossaries")
+                if p["params"]["dictionaries"][0]["target_lang"] == "de"][0]
+        self.assertIn("Avatour Camera Control App\tAvatour Camera Control App", sent)
+        self.assertIn("Avatour 360° Camera App\tAvatour 360° Camera App", sent)
+        _, qa = capture(build.run_glossary_qa)
+        self.assertNotIn("::warning::", qa)
+        self.assertIn("[QA] DE: protected terms (Avatour, Avatour Camera Control App, Avatour 360° Camera App) OK", qa)
+
+    def test_without_glossary_the_damage_is_reported_for_the_app_name_not_the_brand(self):
+        self.server.reject_glossary_langs = {"de"}
+        capture(build.run_auto_translate)
+        self.assertIn("Avatour-Kamera-Steuerungs-App", self.read("guide-source/Guide - DE.md"))
+        _, qa = capture(build.run_glossary_qa)
+        self.assertIn("::warning::[DE]", qa)
+        self.assertIn("'Avatour Camera Control App' appears 1x in English but only 0x", qa)
+        self.assertIn("'Avatour 360° Camera App' appears 1x in English but only 0x", qa)
+        self.assertNotIn("'Avatour' appears", qa)
+
+    def test_thai_has_no_glossary_but_a_translated_app_name_is_still_reported(self):
+        self.write("guide-source/Guide - TH.md", self.EN.replace("Avatour 360° Camera App", "แอปกล้อง 360°"))
+        _, qa = capture(build.run_glossary_qa)
+        self.assertIn("::warning::[TH]", qa)
+        self.assertIn("'Avatour 360° Camera App' appears 1x in English but only 0x", qa)
 
 
 if __name__ == "__main__":
