@@ -351,11 +351,12 @@ body.print-mode .guide-article table { page-break-inside: avoid; }
 <a href="#onsite-how-to-use-the-avatour-turnkey-kit">5. Vor Ort – So verwenden Sie das Avatour-Komplettpaket</a>
 <a href="#51-erste-schritte" class="sub">5.1 Erste Schritte</a>
 <a href="#52-nützliche-tipps" class="sub">5.2 Nützliche Tipps</a>
-<a href="#53-avatour-kamera-app" class="sub">5.3 Avatour-Kamera-App</a>
+<a href="#avatour-360-camera-app" class="sub">5.3 Avatour 360° Camera App</a>
+<a href="#avatour-camera-control-app" class="sub">5.4 Avatour Camera Control App (iOS und Android)</a>
 <a href="#best-practice-advice">6. Empfehlungen zu bewährten Vorgehensweisen</a>
 <a href="#61-erste-informelle-nutzung-und-einarbeitung" class="sub">6.1 Erste (informelle) Nutzung und Einarbeitung</a>
 <a href="#62-vor-einem-360-video-live-meeting" class="sub">6.2 Vor einem 360°-Video-Live-Meeting</a>
-<a href="#63-einsatz-der-kamera-vor-ort-für-ein-360-video-live-meeting" class="sub">6.3 Einsatz der Kamera vor Ort für ein 360°-Video-Live-Meeting</a>
+<a href="#63-betrieb-der-kamera-vor-ort-für-ein-360-video-live-meeting" class="sub">6.3 Betrieb der Kamera vor Ort für ein 360°-Video-Live-Meeting</a>
 <a href="#64-bei-der-bedienung-der-kamera-vor-ort-für-schnellaufnahmen-offline-360-videoaufzeichnung" class="sub">6.4 Bei der Bedienung der Kamera vor Ort für Schnellaufnahmen (Offline-360°-Videoaufzeichnung)</a>
 <a href="#ai-best-practice" class="sub">6.5 Optimale Ergebnisse mit KI-Berichten erzielen</a>
 <div class="sidenav-section">Reference</div>
@@ -413,9 +414,9 @@ Werfen Sie insbesondere einen Blick auf die <a href="https://avatour.com/feature
 <h3 id="22-registrierte-benutzer">2.2 Registrierte Benutzer</h3>
 <p>Registrierte Benutzer verfügen über ein Avatour-Konto. Konten werden auf eine der folgenden Weisen angelegt:</p>
 <ul>
-<li><strong>Vom Administrator eingeladen:</strong> Während des Onboardings richtet Avatour einen <strong>dedizierten Tenant</strong> für die Organisation ein und erstellt ein oder mehrere <strong>Administratorkonten</strong>. Administratoren können dann <strong>Benutzer</strong> innerhalb der Organisation <strong>einladen</strong> und ihnen <strong>Gruppen</strong> zuweisen, die ihre Rolle auf der Plattform definieren (Gast, Gastgeber oder Administrator). Eingeladene Benutzer erhalten einen <strong>Anmeldelink</strong>, über den sie die Kontoeinrichtung abschließen und ein Passwort festlegen können.  </li>
-<li><strong>Vom Gastgeber eingeladen:</strong> Hosts können Benutzer als <strong>Mitarbeiter mit Bearbeitungsrechten</strong> zu einem Arbeitsbereich hinzufügen. Dies verbraucht eine <strong>Host-Lizenz</strong> und stellt sicher, dass der Benutzer Zugriff auf Host-Ebene hat.  </li>
-<li><strong>Automatische SSO-Bereitstellung (nur Enterprise-/Business-Stufe):</strong> Konten können automatisch vom IdP erstellt werden. Standardmäßig werden per SSO bereitgestellte Konten der <strong>Gästegruppe</strong> hinzugefügt, sofern dies nicht über <strong>SAML-Gruppenzuordnungen</strong> überschrieben wird. Administratoren können auch bei aktiviertem SSO weiterhin Benutzer einladen und ihnen direkt eine Gruppenmitgliedschaft zuweisen.</li>
+<li><strong>Vom Administrator eingeladen:</strong> Während des Onboardings richtet Avatour einen <strong>dedizierten Tenant</strong> für die Organisation ein und erstellt ein oder mehrere <strong>Administratorkonten</strong>. Administratoren können dann <strong>Benutzer</strong> innerhalb der Organisation <strong>einladen</strong> und ihnen <strong>Gruppen</strong> zuweisen, die ihre Rolle auf der Plattform definieren (Gast, Host oder Administrator). Eingeladene Benutzer erhalten einen <strong>Anmeldelink</strong>, über den sie die Kontoeinrichtung abschließen und ein Passwort festlegen können.  </li>
+<li><strong>Vom Host eingeladen:</strong> Hosts können Benutzer als <strong>Mitarbeiter mit Bearbeitungsrechten</strong> zu einem Workspace hinzufügen. Dies verbraucht eine <strong>Host-Lizenz</strong> und stellt sicher, dass der Benutzer Zugriff auf Host-Ebene hat.  </li>
+<li><strong>Automatische SSO-Bereitstellung (nur Enterprise-/Business-Stufe):</strong> Konten können automatisch vom IdP erstellt werden. Standardmäßig werden über SSO bereitgestellte Konten der <strong>Gastgruppe</strong> hinzugefügt, sofern dies nicht über <strong>SAML-Gruppenzuordnungen</strong> überschrieben wird. Administratoren können auch bei aktiviertem SSO weiterhin Benutzer einladen und ihnen direkt eine Gruppenmitgliedschaft zuweisen.</li>
 </ul>
 <p><strong>Zusammenfassung:</strong>  </p>
 <p>Registrierte Benutzer und ihre Gruppenmitgliedschaft können auf verschiedene Arten verwaltet werden:</p>
@@ -425,7 +426,7 @@ Werfen Sie insbesondere einen Blick auf die <a href="https://avatour.com/feature
 <li><strong>Von Hosts eingeladene Benutzer:</strong> Hosts können andere Benutzer als „Editor“-Mitarbeiter zu bestimmten Arbeitsbereichen einladen. Die Zuweisung der Rolle „Editor“-Mitarbeiter verbraucht eine Host-Lizenz.</li>
 </ul>
 <p><strong>Empfohlene Vorgehensweise (Enterprise-Kunden):</strong><br />
-Für Organisationen, die mit einer großen Anzahl von Benutzern rechnen, die Zugriff auf Avatour benötigen, wird empfohlen, <strong>Single Sign-On (SSO) zu integrieren</strong> und Benutzer sowie Gruppenmitgliedschaften über den <strong>IdP</strong> zu verwalten. Dieser Ansatz optimiert die Kontoeinrichtung, die Gruppenzuweisung und die Lizenzverwaltung, reduziert den Verwaltungsaufwand und gewährleistet eine einheitliche Zugriffskontrolle.</p>
+Für Organisationen, die mit einer großen Anzahl von Benutzern rechnen, die Zugriff auf Avatour benötigen, wird empfohlen, <strong>Single Sign-On (SSO) zu integrieren</strong> und Benutzer sowie Gruppenmitgliedschaften über den <strong>IdP</strong> zu verwalten. Dieser Ansatz optimiert die Kontoeinrichtung, die Gruppenzuordnung und die Lizenzverwaltung, reduziert den Verwaltungsaufwand und gewährleistet eine einheitliche Zugriffskontrolle.</p>
 <h4 id="221-gastbenutzer">2.2.1 Gastbenutzer</h4>
 <ul>
 <li>Werden der <strong>Gastgruppe</strong> hinzugefügt.  </li>
@@ -438,7 +439,8 @@ Für Organisationen, die mit einer großen Anzahl von Benutzern rechnen, die Zug
 <h5 id="host-benutzer-gruppe-host">Host-Benutzer (Gruppe: Host)</h5>
 <ul>
 <li>Können Arbeitsbereiche erstellen/verwalten, Mitwirkende in einen Arbeitsbereich einladen, <strong>Live-Meetings veranstalten</strong> und <strong>Schnellaufnahmen</strong> hochladen.  </li>
-<li>Haben Zugriff auf das <strong>Host-Dashboard</strong> und die <strong>Operator-App</strong> auf unterstützten 360°-Kameras.  </li>
+<li>Haben Zugriff auf das <strong>Host-Dashboard</strong> und die <strong>Avatour 360° Camera App</strong> auf unterstützten 360°-Kameras.  </li>
+<li>Kann die <strong>Avatour Camera Control App</strong> für iOS und Android nutzen, um eine Pano X V2 fernzusteuern oder mit einer Insta360 Aufnahmen zu machen und hochzuladen (siehe Abschnitt 5.4).  </li>
 </ul>
 <h5 id="admin-benutzer-gruppe-admin">Admin-Benutzer (Gruppe: Admin)</h5>
 <ul>
@@ -447,8 +449,8 @@ Für Organisationen, die mit einer großen Anzahl von Benutzern rechnen, die Zug
 <p><strong>Zu den zusätzlichen Admin-Rechten gehören:</strong></p>
 <p><strong>Kontoverwaltung</strong>  </p>
 <ul>
-<li>Neue Benutzer anlegen und ihnen Gruppen zuweisen.</li>
-<li>Passwörter zurücksetzen, wenn die Verwaltung durch Avatour erfolgt (gilt nicht, wenn SSO aktiviert ist). </li>
+<li>Neue Benutzer anlegen und diesen Gruppen zuweisen.</li>
+<li>Passwörter zurücksetzen, wenn die Verwaltung über Avatour erfolgt (gilt nicht, wenn SSO aktiviert ist). </li>
 <li>Gastbenutzer zu Hosts hochstufen.  </li>
 <li>Benutzer deaktivieren (Admin-Konten müssen vor dem Löschen zunächst in Host-Konten umgewandelt werden).  </li>
 <li>Assets beim Löschen von einem Host-Benutzer auf einen anderen übertragen.</li>
@@ -461,7 +463,7 @@ Für Organisationen, die mit einer großen Anzahl von Benutzern rechnen, die Zug
 </ul>
 <p><strong>Assets &amp; Analysen</strong> </p>
 <ul>
-<li>Alle Assets anzeigen, die von beliebigen Benutzern in der Organisation hochgeladen wurden.  </li>
+<li>Alle von beliebigen Benutzern in der Organisation hochgeladenen Assets anzeigen.  </li>
 <li>Überprüfen Sie die Plattformnutzung in der gesamten Organisation.</li>
 </ul>
 <hr />
@@ -521,12 +523,12 @@ Für Organisationen, die mit einer großen Anzahl von Benutzern rechnen, die Zug
 <li>Wenn für die Besprechung eine <strong>Authentifizierung</strong> erforderlich ist, müssen Sie sich vor der Teilnahme <strong>mit Ihrem Avatour-Konto anmelden</strong>.</li>
 </ol>
 <blockquote>
-<p><strong>Tipp 1:</strong> Wenn Ihre Kamera oder Ihr Mikrofon nicht funktioniert, werden diese möglicherweise von einer anderen Anwendung (z. B. Microsoft Teams oder Zoom) genutzt. Schließen Sie alle Apps, die möglicherweise Ihre Kamera oder Ihr Mikrofon nutzen, und verlassen Sie das Avatour-Meeting, um anschließend erneut beizutreten.  </p>
-<p><strong>Tipp 2:</strong> Wenn Sie dem Meeting immer noch nicht beitreten können, führen Sie diesen Test durch: <a href="https://avatour.live/test" target="_blank" rel="noopener">https://avatour.live/test</a>.<br />
+<p><strong>Tipp 1:</strong> Wenn Ihre Kamera oder Ihr Mikrofon nicht funktioniert, werden diese möglicherweise von einer anderen Anwendung (z. B. Microsoft Teams oder Zoom) verwendet. Schließen Sie alle Apps, die möglicherweise Ihre Kamera oder Ihr Mikrofon nutzen, verlassen Sie dann die Avatour-Besprechung und treten Sie erneut bei.  </p>
+<p><strong>Tipp 2:</strong> Wenn Sie der Besprechung immer noch nicht beitreten können, führen Sie diesen Test durch: <a href="https://avatour.live/test" target="_blank" rel="noopener">https://avatour.live/test</a>.<br />
 Der Test kann feststellen, ob Ihre <strong>Unternehmensfirewall oder Ihr Netzwerk</strong> den Zugriff blockiert, und liefert Informationen, die Ihnen als Grundlage für Gespräche mit Ihrem IT-Team dienen.  </p>
-<p><strong>Tipp 3:</strong> Verwenden Sie <strong>nicht</strong> die Avatour-Apps für iOS oder Android, um an Meetings teilzunehmen. Diese Apps werden nur benötigt, wenn <strong>ein Live-Meeting von einer Insta360-Kamera gestreamt wird</strong>, da diese Kameras die Avatour-360°-Software nicht direkt ausführen können und ein Smartphone zur Unterstützung benötigen.</p>
+<p><strong>Tipp 3:</strong> Sie benötigen keine App, um an einem Avatour-Meeting teilzunehmen – nehmen Sie stattdessen über Ihren Webbrowser teil. Die <strong>Avatour Camera Control App</strong> für iOS und Android ist für Kameraleute gedacht: Verwenden Sie sie, um eine Pano X V2 fernzusteuern oder um mit einer Insta360 Aufnahmen zu machen und hochzuladen (siehe Abschnitt 5.4).</p>
 </blockquote>
-<h5 id="einen-avatour-workspace-besuchen-ohne-an-einem-avatour-meeting-teilzunehmen">Einen Avatour-Workspace besuchen (ohne an einem Avatour-Meeting teilzunehmen)</h5>
+<h5 id="einen-avatour-arbeitsbereich-besuchen-ohne-an-einem-avatour-meeting-teilzunehmen">Einen Avatour-Arbeitsbereich besuchen (ohne an einem Avatour-Meeting teilzunehmen)</h5>
 <p>Sie können auf folgende Weise auf einen Arbeitsbereich zugreifen:</p>
 <ul>
 <li>
@@ -536,21 +538,19 @@ Der Test kann feststellen, ob Ihre <strong>Unternehmensfirewall oder Ihr Netzwer
 <li>
 <p><strong>Eingeschränkter Arbeitsbereich:</strong><br />
   Wenn der Arbeitsbereich eingeschränkt ist, müssen Sie als <strong>Mitarbeiter</strong> mit den Berechtigungen <strong>Editor</strong> oder <strong>Betrachter</strong> hinzugefügt werden.</p>
-</li>
-<li>
-<p>Wenn Sie als Mitarbeiter hinzugefügt werden, erhalten Sie eine <strong>E-Mail-Benachrichtigung</strong> mit einem Link zum Arbeitsbereich.</p>
 <ol>
+<li>Wenn Sie als Mitwirkender hinzugefügt wurden, erhalten Sie eine <strong>E-Mail-Benachrichtigung</strong> mit einem Link zum Arbeitsbereich.</li>
 <li>Klicken Sie auf den Link in der E-Mail, um den Arbeitsbereich zu öffnen. Falls Sie noch nicht angemeldet sind, werden Sie aufgefordert, sich <strong>anzumelden oder die Registrierung abzuschließen</strong>.</li>
-<li>Sobald Sie angemeldet sind, wird der Arbeitsbereich automatisch geöffnet.</li>
+<li>Sobald Sie angemeldet sind, öffnet sich der Arbeitsbereich automatisch.</li>
 </ol>
 </li>
 </ul>
 <p>Alternativ können Sie sich unter <a href="https://avatour.live/login" target="_blank" rel="noopener">https://avatour.live/login</a> anmelden und über Ihre <strong>Liste der Arbeitsbereiche</strong> auf den Arbeitsbereich zugreifen.</p>
 <h4 id="vr-headset">3.1.2 VR-Headset</h4>
-<p>Sie können von einer Reihe kompatibler Meta- und Pico-Headsets aus an einem Meeting teilnehmen und einen Workspace besuchen. Gehen Sie dazu wie folgt vor: </p>
+<p>Sie können mit einer Reihe kompatibler Meta- und Pico-Headsets an einem Meeting teilnehmen und einen Workspace besuchen. Gehen Sie dazu wie folgt vor: </p>
 <ol>
 <li>Installieren Sie unsere Avatour-App aus Ihrem jeweiligen VR-Store: <a href="https://avatour.com/support/which-vr-headsets-can-i-use-with-avatour" target="_blank" rel="noopener">So installieren Sie die Avatour-VR-App</a></li>
-<li>Starten Sie unsere App und geben Sie den Besprechungscode ein oder wählen Sie einen Arbeitsbereich aus, um an einer Besprechung teilzunehmen. Weitere Informationen zur Nutzung unserer VR-App finden Sie in unserem Knowledge-Base-Artikel <a href="https://avatour.com/support/what-features-are-available-to-vr-guests" target="_blank" rel="noopener">hier</a>.</li>
+<li>Starten Sie unsere App und geben Sie den Meeting-Code ein oder wählen Sie einen Workspace aus, um an einem Meeting teilzunehmen. Weitere Informationen zur Verwendung unserer VR-App finden Sie in unserem Knowledge-Base-Artikel <a href="https://avatour.com/support/what-features-are-available-to-vr-guests" target="_blank" rel="noopener">hier</a>.</li>
 </ol>
 <h3 id="meeting-tools">3.2 Tools für die Zusammenarbeit in Meetings und Arbeitsbereichen</h3>
 <p>Avatour ermöglicht die Zusammenarbeit in zwei Hauptkontexten:</p>
@@ -558,29 +558,29 @@ Der Test kann feststellen, ob Ihre <strong>Unternehmensfirewall oder Ihr Netzwer
 <li><strong>Meetings (synchron):</strong> Arbeiten Sie in Echtzeit mit anderen Teilnehmern zusammen, beispielsweise bei Live-Standortbesichtigungen oder der gemeinsamen Sichtung aufgezeichneter Inhalte.  </li>
 <li><strong>Arbeitsbereiche (asynchron):</strong> Sehen Sie sich Inhalte an und interagieren Sie mit ihnen nach Ihrem eigenen Zeitplan – rund um die Uhr.</li>
 </ol>
-<p>Die <strong>Tools für die Zusammenarbeit sind größtenteils ähnlich</strong> in Besprechungen und Arbeitsbereichen, wobei es aufgrund des synchronen bzw. asynchronen Kontexts einige Unterschiede gibt.</p>
+<p>Die <strong>Tools für die Zusammenarbeit sind in Meetings und Arbeitsbereichen weitgehend ähnlich</strong>, wobei es aufgrund des synchronen bzw. asynchronen Kontexts einige Unterschiede gibt.</p>
 <h4 id="321-aufbau-der-benutzeroberfläche">3.2.1 Aufbau der Benutzeroberfläche</h4>
 <p>Die Avatour-Benutzeroberfläche gliedert sich in drei Hauptbereiche:</p>
 <ul>
-<li><strong>Linkes Fenster</strong> – Arbeitsbereichs-Assets und unterstützende Tools  </li>
-<li><strong>Mittlerer Arbeitsbereich</strong> – Hauptanzeigebereich für Live-Video, Assets und das Arbeitsbereichs-Dashboard  </li>
-<li><strong>Rechtes Fenster</strong> – Kontextinformationen wie Teilnehmer, Besprechungen oder Chat  </li>
+<li><strong>Linkes Fenster</strong> – Arbeitsbereich-Assets und unterstützende Tools  </li>
+<li><strong>Mittlerer Arbeitsbereich</strong> – Hauptanzeigebereich für Live-Video, Assets und das Arbeitsbereich-Dashboard  </li>
+<li><strong>Rechter Bereich</strong> – Kontextbezogene Informationen wie Teilnehmer, Besprechungen oder Chat  </li>
 </ul>
 <p>Die meisten Interaktionen werden über das <strong>untere Menü</strong> initiiert.<br />
-Durch Klicken auf eine Menüoption wird ein <strong>Seitenbereich</strong> auf der linken oder rechten Seite des Bildschirms geöffnet, während die <strong>zentrale Arbeitsfläche</strong> der primäre Anzeigebereich bleibt.</p>
+Ein Klick auf eine Menüoption öffnet ein <strong>Seitenpanel</strong> auf der linken oder rechten Seite des Bildschirms, während die <strong>zentrale Arbeitsfläche</strong> der primäre Anzeigebereich bleibt.</p>
 <hr />
-<h4 id="322-beispiel-für-die-besprechungsansicht">3.2.2 Beispiel für die Besprechungsansicht</h4>
+<h4 id="322-beispiel-für-die-ansicht-in-einem-avatour-meeting">3.2.2 Beispiel für die Ansicht in einem Avatour-Meeting</h4>
 <p>Hier ist ein Beispiel für eine Ansicht in einem Avatour-Meeting:</p>
 <p><img alt="Avatour-Meeting-Benutzeroberfläche mit Asset-Panel, leerem Arbeitsbereich und Teilnehmer-Panel" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-meeting-assets-blank-participants.png" /><br />
 <em>Avatour-Meeting mit Asset-Panel (links), Arbeitsfläche (Mitte) und Teilnehmer-Panel (rechts)</em></p>
 <hr />
-<h4 id="323-beispiel-für-eine-arbeitsbereichsansicht">3.2.3 Beispiel für eine Arbeitsbereichsansicht</h4>
+<h4 id="323-beispiel-für-die-arbeitsbereichsansicht">3.2.3 Beispiel für die Arbeitsbereichsansicht</h4>
 <p>Hier ist ein Beispiel für eine Arbeitsbereichsansicht:</p>
 <p><img alt="Avatour-Arbeitsbereich mit Asset-Panel, leerer Arbeitsfläche und Meeting-Panel" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-workspace-assets-blank-meetings.png" /><br />
-<em>Avatour-Arbeitsbereich mit dem Asset-Panel (links), der Arbeitsfläche (Mitte) und dem Meeting-Panel (rechts)</em></p>
+<em>Avatour-Arbeitsbereich mit Asset-Panel (links), Arbeitsfläche (Mitte) und Besprechungsbereich (rechts)</em></p>
 <hr />
 <h4 id="324-übersicht-über-das-untere-menü">3.2.4 Übersicht über das untere Menü</h4>
-<p>Das untere Menü bietet Zugriff auf die wichtigsten Steuerelemente und Panels der Benutzeroberfläche:</p>
+<p>Das untere Menü bietet Zugriff auf die wichtigsten Steuerelemente und Bereiche der Benutzeroberfläche:</p>
 <p><strong>Unteres Menü im Meeting</strong>  </p>
 <p><img alt="Unteres Menü im Avatour-Meeting" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-meeting-bottom-menu.png" /><br />
 <em>Unteres Menü im Avatour-Meeting</em></p>
@@ -588,59 +588,59 @@ Durch Klicken auf eine Menüoption wird ein <strong>Seitenbereich</strong> auf d
 <li><strong>Assets</strong> – Zeigen Sie Dateien im Arbeitsbereich an, darunter aufgezeichnete Videos, Bilder, Screenshots und PDFs. </li>
 <li><strong>Chat</strong> – Senden Sie Nachrichten an alle Meeting-Teilnehmer.  </li>
 <li><strong>Kamera</strong> – Schalten Sie Ihre Webcam ein oder aus.  </li>
-<li><strong>Mikrofon</strong> – Schalten Sie Ihr Mikrofon stumm oder heben Sie die Stummschaltung auf.  </li>
-<li><strong>Präsentieren</strong> – Präsentieren Sie ein Dokument, Ihren Desktop oder das Bild Ihrer Webcam (siehe Abschnitt „Präsentieren“ weiter unten).  </li>
-<li><strong>Host-Tools</strong> (nur für Gastgeber):  <ul>
-<li><strong>Fokus sperren</strong> – Sperren Sie die Ansicht für alle Teilnehmer. </li>
+<li><strong>Mikrofon</strong> – Stummschalten oder Stummschaltung aufheben.  </li>
+<li><strong>Präsentieren</strong> – Präsentieren Sie ein Dokument, Ihren Desktop oder das Webcam-Bild (siehe Abschnitt „Präsentieren“ weiter unten).  </li>
+<li><strong>Host-Tools</strong> (nur für Gastgeber): </li>
+<li><strong>Fokus sperren</strong> – Sperren Sie die Ansicht für alle Teilnehmer.  <ul>
+<li><strong>Alle stummschalten</strong> – Alle Teilnehmer stummschalten.  </li>
 </ul>
 </li>
-<li><strong>Alle stummschalten</strong> – Schalten Sie alle Teilnehmer stumm.  </li>
-<li><strong>Vollbild aktivieren</strong> – Schalten Sie die Besprechungsregisterkarte auf Vollbild um.  </li>
-<li><strong>Besprechung verlassen</strong> – Verlassen Sie die Besprechung.  </li>
-<li><strong>Aufzeichnung starten</strong> – Verwenden Sie diese Schaltfläche, um die Aufzeichnung während eines Meetings manuell zu starten und zu stoppen. Alternativ können Meetings automatisch aufgezeichnet werden, wenn in den Arbeitsbereichseinstellungen die Option <strong>„Aufzeichnung automatisch starten“</strong> aktiviert ist. In beiden Fällen werden die Aufzeichnungen in den Assets des Arbeitsbereichs gespeichert.</li>
-<li><strong>Karte</strong> – Öffnen oder schließen Sie das Kartenfenster, um die Kamerabewegung für Assets mit GPS-Track anzuzeigen. Durch Klicken auf einen Ort springen Sie zum genauen Punkt im Video. Die Karte wird während der Videowiedergabe in Echtzeit aktualisiert. Auch Notizen werden auf der Karte angezeigt.</li>
+<li><strong>Vollbild aktivieren</strong> – Den Meeting-Tab im Vollbildmodus anzeigen.  </li>
+<li><strong>Meeting verlassen</strong> – Das Meeting verlassen.  </li>
+<li><strong>Aufzeichnung starten</strong> – Mit dieser Schaltfläche können Sie die Aufzeichnung während eines Meetings manuell starten und stoppen. Alternativ können Besprechungen automatisch aufgezeichnet werden, wenn in den Arbeitsbereichseinstellungen die Option <strong>„Aufzeichnung automatisch starten“</strong> aktiviert ist. In beiden Fällen werden die Aufzeichnungen in den Assets des Arbeitsbereichs gespeichert.</li>
+<li><strong>Karte</strong> – Öffnen oder schließen Sie das Kartenfenster, um die Kamerabewegung für Assets mit GPS-Tracking anzuzeigen. Durch Klicken auf einen Ort springen Sie zum genauen Punkt im Video. Die Karte wird während der Videowiedergabe in Echtzeit aktualisiert. Auch Notizen werden auf der Karte angezeigt.</li>
 <li><strong>Teilnehmer</strong> – Öffnen oder schließen Sie das Teilnehmerfenster.  </li>
 <li><strong>Besprechungsinfo</strong> – Zeigen Sie den Besprechungscode und den Besprechungslink an und greifen Sie auf entsprechende Tutorials zu.  </li>
 </ul>
-<p><img alt="Avatour-Besprechungsinfo" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-meeting-info-side-pane.png" /><br />
+<p><img alt="Avatour-Besprechungsinformationen" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-meeting-info-side-pane.png" /><br />
 <em>Seitenbereich „Avatour-Besprechungsinformationen“</em></p>
 <ul>
-<li><strong>Einstellungen</strong> – Passen Sie die Sprach-, Audio- und Videoeinstellungen an. Bei Live-360°-Videobesprechungen können Sie mit <strong>Bitrate anzeigen</strong> die Verbindungsstatistiken überwachen.</li>
+<li><strong>Einstellungen</strong> – Passen Sie die Sprach-, Audio- und Videoeinstellungen an. Bei Live-360°-Videokonferenzen können Sie mit <strong>Bitrate anzeigen</strong> die Verbindungsstatistiken überwachen.</li>
 </ul>
 <blockquote>
 <p>Tipp: Senden Sie den Meeting-Link oder fügen Sie ihn einem Kalendereintrag hinzu, um Teilnehmer einzuladen.</p>
 </blockquote>
 <hr />
 <h5 id="menü-präsentieren">Menü „Präsentieren“</h5>
-<p>Über die Option <strong>Präsentieren</strong> im unteren Menü des Meetings können Sie Inhalte für alle Teilnehmer freigeben.</p>
+<p>Mit der Option <strong>Präsentieren</strong> im unteren Menü des Meetings können Sie Inhalte für alle Teilnehmer freigeben.</p>
 <ul>
-<li><strong>Kamera</strong> – Geben Sie die Kamera Ihres Geräts (Laptop, Smartphone usw.) frei. Diese Funktion kann auch während eines Live-360°-Videomeetings genutzt werden, um eine zweite Ansicht für Nahaufnahmen oder bestimmte Details einzublenden. Wenn Sie die Kamera eines Smartphones (Vorder- oder Rückseite) freigeben, können die Teilnehmer des Remote-Meetings den Zoom des Smartphones nutzen und die Taschenlampe ein- und ausschalten.</li>
+<li><strong>Kamera</strong> – Geben Sie die Kamera Ihres Geräts (Laptop, Smartphone usw.) frei. Dies kann auch während eines Live-360°-Videomeetings genutzt werden, um eine zweite Ansicht für Nahaufnahmen oder bestimmte Details einzublenden. Beim Freigeben einer Smartphone-Kamera (Vorder- oder Rückseite) können die Teilnehmer des Remote-Meetings den Zoom des Smartphones nutzen und die Taschenlampe ein- und ausschalten.</li>
 <li><strong>Desktop</strong> – Geben Sie Ihren Desktop-Bildschirm für alle Teilnehmer frei.  </li>
 <li><strong>Asset</strong> – Präsentieren Sie ein Asset aus dem Arbeitsbereich. Durch die Auswahl eines Assets wird die <strong>Asset-Symbolleiste</strong> geöffnet, die Wiedergabesteuerungen und Kollaborationswerkzeuge speziell für das präsentierte Asset bereitstellt.</li>
 </ul>
 <h5 id="asset--und-live-360-symbolleisten-in-meetings">Asset- und Live-360°-Symbolleisten in Meetings</h5>
-<p>Wenn Sie ein Asset in einem Meeting präsentieren, erscheint die <strong>Asset-Symbolleiste</strong> oberhalb der Arbeitsfläche. Hier sind die Werkzeuge und Menüpunkte, die bei der <u>Präsentation eines Assets in einem Meeting</u> verfügbar sind – von links nach rechts erklärt.</p>
+<p>Wenn Sie ein Asset in einem Meeting präsentieren, erscheint die <strong>Asset-Symbolleiste</strong> über der Arbeitsfläche. Hier sind die Werkzeuge und Menüpunkte, die bei der <u>Präsentation eines Assets in einem Meeting</u> verfügbar sind – von links nach rechts erklärt.</p>
 <p><img alt="Avatour-Menü bei der Präsentation eines Assets in einem Meeting" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-present-asset-menu-meeting.png" /> <em>Avatour-Menü bei der Präsentation eines Assets in einem Meeting</em></p>
 <p>Wenn ein Live-360°-Video in ein Meeting gestreamt wird, wird dieses Menü am unteren Rand der Arbeitsfläche angezeigt.</p>
-<p><img src="https://res.cloudinary.com/avatour/image/upload/c_fill,g_auto,w_600,h_120,f_auto,q_auto/avatour-screenshot-live360video-menu-meeting_cguwzb.png" alt="Avatour-Menü mit Live-360°-Video in einer Besprechung" style="width:50%; display:block; border:1px solid #DDE5EA; border-radius:6px; margin:20px 0 4px;"> <em>Avatour-Menü mit Live-360°-Video in einer Besprechung</em></p>
+<p><img src="https://res.cloudinary.com/avatour/image/upload/c_fill,g_auto,w_600,h_120,f_auto,q_auto/avatour-screenshot-live360video-menu-meeting_cguwzb.png" alt="Avatour-Menü mit Live-360°-Video in einem Meeting" style="width:50%; display:block; border:1px solid #DDE5EA; border-radius:6px; margin:20px 0 4px;"> <em>Avatour-Menü mit Live-360°-Video in einer Besprechung</em></p>
 <p>Hier finden Sie eine Beschreibung aller Elemente, die in den obenstehenden Menüs angezeigt werden.</p>
 <ul>
-<li><strong>Video-Zeitleiste / Fortschrittsbalken</strong> – Zeigt den Videofortschritt mit Notizen und aus dem Audio extrahierten Schlüsselthemen an. Klicken Sie auf eine Notiz oder ein Thema, um zu diesem Moment zu springen und die Notiz zu öffnen. Enthält <strong>Wiedergabe-/Pause</strong>-Steuerelemente.   </li>
-<li><strong>Schnappschuss</strong> – Erfassen Sie ein 360°- oder 2D-Bild aus dem Asset oder einem Live-Stream. Während eines Live-360°-Videomeetings besteht die Möglichkeit, einen „SuperFreeze“-360°-Schnappschuss aufzunehmen. Dabei handelt es sich um einen Schnappschuss mit höherer Auflösung (6k), bei dem der Livestream für einige Sekunden angehalten wird, um die Kamera für die Aufnahme dieses Schnappschusses zu nutzen. Der Kameramann muss einen „SuperFreeze“-Schnappschuss ebenfalls zulassen.  </li>
-<li><strong>Spotlight</strong> – Heben Sie während Live-Sitzungen einen bestimmten Bereich für alle Teilnehmer hervor.  </li>
+<li><strong>Video-Zeitleiste / Fortschrittsbalken</strong> – Zeigt den Videofortschritt mit Notizen und aus dem Audio extrahierten Schlüsselthemen an. Klicken Sie auf eine Notiz oder ein Thema, um zu diesem Moment zu springen und die Notiz zu öffnen. Enthält <strong>Wiedergabe-/Pause-</strong>-Steuerelemente.   </li>
+<li><strong>Schnappschuss</strong> – Erfassen Sie ein 360°- oder 2D-Bild aus dem Asset oder einem Live-Stream. Während eines Live-360°-Videomeetings besteht die Möglichkeit, einen „SuperFreeze“-360°-Schnappschuss aufzunehmen. Dabei handelt es sich um einen Schnappschuss mit höherer Auflösung (6k), für den der Livestream für einige Sekunden angehalten wird, um die Kamera für die Aufnahme dieses Schnappschusses zu nutzen. Der Kameramann muss einem „SuperFreeze“-Schnappschuss ebenfalls zustimmen.  </li>
+<li><strong>Spotlight</strong> – Hebt während Live-Sitzungen einen bestimmten Bereich für alle Teilnehmer hervor.  </li>
 <li><strong>Blickwinkel (POV) anzeigen/ausblenden</strong> – Zeigen Sie an, wohin jeder Teilnehmer im 360°-Video blickt.  </li>
-<li><strong>Notizen</strong> – Erstellen Sie Notizen, die an bestimmte Momente und Positionen in einem Asset oder während eines Live-Videostreams verankert sind. (Hinweis: In einem Live-Stream wird automatisch ein Asset = Schnappschuss erstellt, um die Notiz festzuhalten) </li>
+<li><strong>Notizen</strong> – Erstellen Sie Notizen, die an bestimmte Momente und Positionen in einem Asset oder während eines Live-Videostreams verankert sind. (Hinweis: In einem Live-Stream wird automatisch ein Asset = Schnappschuss erstellt, um die Notiz zu erfassen) </li>
 </ul>
 <blockquote>
-<p><strong>Notizen</strong> sind im Wesentlichen Dialoge, die eine direkte Zusammenarbeit direkt in einem Asset ermöglichen und dabei den vollständigen visuellen Kontext liefern. Jede Notiz hat einen Verfasser und kann kategorisiert (Beobachtung, Problem, Maßnahme, Empfehlung), nach Status verfolgt (Offen → In Bearbeitung → Gelöst), einem Verantwortlichen zugewiesen und über direkte Links geteilt werden. Verfügt das Asset über einen GPS-Track, zeigen die Notizen auch die GPS-Koordinaten an. Notizen können zudem an eine andere Position verschoben werden (ziehen Sie das Notizsymbol, um die Position zu ändern) und in der Zeitleiste verschoben werden (bewegen Sie sich in der Zeitleiste vorwärts oder rückwärts). Sie können einer Antwort in einer Notiz auch eine Datei anhängen. Notizen können (1) durch Klicken auf das Notizsymbol im Menü am unteren Bildschirmrand erstellt werden (der Cursor ändert sich und Sie können nun die Notiz im Objekt oder im Live-Stream erstellen) und (2) mithilfe von KI auf der Grundlage gesprochener Informationen in einem Objekt.</p>
+<p><strong>Notizen</strong> sind im Wesentlichen Gespräche, die eine Zusammenarbeit direkt in einem Asset ermöglichen und den vollständigen visuellen Kontext liefern. Jede Notiz hat einen Verfasser und kann kategorisiert (Beobachtung, Problem, Maßnahme, Empfehlung), nach Status (Offen → In Bearbeitung → Gelöst) nachverfolgt, einem Verantwortlichen zugewiesen und über direkte Links geteilt werden. Verfügt das Asset über einen GPS-Track, zeigen die Notizen zudem die GPS-Koordinaten an. Notizen können auch an eine andere Position verschoben werden (durch Ziehen des Notiz-Symbols) und in der Zeitleiste verschoben werden (vorwärts oder rückwärts in der Zeitleiste). Sie können einer Antwort in einer Notiz auch eine Datei anhängen. Notizen können (1) durch Klicken auf das Notizsymbol im Menü am unteren Bildschirmrand (der Cursor ändert sich und Sie können nun die Notiz im Objekt oder im Live-Stream erstellen) und (2) mithilfe von KI auf der Grundlage gesprochener Informationen in einem Objekt erstellt werden.</p>
 </blockquote>
 <p><img alt="Avatour-Notiz und Notizfilter" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-present-asset-menu-meeting-showing-notes-and-filters.png" /> <em>Avatour-Notizen und Notizfilter</em></p>
 <blockquote>
-<p><strong>KI-generierte Notizen: Sprachbefehle</strong> – Diese werden bei der Aufnahme des Assets automatisch durch explizite Sprachbefehle wie „Notiz einfügen“, „Notiz machen“ oder „Notiz erstellen“ generiert. Diese Notizen erscheinen dann auf der Zeitleiste und müssen vom Nutzer <strong>positioniert und fertiggestellt</strong> werden. Die KI hilft auch bei der Positionierung der Notiz, indem sie versucht, die erwähnten Objekte zu finden.</p>
+<p><strong>KI-generierte Notizen: Sprachbefehle</strong> – Diese werden bei der Aufnahme des Assets automatisch durch explizite Sprachbefehle wie „Notiz einfügen“, „Notiz machen“ oder „Notiz erstellen“ generiert. Diese Notizen erscheinen dann auf der Zeitachse und müssen vom Nutzer <strong>positioniert und fertiggestellt</strong> werden. Die KI hilft auch bei der Positionierung der Notiz, indem sie versucht, die erwähnten Objekte zu finden.</p>
 </blockquote>
 <p><img alt="Avatour-Notizen – durch Sprachbefehl generiert" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-notes-voice-command-generated.png" /> <em>Avatour-Notizen – durch Sprachbefehl generiert</em></p>
 <blockquote>
-<p><strong>Von der KI generierte Notizen: Implizite verbale Hinweise</strong> – Diese werden automatisch generiert, wenn die Aufzeichnung in der Audiospur des Videos Erwähnungen erkennt, die nach Problemen klingen, die zur weiteren Bearbeitung erfasst werden müssen. Von der KI generierte Notizen müssen zunächst vom Notizbesitzer genehmigt werden (siehe Arbeitsbereich-Dashboard unten). Nach der Freigabe verhalten sie sich ähnlich wie Sprachbefehlsnotizen, da sie auf der Zeitachse erscheinen und vom Benutzer <strong>positioniert und fertiggestellt</strong> werden müssen. Die KI hilft zudem bei der Positionierung der Notiz, indem sie versucht, die erwähnten Objekte zu finden.</p>
+<p><strong>KI-generierte Notizen: Implizite verbale Hinweise</strong> – Diese werden automatisch generiert, wenn die Aufzeichnung in der Audiospur des Videos Erwähnungen erkennt, die nach Themen klingen, die zur weiteren Bearbeitung erfasst werden müssen. KI-generierte Notizen müssen zunächst vom Notizbesitzer genehmigt werden (siehe Workspace-Dashboard unten). Nach der Freigabe ähneln sie den Sprachbefehlsnotizen, da sie auf der Zeitachse erscheinen und vom Benutzer <strong>positioniert und fertiggestellt</strong> werden müssen. Die KI hilft auch bei der Positionierung der Notiz, indem sie versucht, das erwähnte Objektzu finden.</p>
 </blockquote>
 <ul>
 <li><strong>Notizen- und Zusammenfassungsbereich</strong> – Öffnet einen Seitenbereich, in dem alle Notizen, Schlüsselthemen und eine Zusammenfassung für das Asset angezeigt werden. Ein Klick auf einen Eintrag führt Sie zu diesem Moment im Video.  </li>
@@ -648,10 +648,10 @@ Durch Klicken auf eine Menüoption wird ein <strong>Seitenbereich</strong> auf d
 <p><img alt="Avatour-Asset-Zusammenfassung" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-present-asset-menu-meeting-showing-exec-summary.png" /> <em>Avatour-Zusammenfassung bei der Präsentation eines Assets in einer Besprechung</em></p>
 <p><img alt="Avatour-Themen" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-present-asset-menu-meeting-showing-topics.png" /> <em>Avatour-Themen bei der Präsentation eines Assets in einer Besprechung</em></p>
 <p>Über das <strong>Seitenpanel</strong> können Sie <strong>einen Asset-Bericht ausdrucken</strong> oder <strong>als TXT- oder CSV-Datei herunterladen</strong>. Berichte können verschiedene Elemente enthalten, die Sie <strong>vor dem Export auswählen</strong> können. </p>
-<p><img alt="Avatour-Menüs zum Drucken von Asset-Berichten" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-asset-report-print-menus.png" /> 
- <em>Avatour-Menüs zum Drucken/Herunterladen von Asset-Berichten</em>  </p>
-<p><img alt="Avatour: Auswahl der Elemente für den Asset-Bericht" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-asset-report-element-selection.png" /> 
- <em>Menü zur Auswahl der Elemente für den Avatour-Asset-Bericht</em></p>
+<p><img alt="Avatour-Menüs zum Drucken von Asset-Berichten" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-asset-report-print-menus.png" /><br />
+<em>Avatour-Menüs zum Drucken/Herunterladen von Asset-Berichten</em> </p>
+<p><img alt="Avatour: Auswahl der Elemente für den Asset-Bericht" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-asset-report-element-selection.png" /><br />
+<em>Menü zur Elementauswahl im Avatour-Asset-Bericht</em></p>
 <ul>
 <li><strong>Link teilen</strong> – Einen Link zu einer bestimmten Notiz oder Szene im Asset teilen.  </li>
 <li><strong>Untertitel (CC)</strong> – Während der Videowiedergabe eine Texttranskription auf dem Bildschirm anzeigen.</li>
@@ -660,7 +660,7 @@ Durch Klicken auf eine Menüoption wird ein <strong>Seitenbereich</strong> auf d
 <p>Beim Anzeigen eines Assets in einem Arbeitsbereich ist die Symbolleiste ähnlich, jedoch für die individuelle Nutzung optimiert:</p>
 <p><img alt="Avatour-Menü bei der Präsentation eines Assets außerhalb eines Meetings, z. B. beim Besuch eines Arbeitsbereichs" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-present-asset-menu-workspace.png" /> <em>Avatour-Menü bei der Präsentation eines Assets in einem Arbeitsbereich</em></p>
 <ul>
-<li><strong>Video-Zeitleiste / Fortschrittsbalken</strong> – Zeigt den Videofortschritt mit Notizen und Schlüsselthemen an, die aus der Audiospur extrahiert wurden. Klicken Sie an eine beliebige Stelle auf der Zeitleiste, um im Video zu navigieren. Klicken Sie auf eine Notiz oder ein Thema, um zu diesem Moment zu springen und die Notiz zu öffnen. Enthält <strong>Wiedergabe-/Pause-</strong>-Steuerelemente.  </li>
+<li><strong>Video-Zeitleiste / Fortschrittsbalken</strong> – Zeigt den Videofortschritt mit Notizen und Schlüsselthemen an, die aus der Audiospur extrahiert wurden. Klicken Sie an eine beliebige Stelle auf der Zeitleiste, um im Video zu springen. Klicken Sie auf eine Notiz oder ein Thema, um zu diesem Moment zu springen und die Notiz zu öffnen. Enthält <strong>Wiedergabe-/Pause-</strong>-Steuerelemente.  </li>
 <li><strong>Schnappschuss, Notizen, Notizen- und Zusammenfassungsbereich, Link teilen, Untertitel</strong>  </li>
 <li>Nicht verfügbar: <strong>Spotlight, POV</strong> (dafür sind Live-Teilnehmer erforderlich)  </li>
 <li>Zusätzliche Steuerelemente:<ul>
@@ -668,7 +668,7 @@ Durch Klicken auf eine Menüoption wird ein <strong>Seitenbereich</strong> auf d
 </ul>
 </li>
 <li><strong>Wiedergabegeschwindigkeit</strong> – Geschwindigkeit anpassen (0,5×–2×) </li>
-<li><strong>Video zuschneiden</strong> – Anfang oder Ende des Clips zuschneiden</li>
+<li><strong>Video zuschneiden</strong> – Anfang oder Ende des Videos zuschneiden</li>
 </ul>
 <h2 id="for-host-and-admin-users-avatour-web-console">4. Für Host- und Admin-Benutzer – Avatour-Webkonsole</h2>
 <p>Wenn Sie sich bei Ihrem Avatour-Benutzerkonto anmelden, gelangen Sie zur <strong>Webkonsole</strong>.  </p>
@@ -679,10 +679,10 @@ Durch Klicken auf eine Menüoption wird ein <strong>Seitenbereich</strong> auf d
 <li><strong>Arbeitsbereiche</strong> – Organisieren Sie Ihre Inhalte effizient. Jeder Arbeitsbereich enthält <strong>Assets</strong>, <strong>Mitarbeiter</strong>, <strong>Besprechungen</strong> und <strong>Einstellungen</strong>.  </li>
 <li><strong>Assets</strong> – Greifen Sie auf alle Ihre Assets (Videos, Bilder, PDFs) zu und verwalten Sie diese. Administratoren können alle Assets des Kontos einsehen, und freigegebene Assets sind für alle Benutzer sichtbar.  </li>
 <li><strong>Profil</strong> – Verwalten Sie Ihre Sprache, Ihr Passwort und die Zwei-Faktor-Authentifizierung (2FA).  </li>
-<li><strong>Analysen</strong> – Verfolgen Sie Sitzungsaktivitäten, die Nutzung der Arbeitsbereiche und ROI-Kennzahlen.  </li>
-<li><strong>Einstellungen</strong> <em>(nur für Administratoren)</em> – Konfigurieren Sie die Standardeinstellungen für Arbeitsbereiche, Besprechungen und Assets unternehmensweit. Administratoren können außerdem das Branding (Logo, Farben, Hintergründe) anpassen.  </li>
+<li><strong>Analysen</strong> – Verfolgen Sie Sitzungsaktivitäten, die Nutzung von Arbeitsbereichen und ROI-Kennzahlen.  </li>
+<li><strong>Einstellungen</strong> <em>(nur für Administratoren)</em> – Konfigurieren Sie unternehmensweite Standardeinstellungen für Arbeitsbereiche, Besprechungen und Assets. Administratoren können außerdem das Branding (Logo, Farben, Hintergründe) anpassen.  </li>
 <li><strong>Konto</strong> <em>(nur für Administratoren)</em> – Verwalten Sie registrierte Benutzer und 360°-Kameras.  </li>
-<li><strong>Geräteanmeldung</strong> – Geben Sie den auf Ihrer 360°-Kamera angezeigten Code ein, um sie mit Ihrem Konto zu koppeln. Siehe auch unten unter 5.3 „Konto“.</li>
+<li><strong>Geräteanmeldung</strong> – Geben Sie den auf Ihrer 360°-Kamera angezeigten Code ein, um die Kamera mit Ihrem Konto zu koppeln. Siehe auch unten unter 5.3 „Konto“.</li>
 <li><strong>Tutorials</strong> – Greifen Sie auf geführte Tutorials und dieses Benutzer- und Best-Practices-Handbuch zu. </li>
 <li><strong>Abmelden</strong> – Melden Sie sich von der Konsole ab.</li>
 </ul>
@@ -698,7 +698,7 @@ Durch Klicken auf eine Menüoption wird ein <strong>Seitenbereich</strong> auf d
 <p><img alt="Avatour-Webkonsole – Letzte Aktivitäten im Arbeitsbereich" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-main-menu-workspace-recent-activities.png" /> <em>Letzte Aktivitäten im Arbeitsbereich</em></p>
 <p>Innerhalb eines Arbeitsbereichs:</p>
 <p><img alt="Avatour-Arbeitsbereich mit Asset-Bereich, Dashboard und Besprechungsbereich" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-workspace-dashboard.png" /> <em>Arbeitsbereich mit Assets (links), Arbeitsbereich-Dashboard (Mitte), Meetings (rechts)</em></p>
-<p>In der Mitte sehen Sie das Arbeitsbereich-Dashboard, das Ihnen einen Überblick über alle Notizen in den diesem Arbeitsbereich zugewiesenen Assets bietet, mit mehreren Dropdown-Menüs zur Auswahl nach verschiedenen Notizen-Attributen. Hier können Sie auch die von der KI vorgeschlagenen Notizen akzeptieren oder löschen. Außerdem können Sie alle Notizen aus dieser Ansicht exportieren.</p>
+<p>In der Mitte sehen Sie das Arbeitsbereichs-Dashboard, das Ihnen einen Überblick über alle Notizen in den diesem Arbeitsbereich zugewiesenen Assets bietet, mit mehreren Dropdown-Menüs zur Auswahl nach verschiedenen Notizenattributen. Hier können Sie auch die von der KI vorgeschlagenen Notizen akzeptieren oder löschen. Außerdem können Sie alle Notizen aus dieser Ansicht exportieren.</p>
 <p>In den Menüs unten finden Sie:</p>
 <ul>
 <li><strong>Assets</strong> – Verwalten Sie die diesem Arbeitsbereich zugewiesenen Dateien und fügen Sie neue hinzu.  </li>
@@ -709,7 +709,7 @@ Durch Klicken auf eine Menüoption wird ein <strong>Seitenbereich</strong> auf d
 <p>Mehrere Benutzer können gleichzeitig ohne Besprechung auf einen Arbeitsbereich zugreifen. Öffentliche Arbeitsbereiche und Zugriffseinstellungen für Besprechungen bieten alternative Zugriffsmöglichkeiten.  </p>
 </blockquote>
 </li>
-<li><strong>Bericht</strong> – Erstellen Sie mithilfe einer Inspektionsvorlage einen Bericht zu ausgewählten Assets des Arbeitsbereichs. Die Antworten werden von der KI auf der Grundlage der Audiospuren in den ausgewählten Videos generiert und können bearbeitet werden.  </li>
+<li><strong>Bericht</strong> – Erstellen Sie mithilfe einer Inspektionsvorlage einen Bericht zu ausgewählten Assets des Arbeitsbereichs. Die Antworten werden von der KI auf Basis der Audiospuren in den ausgewählten Videos generiert und können bearbeitet werden.  </li>
 </ul>
 <p><img alt="Avatour-Arbeitsbereichsbericht und Objekt-Auswahl" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-asset-selection-and-workspace-report.png" /> <em>Arbeitsbereichsbericht und Objekt-Auswahl</em></p>
 <ul>
@@ -721,7 +721,7 @@ Durch Klicken auf eine Menüoption wird ein <strong>Seitenbereich</strong> auf d
 <li><strong>Hinzufügen</strong> – Erstellen Sie eine Einladung mit Avatour. Änderungen am Kalendereintrag werden jedoch möglicherweise nicht korrekt aktualisiert. Es empfiehlt sich daher, die Einladung über die oben genannten Optionen <strong>Besprechungslink kopieren</strong> und <strong>Mit externem Kalender einladen</strong> zu versenden.</li>
 </ul>
 </li>
-<li><strong>Einstellungen</strong> – Konfigurieren Sie die Standardwerte für den Arbeitsbereich und Besprechungen:</li>
+<li><strong>Einstellungen</strong> – Konfigurieren Sie die Standardeinstellungen für den Arbeitsbereich und Besprechungen:</li>
 </ul>
 <p><img alt="Avatour-Einstellungen – Arbeitsbereichsansicht" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-workspace-settings.png" /> <em>Arbeitsbereichseinstellungen</em></p>
 <p><strong>Arbeitsbereichseinstellungen</strong></p>
@@ -731,12 +731,12 @@ Durch Klicken auf eine Menüoption wird ein <strong>Seitenbereich</strong> auf d
 </ul>
 <p><img alt="E-Mail-Benachrichtigungen – Beispiel" src="https://res.cloudinary.com/avatour/image/upload/c_crop,h_600,w_600,x_170,y_60,f_auto,q_auto/avatour-screenshot-email-notification.png" /> <em>Beispiel für E-Mail-Benachrichtigungen</em></p>
 <ul>
-<li><strong>Öffentlicher Arbeitsbereich</strong> – Jeder, der über den Link verfügt, kann die Assets direkt einsehen.</li>
+<li><strong>Öffentlicher Arbeitsbereich</strong> – Jeder, der über den Link verfügt, kann die Inhalte direkt einsehen.</li>
 </ul>
 <p><strong>Besprechungseinstellungen</strong></p>
 <ul>
 <li><strong>Authentifizierung erforderlich</strong> – Teilnehmer müssen sich anmelden.  </li>
-<li><strong>Gastzugang zulassen</strong> – Nicht registrierten Benutzern wird das Anzeigen von Assets gestattet. </li>
+<li><strong>Gastzugang zulassen</strong> – Nicht registrierten Nutzern wird das Anzeigen von Assets gestattet. </li>
 <li><strong>Aufzeichnung automatisch starten / Manuell starten</strong> – Wählen Sie aus, ob Besprechungen automatisch aufgezeichnet oder manuell gestartet werden sollen. </li>
 <li><strong>Moderator erforderlich</strong> – Der Moderator muss Teilnehmer zulassen; das Meeting endet, wenn der Moderator das Meeting verlässt.</li>
 <li><strong>Zugang für Zuschauer zulassen</strong> – Teilnahme ohne Mikrofon oder Kamera; Kommunikation über den Chat. Bei Aktivierung wird ein Meeting-Link für Zuschauer angezeigt.</li>
@@ -747,8 +747,8 @@ Durch Klicken auf eine Menüoption wird ein <strong>Seitenbereich</strong> auf d
 <p>Einstellungen können kombiniert werden (z. B. kein Gastgeber erforderlich, aber passwortgeschützt).</p>
 </blockquote>
 <hr />
-<h4 id="422-assets">4.2.2 Assets</h4>
-<p>Verwalten Sie alle 360°-/2D-Videos (MP4, MOV), Bilder (PNG, JPEG/JPG, HEIC, GIF, BMP, TIFF) und PDFs. Medien hoch- und herunterladen, Arbeitsbereichen zuweisen, für andere Benutzer freigeben, umbenennen, Berichte drucken/herunterladen, Gesichtsunschärfe aktivieren und KI-Zusammenfassung nutzen.</p>
+<h4 id="422-medien">4.2.2 Medien</h4>
+<p>Verwalten Sie alle 360°-/2D-Videos (MP4, MOV und Insta360 INSV), Bilder (PNG, JPEG/JPG, HEIC, GIF, BMP, TIFF und Insta360 INSP) sowie PDFs. Assets hoch- und herunterladen, Arbeitsbereichen zuweisen, für andere Benutzer freigeben, umbenennen, Berichte drucken/herunterladen, Gesichtsunschärfe aktivieren und KI-Zusammenfassungen erstellen. Insta360-Dateien werden automatisch in der Cloud zusammengefügt und können auch direkt über die Avatour Camera Control App hochgeladen werden (siehe Abschnitt 5.4.4).</p>
 <p><img alt="Avatour-Webkonsole – Hauptmenüpunkt „Assets“" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-main-menu-assets.png" /> <em>Hauptmenüpunkt „Assets“</em></p>
 <p>Sie können auch den HTML-Code generieren, um eine öffentliche Einbettung eines Assets zu ermöglichen, z. B. auf Ihrer Website. Aktivieren Sie einfach das Kontrollkästchen „Öffentliche Einbettung aktivieren“ und klicken Sie anschließend auf „Speichern“, um den Code zu erhalten.</p>
 <p><img alt="Avatour-Webkonsole – Hauptmenüpunkt „Assets“" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-main-menu-assets-embed-code.png" /> <em>Hauptmenüpunkt „Assets“</em></p>
@@ -762,10 +762,10 @@ Durch Klicken auf eine Menüoption wird ein <strong>Seitenbereich</strong> auf d
 <p><img alt="Avatour-Webkonsole – Hauptmenüpunkt „Konto“" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-main-menu-account-2-of-3.png" /> <em>Kontoübersicht – Verwaltung der Arbeitsbereichszugriffe</em></p>
 <p><img alt="Avatour-Webkonsole – Hauptmenüpunkt „Konto“" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-main-menu-account-3-of-3.png" /> <em>Kontoübersicht – Untere Abschnitte</em></p>
 <h4 id="425-analysen">4.2.5 Analysen</h4>
-<p>Bietet Einblicke in Besprechungen, die Nutzung des Arbeitsbereichs und ROI-Kennzahlen.</p>
-<p><img alt="Avatour-Webkonsole – Hauptmenüpunkt „Analytik“ (1 von 3)" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1794224327/avatour-screenshot-main-menu-analytics-1-of-3.png" /> <em>Analysen – Live-Meetings und Arbeitsbereichs-Nutzung</em></p>
-<p><img alt="Avatour-Webkonsole – Hauptmenüpunkt „Analytik“ (2 von 3)" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1794402103/avatour-screenshot-main-menu-analytics-2-of-3.png" /> <em>Aktivität im Arbeitsbereich und aufgerufene Inhalte</em></p>
-<p><img alt="Avatour-Webkonsole – Hauptmenüpunkt „Analytik“ (3 von 3)" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1794384113/avatour-screenshot-main-menu-analytics-3-of-3.png" /> <em>Einsparungen und Nutzung von Gerätelizenzen</em> </p>
+<p>Bietet Einblicke in Meetings, die Nutzung des Arbeitsbereichs und ROI-Kennzahlen.</p>
+<p><img alt="Avatour-Webkonsole – Hauptmenüpunkt „Analytik“ (1 von 3)" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1794224327/avatour-screenshot-main-menu-analytics-1-of-3.png" /> <em>Analytik – Live-Meetings und Arbeitsbereichsaktivität</em></p>
+<p><img alt="Avatour-Webkonsole – Hauptmenüpunkt „Analytik“ (2 von 3)" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1794402103/avatour-screenshot-main-menu-analytics-2-of-3.png" /> <em>Aktivität im Arbeitsbereich und aufgerufene Assets</em></p>
+<p><img alt="Avatour-Webkonsole – Hauptmenüpunkt „Analytics“ (3 von 3)" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1794384113/avatour-screenshot-main-menu-analytics-3-of-3.png" /> <em>Einsparungen und Nutzung von Gerätelizenzen</em> </p>
 <h2 id="onsite-how-to-use-the-avatour-turnkey-kit">5. Vor Ort – So verwenden Sie das Avatour-Komplettpaket</h2>
 <h3 id="51-erste-schritte">5.1 Erste Schritte</h3>
 <p>Hier finden Sie eine sehr umfassende Online-Anleitung für Ihre ersten Schritte mit dem Avatour Turnkey Kit: <a href="https://avatour.com/quickstart-panox-v2" target="_blank" rel="noopener">Schnellstartanleitung – Avatour Turnkey Kit 3.1 (Einrichtung des Pilot PanoX V2)</a></p>
@@ -778,7 +778,7 @@ Durch Klicken auf eine Menüoption wird ein <strong>Seitenbereich</strong> auf d
 <p>Der interne Akku der Kamera hält 30–45 Minuten. Wenn der Akku fast leer ist, wird eine Warnmeldung angezeigt. Mit einem externen Akku können Sie die Betriebszeit verlängern und sogar unbegrenzt nutzen, da Sie die Akkus während des Betriebs austauschen können.</p>
 <ul>
 <li>
-<p><strong>Falls Ihr Set einen Ulanzi-Akku enthält:</strong> Befestigen Sie ihn zwischen dem Stativfuß und dem ausziehbaren Stab und schließen Sie den Akku dann über USB-C an die Kamera an.  </p>
+<p><strong>Wenn Ihr Set einen Ulanzi-Akku enthält:</strong> Befestigen Sie ihn zwischen dem Stativfuß und dem ausziehbaren Stab und schließen Sie den Akku dann über USB-C an die Kamera an.  </p>
 </li>
 <li>
 <p><strong>Wenn Ihr Set einen Telesin-Akustab enthält:</strong> Befestigen Sie die Kamera direkt am ausziehbaren Telesin-Akustab und schließen Sie sie über USB-C an.  </p>
@@ -792,15 +792,15 @@ Durch Klicken auf eine Menüoption wird ein <strong>Seitenbereich</strong> auf d
 </ol>
 <p><strong>Wichtige Hinweise:</strong> </p>
 <blockquote>
-<p>Wir empfehlen, den externen Akku immer von Beginn an zu verwenden, insbesondere bei Live-Meetings. </p>
+<p>Wir empfehlen, den externen Akku von Anfang an zu verwenden, insbesondere bei Live-Meetings. </p>
 <p>Sie können jeden beliebigen externen Akku verwenden, aber die oben genannten Akku-Lösungen lassen sich gut mit der 360°-Kamera kombinieren. </p>
-<p>Sie können die 360°-Kamera auch direkt an das Stromnetz anschließen, was jedoch die Mobilität einschränkt.</p>
+<p>Sie können die 360°-Kamera auch direkt an das Stromnetz anschließen, dies schränkt jedoch die Mobilität ein.</p>
 </blockquote>
-<h4 id="audio-hinweise-für-live-meetings-und-aufnahmen">Audio-Hinweise für Live-Meetings und Aufnahmen</h4>
+<h4 id="audio-hinweise-für-live-meetings-und-aufzeichnungen">Audio-Hinweise für Live-Meetings und Aufzeichnungen</h4>
 <ul>
 <li><strong>Lauter Umgebung:</strong> 
-  Verwenden Sie die im Lieferumfang enthaltenen Shokz-Kopfhörer für eine klare Audioaufnahme. </li>
-<li><strong>Ein-/Ausschalten:</strong> Halten Sie die „+“-Taste 3 Sekunden lang gedrückt (blaue LED = ein, rote LED = aus).  <ul>
+  Verwenden Sie die im Lieferumfang enthaltenen Shokz-Kopfhörer für eine klare Tonaufnahme. </li>
+<li><strong>Ein-/Ausschalten:</strong> Halten Sie die Taste „+“ 3 Sekunden lang gedrückt (blaue LED = ein, rote LED = aus).  <ul>
 <li><strong>Bluetooth-Kopplungsmodus:</strong> Halten Sie bei ausgeschaltetem Headset die Taste „+“ 5 Sekunden lang gedrückt (LED blinkt blau/rot). </li>
 </ul>
 </li>
@@ -808,20 +808,18 @@ Durch Klicken auf eine Menüoption wird ein <strong>Seitenbereich</strong> auf d
 <p><strong>Lautstärke:</strong> Verwenden Sie die Tasten „+“ und „-“.  </p>
 </li>
 <li>
-<p><strong>Leise Umgebungen / mehrere Teilnehmer in der Nähe der Kamera:</strong> 
-  Verwenden Sie den NoxGear-Anstecklautsprecher. Er bietet zwar nicht die gleiche Klangqualität wie Konferenzlautsprecher (z. B. Jabra Speak), lässt sich aber einfach an Ihrem Hemd befestigen und nimmt Stimmen in der Nähe effektiv auf.  </p>
-<ul>
-<li><strong>Ein-/Ausschalten:</strong> Halten Sie die Wiedergabe-/Pause-Taste 2 Sekunden lang gedrückt. </li>
+<p><strong>Ruhigere Umgebungen / mehrere Teilnehmer in der Nähe der Kamera:</strong> 
+  Verwenden Sie den NoxGear-Aufstecklautsprecher. Er bietet zwar nicht die gleiche Klangqualität wie Konferenzlautsprecher (z. B. Jabra Speak), lässt sich aber einfach am Hemd befestigen und nimmt Stimmen in der Nähe effektiv auf. </p>
+</li>
+<li><strong>Ein-/Ausschalten:</strong> Halten Sie die Wiedergabe-/Pause-Taste 2 Sekunden lang gedrückt.  <ul>
+<li><strong>Bluetooth-Kopplungsmodus:</strong> Wechselt beim Einschalten automatisch in den Kopplungsmodus (LED blinkt blau/rot; leuchtet blau, wenn die Kopplung hergestellt ist). </li>
 </ul>
 </li>
 <li>
-<p><strong>Bluetooth-Kopplungsmodus:</strong> Wechselt beim Einschalten automatisch in den Kopplungsmodus (LED blinkt blau/rot; leuchtet blau, wenn die Kopplung hergestellt ist).  </p>
-<ul>
-<li><strong>Lautstärke:</strong> Verwenden Sie die Tasten „+“ und „-“.  </li>
-</ul>
+<p><strong>Lautstärke:</strong> Verwenden Sie die Tasten „+“ und „-“.  </p>
 </li>
 <li>
-<p><strong>Verwendung eines eigenen Geräts:</strong> Wenn Sie ein alternatives Gerät bevorzugen (z. B. einen Konferenzlautsprecher oder ein persönliches Headset), können Sie es über die Kamera koppeln: Einstellungen → Bluetooth.</p>
+<p><strong>Verwendung eines eigenen Geräts:</strong> Wenn Sie ein alternatives Gerät bevorzugen (z. B. einen Konferenzlautsprecher oder ein eigenes Headset), können Sie es über die Kamera koppeln: Einstellungen → Bluetooth.</p>
 </li>
 </ul>
 <p><strong>Wichtige Hinweise:</strong> </p>
@@ -830,7 +828,7 @@ Durch Klicken auf eine Menüoption wird ein <strong>Seitenbereich</strong> auf d
 <p>Bleiben Sie unbedingt innerhalb der Reichweite der Bluetooth-Verbindung, da Sie sonst Gefahr laufen, die Audioverbindung zu verlieren. </p>
 </blockquote>
 <h4 id="konnektivität">Konnektivität</h4>
-<p><strong>Bevor Sie beginnen:</strong> Stellen Sie eine Internetverbindung sicher über:</p>
+<p><strong>Bevor Sie beginnen:</strong> Stellen Sie eine Internetverbindung her über:</p>
 <ul>
 <li><strong>Lokales WLAN</strong> (bevorzugt)</li>
 <li><strong>Mobilfunknetz</strong> (außerhalb der WLAN-Reichweite)</li>
@@ -838,13 +836,13 @@ Durch Klicken auf eine Menüoption wird ein <strong>Seitenbereich</strong> auf d
 <p><strong>Empfohlene Bandbreite:</strong> 10 Mbit/s Upload/Download für vollständiges 360°-Streaming (~5 Mbit/s). Eine geringere Bandbreite (1–2 Mbit/s) funktioniert nur im Stillstand.</p>
 <h5 id="netzwerkgeschwindigkeit-testen">Netzwerkgeschwindigkeit testen</h5>
 <ul>
-<li><strong>Test an einem Standort:</strong> Verwenden Sie einen beliebigen Geschwindigkeitsmesser, den Sie normalerweise nutzen (z. B. <a href="https://www.speedtest.net" target="_blank" rel="noopener">Speedtest</a>), um sowohl die Upload- als auch die Download-Bandbreite zu überprüfen.   </li>
-<li><strong>Test beim Gehen durch den Standort:</strong> In der Kamera: Einstellungen → Netzwerk → Verbindungstest. Gehen Sie durch den gesamten Raum, um die Abdeckung und die Bandbreite zu überprüfen.</li>
+<li><strong>Test an einem Standort:</strong> Verwende einen beliebigen Geschwindigkeitstest, den du normalerweise nutzt (z. B. <a href="https://www.speedtest.net" target="_blank" rel="noopener">Speedtest</a>), um sowohl die Upload- als auch die Download-Bandbreite zu überprüfen.   </li>
+<li><strong>Test beim Gehen durch den Standort:</strong> Über die Kamera: Einstellungen → Netzwerk → Verbindungstest. Gehen Sie durch den gesamten Raum, um die Abdeckung und die Bandbreite zu überprüfen.</li>
 </ul>
 <h5 id="lokales-wlan">Lokales WLAN</h5>
 <ul>
 <li>Für stabile Verbindungen dringend empfohlen.  </li>
-<li>Falls die IT-Abteilung eine Whitelist-Eintragung verlangt, finden Sie die MAC-Adresse unter: Einstellungen → Info → WLAN-Adresse.</li>
+<li>Falls die IT-Abteilung eine Whitelist erfordert, finden Sie die MAC-Adresse hier: Einstellungen → Info → WLAN-Adresse.</li>
 </ul>
 <h5 id="mobilfunknetz">Mobilfunknetz</h5>
 <p><strong>Option A: Im Kit enthaltener Hotspot &amp; SIM-Karte</strong>  </p>
@@ -864,54 +862,56 @@ Durch Klicken auf eine Menüoption wird ein <strong>Seitenbereich</strong> auf d
 - Verwenden Sie Ihr eigenes Smartphone oder einen dedizierten Hotspot.  </p>
 <p><strong>Wichtige Hinweise:</strong>  </p>
 <blockquote>
-<p>Halten Sie den Hotspot ausgeschaltet, solange eine WLAN-Verbindung besteht; aktivieren Sie ihn nur, wenn Sie sich außerhalb der Reichweite befinden. Das Betriebssystem der Kamera wechselt je nach Signalstärke dynamisch zwischen WLAN-Netzwerken und wechselt möglicherweise versehentlich zum Hotspot, selbst wenn WLAN verfügbar ist.</p>
-<p>Halten Sie den Hotspot immer in direkter Sichtlinie zur 360°-Kamera, legen Sie ihn z. B. nicht in die Gesäßtasche Ihrer Hose, da Ihr eigener Körper die Sicht behindern würde.</p>
+<p>Halten Sie den Hotspot ausgeschaltet, solange eine WLAN-Verbindung besteht; aktivieren Sie ihn erst, wenn Sie sich außerhalb der Reichweite befinden. Das Betriebssystem der Kamera wechselt je nach Signalstärke dynamisch zwischen WLAN-Netzwerken und wechselt möglicherweise versehentlich zum Hotspot, selbst wenn WLAN verfügbar ist.</p>
+<p>Halten Sie den Hotspot stets in direkter  Sichtverbindung zur 360°-Kamera, legen Sie ihn z. B. nicht in die , da Ihr eigener Körper die Verbindung behindern würde.</p>
 <p>Mobilfunknetze können die Bandbreite unerwartet drosseln. Erkundigen Sie sich bei Ihrem Mobilfunkanbieter nach den Limits Ihres Datentarifs oder wenden Sie sich an den Avatour-Support, wenn Sie unseren Hotspot und unsere SIM-Karte nutzen.</p>
 <p>In manchen Fällen bieten 4G-/LTE-Netze möglicherweise ein besseres Signal als 5G-Netze. Testen Sie immer beide.</p>
 </blockquote>
 <h5 id="situationen-mit-geringer-bandbreite">Situationen mit geringer Bandbreite</h5>
 <ul>
 <li>Nehmen Sie Standortvideos vorab auf, um sie später abzuspielen (<a href="https://avatour.com/support/how-do-you-record-and-upload-360-videos-with-the-avatour-app" target="_blank" rel="noopener">Anleitung zur Aufnahme</a>).  </li>
-<li>Geben Sie den Live-Stream einer Smartphone-Kamera weiter, um Bereiche mit geringer Bandbreite (0,1–0,3 Mbit/s Upload) zu ergänzen.</li>
+<li>Geben Sie den Kamerastream eines Smartphones weiter, um Bereiche mit geringer Bandbreite (0,1–0,3 Mbit/s Upload) zu ergänzen.</li>
 </ul>
 <h5 id="keine-verbindung">Keine Verbindung</h5>
 <ul>
 <li>Es können nur vorab aufgezeichnete Videos verwendet werden (<a href="https://avatour.com/support/how-do-you-record-and-upload-360-videos-with-the-avatour-app" target="_blank" rel="noopener">Anleitung zur Aufzeichnung</a>).</li>
 </ul>
 <h4 id="weitere-teilnehmer-vor-ort--bewährte-vorgehensweisen">Weitere Teilnehmer vor Ort – Bewährte Vorgehensweisen</h4>
-<p>Wenn mehrere Teilnehmer von demselben Standort aus wie die 360°-Kamera an einem Live-Avatour-Meeting teilnehmen, ist ein sorgfältiges Management von <strong>Audio und Bandbreite</strong> entscheidend:  </p>
+<p>Wenn mehrere Teilnehmer von demselben Standort wie die 360°-Kamera aus an einem Live-Avatour-Meeting teilnehmen, ist ein sorgfältiges Management von <strong>Audio und Bandbreite</strong> entscheidend:  </p>
 <ul>
 <li>Jedes vor Ort verbundene Smartphone, Tablet oder Laptop beansprucht Netzwerkbandbreite und kann die Übertragung der 360°-Kamera beeinträchtigen.  </li>
 <li>Mehrere Mikrofone und Lautsprecher im selben Raum können <strong>Audio-Rückkopplungen</strong> verursachen, was das Meeting-Erlebnis für alle Teilnehmer unangenehm macht.</li>
 </ul>
-<p>Befolgen Sie zur Bewältigung dieser Herausforderungen die folgenden <strong>Best Practices</strong>:</p>
+<p>Befolgen Sie zur Bewältigung dieser Herausforderungen die folgenden <strong>Bewährten Vorgehensweisen</strong>:</p>
 <ul>
 <li><strong>Verwenden Sie kabelgebundene oder kabellose Kopfhörer:</strong> Vorzugsweise mit Geräuschunterdrückung, um Echo und Rückkopplungen zu vermeiden.  </li>
-<li><strong>Vor-Ort-Modus:</strong> Nehmen Sie im Vor-Ort-Modus an der Besprechung teil, wenn Sie sich physisch in der Nähe der 360°-Kamera befinden, da dieser Modus für den Einsatz vor Ort optimiert ist:<ul>
-<li>Schaltet das Mikrofon und den Lautsprecher des Teilnehmers standardmäßig stumm.</li>
+<li><strong>Vor-Ort-Modus:</strong> Nehmen Sie im Vor-Ort-Modus am Meeting teil, wenn Sie sich physisch in der Nähe der 360°-Kamera befinden, da dieser Modus für den Einsatz vor Ort optimiert ist:<ul>
+<li>Das Mikrofon und der Lautsprecher des Teilnehmers werden standardmäßig stummgeschaltet.</li>
 <li>Das Kamerabild des Teilnehmers wird <strong>nicht</strong> übertragen.</li>
 <li>Das Bild der 360°-Kamera wird im Browser des Teilnehmers <strong>nicht</strong> angezeigt.</li>
 <li>Schont die Netzwerkbandbreite und stellt sicher, dass der 360°-Kamera die maximal verfügbare Upload-Bandbreite für den Live-Stream zur Verfügung steht.</li>
 <li>Nützlich, wenn ein Nutzer bestimmte Details zeigen möchte; Sie <strong>können Ihr Kamerabild zurücksenden</strong>, um gezielte Ansichten zu ermöglichen.</li>
 </ul>
 </li>
-<li><strong>Stummschalten, wenn Sie nicht aktiv sprechen:</strong> Verhindert unerwünschte Rückkopplungen und Ablenkungen.</li>
-<li><strong>Verwenden Sie nach Möglichkeit ein separates Netzwerk:</strong> Verbinden Sie Ihr Smartphone mit einem anderen Netzwerk als dem der Kamera, um Störungen zu reduzieren.</li>
+<li><strong>Stummschaltung, wenn Sie nicht aktiv sprechen:</strong> Verhindert unerwünschte akustische Rückkopplungen und Ablenkungen.</li>
+<li><strong>Wenn möglich, ein separates Netzwerk nutzen:</strong> Verbinden Sie Ihr Smartphone mit einem anderen Netzwerk als dem der Kamera, um Interferenzen zu reduzieren.</li>
 </ul>
-<p>Die Befolgung dieser Richtlinien gewährleistet eine reibungslose, qualitativ hochwertige Live-Tour sowohl für Teilnehmer vor Ort als auch für Fernteilnehmer.</p>
-<h3 id="53-avatour-kamera-app">5.3 Avatour-Kamera-App</h3>
-<p>Hier sehen Sie (1) das Hauptmenü, (2) die Einstellungen und (3) die Netzwerkeinstellungen. – Drei Menüs](https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1795447938/avatour-screenshot-cam-app-3-menu-screens.png) <em>Avatour 360°-Kamera-App – 3 Menüs</em></p>
-<p><strong>Schnellaufnahme</strong> – Für die bequeme Offline-Aufnahme von 360°-Videos auf die SD-Speicherkarte in der 360°-Kamera. - Eine ausführliche Beschreibung finden Sie unter <a href="https://avatour.com/support/how-do-you-record-and-upload-360-videos-with-the-avatour-app" target="_blank" rel="noopener">Wie nimmt man mit der Avatour-App 360°-Videos auf und lädt sie hoch?</a>. Wir empfehlen die Verwendung eines externen Audiogeräts (verbunden über Bluetooth). Hinweis: Sie können den Aufnahmewinkel auch von 360° auf 270°, 180° sowie auf Standard-2D-Videos und -Bilder ändern, z. B. um den Fokus zu setzen oder vertrauliche Bereiche auszublenden – wechseln Sie dazu einfach im QC-Bildschirm den Modus in der unteren rechten Ecke (<em>dies ist jedoch nur möglich, wenn in den Einstellungen für „Quick Capture“ eine 4K-Auflösung ausgewählt wurde – siehe unten</em>)</p>
-<p><strong>Live-Meeting</strong> – Für Live-360°-Videokonferenzen. Sie sehen Ihre Arbeitsbereiche; wenn Sie auf einen davon klicken, wird der Live-Videostream von der 360°-Kamera gestartet. Bevor Sie mit Ihrer 360°-Kamera am Meeting teilnehmen können, müssen Sie ein Audiogerät über Bluetooth verbinden. Eine detaillierte Beschreibung finden Sie unter <a href="https://avatour.com/support/how-to-start-a-live-capture-meeting-with-your-pilot-camera" target="_blank" rel="noopener">Wie starte ich ein Live-Capture-Meeting mit Ihrer Pilot-Kamera?</a></p>
-<p>Wenn Sie ein Live-Capture-Meeting mit Ihrer 360°-Kamera veranstalten, stehen Ihnen ähnliche Meeting-Tools zur Verfügung wie bei der Teilnahme am Meeting über einen Browser. Hier finden Sie eine Übersicht über die verschiedenen Bildschirme, auf die Sie während eines Live-Meetings Zugriff haben. Wischen Sie einfach zur Seite, um die Ansichten zu wechseln.</p>
-<p><img alt="Avatour 360°-Kamera-App – Drei Menüs" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1792394922/avatour-screenshot-cam-app-5-live-meeting-screens.png" /> <em>Avatour 360°-Kamera-App – 5 Bildschirme während eines Live-Meetings</em></p>
+<p>Die Befolgung dieser Richtlinien gewährleistet eine reibungslose, qualitativ hochwertige Live-Tour sowohl für Teilnehmer vor Ort als auch für Remote-Teilnehmer.</p>
+<h3 id="avatour-360-camera-app">5.3 Avatour 360° Camera App</h3>
+<p>Die Avatour 360° Camera App läuft auf dem Pano X V2 selbst. Sie können die Kamera auch von Ihrem Smartphone aus mit der Avatour Camera Control App steuern (siehe Abschnitt 5.4.2) steuern, doch das Hochladen erfolgt weiterhin hier, in der Galerie der Kamera.</p>
+<p>Hier sehen Sie (1) das Hauptmenü, (2) die Einstellungen und (3) die Netzwerkeinstellungen.</p>
+<p><img alt="Avatour 360° Camera App – Drei Menüs" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1795447938/avatour-screenshot-cam-app-3-menu-screens.png" /> <em>Avatour 360° Camera App – 3 Menüs</em></p>
+<p><strong>Schnellaufnahme</strong> – Für die bequeme Offline-Aufnahme von 360°-Videos auf die SD-Speicherkarte in der 360°-Kamera. – Eine ausführliche Beschreibung finden Sie unter <a href="https://avatour.com/support/how-do-you-record-and-upload-360-videos-with-the-avatour-app" target="_blank" rel="noopener">Wie nimmt man 360°-Videos mit der Avatour-App auf und lädt sie hoch?</a>. Wir empfehlen die Verwendung eines externen Audiogeräts (über Bluetooth verbunden). Hinweis: Sie können den Aufnahmewinkel auch von 360° auf 270°, 180° sowie auf Standard-2D-Videos und -Bilder umstellen, z. B. um den Fokus anzupassen oder vertrauliche Bereiche auszublenden – wechseln Sie dazu einfach im QC-Bildschirm einmal den Modus in der unteren rechten Ecke (<em>dies ist jedoch nur möglich, wenn in den Einstellungen für „Quick Capture“ eine 4K-Auflösung ausgewählt wurde – siehe unten</em>)</p>
+<p><strong>Live-Meeting</strong> – Für Live-360°-Videokonferenzen. Sie sehen Ihre Arbeitsbereiche; wenn Sie auf einen davon klicken, wird der Live-Videostream von der 360°-Kamera gestartet. Bevor Sie mit Ihrer 360°-Kamera am Meeting teilnehmen können, müssen Sie ein Audiogerät über Bluetooth verbinden. Eine detaillierte Beschreibung finden Sie unter <a href="https://avatour.com/support/how-to-start-a-live-capture-meeting-with-your-pilot-camera" target="_blank" rel="noopener">So starten Sie ein Live-Capture-Meeting mit Ihrer Pilot-Kamera?</a></p>
+<p>Wenn Sie ein Live-Capture-Meeting mit Ihrer 360°-Kamera veranstalten, stehen Ihnen ähnliche Meeting-Tools zur Verfügung wie bei der Teilnahme am Meeting über einen Browser. Hier finden Sie eine Übersicht über die verschiedenen Bildschirme, auf die Sie während eines Live-Meetings zugreifen können. Wischen Sie einfach zur Seite, um die Ansichten zu wechseln.</p>
+<p><img alt="Avatour 360° Camera App – Drei Menüs" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1792394922/avatour-screenshot-cam-app-5-live-meeting-screens.png" /> <em>Avatour 360° Camera App – 5 Bildschirme während eines Live-Meetings</em></p>
 <p>Wenn du auf den Bildschirm tippst, erhältst du Zugriff auf einige Einstellungen, von denen die meisten bereits oben beschrieben wurden. Hier ist eine weitere Übersicht.</p>
-<p><img alt="Avatour 360°-Kamera-App – Einstellungen während Live-Meetings" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1792394922/avatour-screenshot-cam-app-5-live-meeting-settings-screens.png" /> <em>Avatour 360°-Kamera-App – Einstellungen während Live-Meetings</em></p>
-<p>Die Option „Bewegung optimieren“ ist vor allem für den Fall gedacht, dass Zuschauer VR-Headsets verwenden, um das potenzielle Risiko von Bewegungsübelkeit und Bildverwacklungen zu verringern. Die Funktionen „Richtungssperre“ und das Ändern des Videowinkels wurden oben beschrieben.</p>
-<p><strong>Galerie</strong> – Hier finden Sie alle Ihre 360°-Videos und -Bilder, die zum Hochladen in die Avatour-Webkonsole bereit sind – es sind keine zusätzlichen manuellen Schritte wie das Zusammenfügen oder die Konvertierung von Dateiformaten erforderlich. Sie können Assets in großen Mengen hochladen und löschen – tippen Sie dazu oben auf dem Bildschirm auf „Auswählen“. Vor dem Hochladen können Sie verschiedene Verarbeitungsschritte auswählen, wie z. B. „Gesichter unscharf machen“, eine „KI-Zusammenfassung“ erstellen und das Audiosignal mit „Sprachverbesserung“ optimieren. Sie können sogar einen Arbeitsbereich auswählen, dem das Asset zugeordnet werden soll – es wird natürlich auch im allgemeinen Asset-Bereich der Webkonsole angezeigt.</p>
+<p><img alt="Avatour 360° Camera App – Einstellungen während Live-Meetings" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1792394922/avatour-screenshot-cam-app-5-live-meeting-settings-screens.png" /> <em>Avatour 360° Camera App – Einstellungen während Live-Meetings</em></p>
+<p>Die Option „Bewegung optimieren“ ist vor allem für den Fall gedacht, dass Zuschauer VR-Headsets verwenden, um das potenzielle Risiko von Bewegungsübelkeit und Bildverwacklungen zu verringern. Die Richtungssperre und das Ändern des Videowinkels wurden oben beschrieben.</p>
+<p><strong>Galerie</strong> – Hier finden Sie alle Ihre 360°-Videos und -Bilder, die zum Hochladen in die Avatour-Webkonsole bereit sind – es sind keine zusätzlichen manuellen Schritte wie das Zusammenfügen oder die Konvertierung von Dateiformaten erforderlich. Sie können Assets in großen Mengen hochladen und löschen – tippen Sie dazu oben auf dem Bildschirm auf „Auswählen“. Vor dem Hochladen können Sie verschiedene Verarbeitungsschritte auswählen, wie z. B. „Gesichter unscharf machen“, eine „KI-Zusammenfassung“ erstellen und das Audiosignal mit „Sprachverbesserung“ optimieren. Sie können sogar einen Arbeitsbereich auswählen, dem das Asset zugeordnet werden soll – es befindet sich natürlich auch im allgemeinen Asset-Bereich der Webkonsole.</p>
 <p><strong>Einstellungen</strong> – In den Einstellungen stehen Ihnen folgende Optionen zur Verfügung:</p>
 <ul>
-<li><strong>Netzwerk</strong>: Mit dieser Option können Sie das WLAN-Netzwerk ändern, mit dem die Kamera verbunden ist, oder einen Netzwerkverbindungstest durchführen, um Ihren Streaming-Durchsatz anzuzeigen</li>
+<li><strong>Netzwerk</strong>: Mit dieser Option können Sie das WLAN-Netzwerk ändern, mit dem die Kamera verbunden ist, oder einen Netzwerkverbindungstest durchführen, um Ihren Streaming-Durchsatz anzuzeigen.</li>
 <li><strong>Bluetooth-Audio</strong>: Verbinden Sie hier beliebige Bluetooth-Audiogeräte für Live-Meetings (erforderlich) und Quick Capture (dringend empfohlen). Das integrierte Mikrofon und der Lautsprecher der Kamera sind nicht besonders leistungsstark.</li>
 <li>
 <p><strong>Live-Aufnahme</strong>: Passen Sie Ihre Live-Aufnahme-Einstellungen je nach verfügbarer Bandbreite, der VR-Empfindlichkeit des Gastes oder je nachdem, ob die Schutzlinsen Ihrer Kamera installiert sind, an:</p>
@@ -919,28 +919,28 @@ Durch Klicken auf eine Menüoption wird ein <strong>Seitenbereich</strong> auf d
 <li><strong>Zielbildrate (optional)</strong>: Passen Sie die Bildrate für Ihr Live-Capture-Video zwischen 15 fps, 24 fps und 30 fps an. Höhere Bildraten sorgen für ein flüssigeres Video, erfordern jedoch mehr Upload-Bandbreite. Standard: 15 fps</li>
 <li><strong>Zielbitrate</strong>: Hiermit können Sie die maximale Streaming-Bitrate für Ihre Live-Aufnahme erhöhen oder verringern. Sie können Ihre Zielbitrate zwischen 1 Mbit/s und 10 Mbit/s einstellen. Höhere Bitraten führen zu einer höheren Videoauflösung, erfordern jedoch mehr Upload-Bandbreite. Standard: 5 Mbit/s</li>
 <li><strong>Bewegung optimieren</strong>: Diese Option verringert die Bildrate des Videos, wodurch die Upload-Bandbreite Ihres Netzwerks weniger belastet wird, und erhöht Ihre Streaming-Bitrate. Zudem hilft diese Option dabei, Bewegungsübelkeit bei VR-Teilnehmern zu reduzieren. Standard: Aus</li>
-<li><strong>Richtungssperre</strong>: Hiermit wird die 360°-Aufnahme „gesperrt“, unabhängig davon, wie Sie die 360°-Kamera bewegen. Wenn Sie möchten, dass sich das 360°-Video mit der Kamerabewegung mitbewegt – z. B. wenn Sie mit dem vorderen Objektiv auf etwas „zeigen“ möchten –, stellen Sie die Richtungssperre auf „Nein“ ein. Dann verhält sich die Kamera wie eine herkömmliche Kamera, was für Führungen möglicherweise praktischer ist. Standard: Ja</li>
-<li><strong>Anfangsausrichtung</strong>: Wenn Sie die Richtungssperre auf „Nein“ setzen, können Sie wählen, welches Objektiv (vorne oder hinten) die Anfangsausrichtung sein soll, wenn Sie das Live-Video starten. Standard: Auf den Bediener gerichtet, da dies die natürlichste Art ist, ein Live-Meeting zu beginnen (= hinteres Objektiv). Bei „Schnellaufnahme“ ist dies anders (die vordere Linse ist standardmäßig die Anfangsausrichtung – siehe unten).</li>
+<li><strong>Richtungssperre</strong>: Damit wird die 360°-Aufnahme „gesperrt“, unabhängig davon, wie Sie die 360°-Kamera bewegen. Wenn Sie möchten, dass sich das 360°-Video mit der Kamerabewegung mitbewegt – z. B. wenn Sie mit dem vorderen Objektiv auf etwas „zeigen“ möchten –, stellen Sie die Richtungssperre auf „Nein“. Dann verhält sich die Kamera wie eine herkömmliche Kamera, was für Führungen möglicherweise praktischer ist. Standard: Ja</li>
+<li><strong>Anfängliche Ausrichtung</strong>: Wenn Sie die Richtungssperre auf „Nein“ setzen, können Sie wählen, welches Objektiv (vorne oder hinten) die Anfangsausrichtung sein soll, wenn Sie das Live-Video starten. Standard: Blick auf den Bediener, da dies die natürlichste Art ist, ein Live-Meeting zu beginnen (= hinteres Objektiv). Bei „Schnellaufnahme“ ist dies anders (das vordere Objektiv ist standardmäßig die Anfangsausrichtung – siehe unten).</li>
 </ul>
 </li>
 <li>
-<p><strong>Schnellaufnahme</strong>: Passen Sie Ihre „Quick Capture“-Einstellungen entsprechend Ihrer bevorzugten Videobildrate, der verfügbaren Bandbreite für das Hochladen von Videoaufzeichnungen und anderen Präferenzen an. Kartenbezogene Funktionen wie oben beschrieben (z. B. Kartenansicht, Notizen auf einer Karte) sind möglich, wenn ein GPS-Signal empfangen wird und die Standorteinstellung in den nativen Kameraeinstellungen aktiviert ist (sollte standardmäßig der Fall sein). Das Standort-/GPS-Symbol in der oberen rechten Ecke des „Quick Capture“-Bildschirms sollte grün sein. Es kann einen Moment dauern, bis das GPS-Signal empfangen und die Verbindung hergestellt ist.</p>
+<p><strong>Schnellaufnahme</strong>: Passen Sie Ihre Einstellungen für die Schnellaufnahme je nach Ihrer bevorzugten Videobildrate, der verfügbaren Bandbreite für das Hochladen von Videoaufnahmen und anderen Präferenzen an. Die oben erläuterten kartenbezogenen Funktionen (z. B. Kartenansicht, Notizen auf einer Karte) sind möglich, wenn ein GPS-Signal empfangen wird und die Standortfunktion in den nativen Kameraeinstellungen aktiviert ist (sollte standardmäßig der Fall sein). Das Standort-/GPS-Symbol in der oberen rechten Ecke des „Quick Capture“-Bildschirms sollte grün sein. Es kann einen Moment dauern, bis das GPS-Signal empfangen und die Verbindung hergestellt ist.</p>
 <ul>
-<li><strong>Auflösung</strong>: Hier können Sie die Auflösung ändern. <em>(Die 6k-Auflösungen sind experimentell und erfordern vor dem Hochladen in die Avatour-Webkonsole einen manuellen Zusammenfügungsschritt in der Galerie.)</em></li>
+<li><strong>Auflösung</strong>: Hier können Sie die Auflösung ändern. <em>(Die 6k-Auflösungen sind experimentell und erfordern vor dem Hochladen in die Avatour-Webkonsole einen manuellen Stitching-Schritt in der Galerie.)</em></li>
 </ul>
 </li>
-<li><strong>4k</strong> – Dies ist der Standard und bietet ein gutes Gleichgewicht zwischen Videoqualität und Dateigröße.</li>
+<li><strong>4k</strong> - Dies ist die Standardauflösung und bietet ein gutes Gleichgewicht zwischen Videoqualität und Dateigröße.</li>
 <li><strong>6k bei 30 fps</strong> <em>(erfordert einen zusätzlichen Schritt zum Zusammenfügen in der Galerie)</em></li>
-<li><strong>6k bei 10 fps</strong> <em>(erfordert einen zusätzlichen Schritt zum Zusammenfügen in der Galerie)</em> – Dies ist nützlich, wenn Sie die Dateigröße geringer halten möchten als bei 30 fps, sofern flüssige Bewegungen weniger wichtig sind.
-        - Für andere Auflösungen können Sie auch die nativen Kamera-Apps verwenden, auch auf dem PanoX V2. Weitere Informationen finden Sie unter <a href="https://avatour.com/support/how-do-you-record-and-upload-360-videos-with-the-Avatour-app" target="_blank" rel="noopener">Wie nimmt man 360°-Videos mit der Avatour-App auf und lädt sie hoch?</a><ul>
-<li><strong>Zielbildrate</strong> <em>(nur für 4K-Auflösung verfügbar)</em> – Passen Sie die Bildrate für Ihre „Quick Capture“-Videoaufnahmen zwischen 15 fps, 24 fps und 30 fps an. Höhere Bildraten sorgen für ein flüssigeres Video, erhöhen jedoch die Dateigröße und die Upload-Dauer. Empfehlung: 30 fps</li>
+<li><strong>6k bei 10 fps</strong> <em>(erfordert einen zusätzlichen Schritt zum Zusammenfügen in der Galerie)</em> - Dies ist nützlich, wenn Sie die Dateigröße geringer halten möchten als bei 30 fps, sofern flüssige Bewegungen weniger wichtig sind.</li>
+<li>Für andere Auflösungen können Sie auch die nativen Kamera-Apps verwenden, auch auf dem PanoX V2. Details finden Sie unter <a href="https://avatour.com/support/how-do-you-record-and-upload-360-videos-with-the-avatour-app" target="_blank" rel="noopener">Wie nimmt man 360°-Videos mit der Avatour-App auf und lädt sie hoch?</a><ul>
+<li><strong>Zielbildrate</strong> <em>(nur für 4K-Auflösung verfügbar)</em> – Passen Sie die Bildrate für Ihre „Quick Capture“-Videoaufnahmen zwischen 15 fps, 24 fps und 30 fps an. Höhere Bildraten sorgen für ein flüssigeres Video, erhöhen jedoch die Dateigröße und die Upload-Dauer. Empfohlen: 30 fps</li>
 <li><strong>Zielbitrate</strong> <em>(nur bei 4K-Auflösung verfügbar)</em> Stellen Sie die Zielbitrate für „Quick Capture“-Uploads zwischen 5 Mbit/s und 20 Mbit/s ein. Niedrigere Bitraten erhöhen die Upload-Geschwindigkeit, verringern jedoch die Videoqualität. Empfohlen: 20 Mbit/s</li>
 <li><strong>Ausrichtungssperre</strong>: Wie oben unter „Live Capture“ beschrieben. Die Standard-Ausgangsausrichtung ist bei „Quick Capture“ immer die Frontlinse.</li>
 </ul>
 </li>
 </ul>
 <blockquote>
-<p>Weitere Hinweise zu den oben genannten Einstellungen und den Dateigrößen von Videos finden Sie in unserem <a href="https://avatour.com/support/avatour-360deg-video-file-size-calculator" target="_blank" rel="noopener">Avatour 360°-Videodateigrößenrechner</a>. Um zu verhindern, dass der Speicherplatz knapp wird, erscheint eine Warnmeldung, damit Sie die Aufnahme beenden und Speicherplatz freigeben können (z. B. durch Hochladen von Videos aus der Galerie in die Avatour-Webkonsole „Assets“).</p>
+<p>Weitere Hinweise zu den oben genannten Einstellungen und Videodateigrößen finden Sie in unserem <a href="https://avatour.com/support/avatour-360deg-video-file-size-calculator" target="_blank" rel="noopener">Avatour 360°-Videodateigrößenrechner</a> für weitere Hinweise zu den oben genannten Einstellungen und Videodateigrößen. Um zu verhindern, dass der Speicherplatz knapp wird, erscheint eine Warnmeldung, damit Sie die Aufnahme beenden und Speicherplatz freigeben können (z. B. durch Hochladen von Videos aus der Galerie in die Avatour-Webkonsole „Assets“).</p>
 </blockquote>
 <ul>
 <li>
@@ -950,46 +950,207 @@ Durch Klicken auf eine Menüoption wird ein <strong>Seitenbereich</strong> auf d
 <p><strong>Startbildschirm</strong>: Hier können Sie Avatour als Standard-Startbildschirm festlegen, der beim Einschalten der Kamera angezeigt wird. (Hinweis: Bitte wählen Sie aus den angezeigten Optionen nur „Avatour“ oder „Launcher2“ aus).</p>
 </li>
 </ul>
-<p><img alt="Avatour 360°-Kamera-App – Kontoanmeldung" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1795508708/avatour-screenshot-cam-app-3-startup-screens" /> <em>Avatour 360°-Kamera-App – Start / Auswahl des Startbildschirms</em></p>
+<p><img alt="Avatour 360° Camera App – Kontoanmeldung" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1795508708/avatour-screenshot-cam-app-3-startup-screens" /> <em>Avatour 360° Camera App – Start / Auswahl des Startbildschirms</em></p>
 <ul>
-<li><strong>Info</strong>: Seriennummer des Geräts und Softwareversion anzeigen</li>
+<li><strong>Info</strong>: Hier können Sie die Seriennummer des Geräts und die Softwareversion einsehen. Hier können Sie auch nach Software-Updates suchen. Wenn ein Software-Update angefordert wird, genehmigen Sie das Update bitte in den Einstellungen.</li>
 </ul>
-<p><strong>Konto / Anmelden</strong> – Zum Anmelden mit Ihrem Avatour-Host- oder Admin-Konto. Wenn Sie abgemeldet sind, sind die Menüpunkte „Live-Meeting“ und „Anmelden“ ausgegraut. Klicken Sie auf „Anmelden“, um den 6-stelligen Code anzuzeigen, wechseln Sie dann in der Webkonsole auf Ihrem Laptop zum Abschnitt „Gerät“ und geben Sie den Code dort ein (siehe auch oben unter „Geräteanmeldung“ in 4.1). Sie können den Barcode auch mit Ihrem Smartphone scannen. Dadurch gelangen Sie zum Abschnitt „Gerät“ auf dem Smartphone, wo Sie den 6-stelligen Code ebenfalls eingeben können (vorausgesetzt, Sie sind auf Ihrem Smartphone angemeldet). <em>Avatour 360°-Kamera-App – Kontoanmeldung</em></p>
-<p><strong>Freisprechfunktion</strong> – Hier kannst du dein Smartphone über Bluetooth mit der 360°-Kamera verbinden, Schnellaufnahmen machen und ein Live-Meeting von deinem Smartphone aus starten bzw. beenden. Derzeit unterstützen wir für die Verbindungsseite (avatour.live/remote...) nur Chrome auf Android-Smartphones. Geben Sie die Kopplungs-PIN auf Ihrem Smartphone ein und klicken Sie auf „Verbinden“. Befolgen Sie die Anweisungen auf Ihrem Smartphone, um die Kamera zu koppeln. </p>
-<p><img alt="Avatour 360°-Kamera-App – Kontoanmeldung" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1795452577/avatour-screenshot-cam-app-1-plus-3-handsfree-screens.png" /> <em>Avatour 360°-Kamera-App – Freisprech-Bildschirme auf Kamera und Smartphone</em></p>
-<p>Nachdem Sie die 360°-Kamera erfolgreich mit Ihrem Smartphone gekoppelt haben, sehen Sie auf Ihrem Smartphone die beiden oben rechts abgebildeten Bildschirme, über die Sie die Schnellaufnahme nutzen und ein Live-Meeting von Ihrem Smartphone aus starten bzw. beenden können.</p>
-<p>Dies ist für Anwendungsfälle gedacht, in denen Sie beispielsweise die 360°-Kamera fernsteuern möchten, wenn sie an einem Helm befestigt ist. Informationen zu den verschiedenen Befestigungsmöglichkeiten finden Sie auch unter <a href="https://avatour.com/support/what-are-the-various-mounting-options-for-the-avatour-hardware" target="_blank" rel="noopener">Welche Befestigungsmöglichkeiten gibt es für die 360°-Kamera?</a></p>
+<p><strong>Konto / Anmelden</strong> – Zum Anmelden mit Ihrem Avatour-Host- oder Admin-Konto. Wenn Sie abgemeldet sind, sind die Menüpunkte „Live-Meeting“ und „Anmelden“ ausgegraut. Klicken Sie auf „Anmelden“, um den 6-stelligen Code anzuzeigen, gehen Sie anschließend im Bereich „Gerät“ der Webkonsole auf Ihrem Laptop und geben Sie den Code dort ein (siehe auch oben „Geräteanmeldung“ in 4.1). Sie können den Barcode auch mit Ihrem Smartphone scannen, wodurch Sie zum Bereich „Gerät“ auf dem Smartphone gelangen, wo Sie den 6-stelligen Code ebenfalls eingeben können (vorausgesetzt, Sie sind auf Ihrem Smartphone angemeldet).</p>
+<p><img alt="Avatour 360° Camera App – Kontoanmeldung" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1795448535/avatour-screenshot-cam-app-3-login-screens" /> <em>Avatour 360° Camera App – Kontoanmeldung</em></p>
+<p><strong>Freisprechfunktion</strong> – Hier können Sie Ihr Smartphone über Bluetooth mit der 360°-Kamera verbinden, Schnellaufnahmen machen und ein Live-Meeting von Ihrem Smartphone aus starten bzw. beenden. Derzeit unterstützen wir für die Verbindungsseite (avatour.live/remote...) nur Chrome auf Android-Smartphones. Geben Sie die Kopplungs-PIN auf Ihrem Smartphone ein und klicken Sie auf „Verbinden“. Befolgen Sie die Anweisungen auf Ihrem Smartphone, um die Kamera zu koppeln. </p>
+<p><img alt="Avatour 360° Camera App – Kontoanmeldung" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1795452577/avatour-screenshot-cam-app-1-plus-3-handsfree-screens.png" /> <em>Avatour 360° Camera App – Freisprech-Bildschirme auf Kamera und Smartphone</em></p>
+<p>Nachdem Sie die 360°-Kamera erfolgreich mit Ihrem Smartphone gekoppelt haben, sehen Sie die beiden oben rechts abgebildeten Bildschirme auf Ihrem Smartphone, über die Sie die Schnellaufnahme nutzen und ein Live-Meeting von Ihrem Smartphone aus starten bzw. beenden können.</p>
+<p>Dies ist für Anwendungsfälle gedacht, in denen Sie z.g. die 360°-Kamera ferngesteuert bedienen möchten, wenn sie an einem Helm befestigt ist. Zu den verschiedenen Befestigungsmöglichkeiten siehe auch <a href="https://avatour.com/support/what-are-the-various-mounting-options-for-the-avatour-hardware" target="_blank" rel="noopener">Welche Befestigungsmöglichkeiten gibt es für die 360°-Kamera?</a></p>
+<blockquote>
+<p><strong>Tipp:</strong> Sie können die Avatour Camera Control App für iOS und Android auch als Fernbedienung für die Pano X V2 verwenden (siehe Abschnitt 5.4.2).</p>
+</blockquote>
+<h3 id="avatour-camera-control-app">5.4 Avatour Camera Control App (iOS und Android)</h3>
+<p>Die Avatour Camera Control App verbindet Ihr Smartphone oder Tablet mit einer 360°-Kamera. Die verfügbaren Funktionen hängen von der jeweiligen Kamera ab:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Pano X V2</th>
+<th>Insta360 X4, X4 Air, X5, X6</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Zweck der App</td>
+<td>Fernsteuerung (freihändig)</td>
+<td>Schnelle Aufnahme und Upload</td>
+</tr>
+<tr>
+<td>Schnelle Aufnahme</td>
+<td>Videoaufnahmen starten und stoppen</td>
+<td>Fotos und Videos</td>
+</tr>
+<tr>
+<td>Live-Meetings</td>
+<td>Live-Meetings starten und beenden</td>
+<td>Nicht verfügbar</td>
+</tr>
+<tr>
+<td>Hochladen auf Avatour</td>
+<td>Über die <strong>Galerie</strong> in der Avatour 360° Camera App auf der Kamera selbst (siehe Abschnitt 5.3)</td>
+<td>Über die Avatour Camera Control App (siehe Abschnitt 5.4.4)</td>
+</tr>
+<tr>
+<td>Verbindung zu Ihrem Smartphone</td>
+<td>Bluetooth</td>
+<td>Über Bluetooth die Kamera suchen, dann über das WLAN der Kamera</td>
+</tr>
+</tbody>
+</table>
+<h4 id="camera-control-app-getting-started">5.4.1 Erste Schritte</h4>
+<p><strong>Sie benötigen:</strong></p>
+<ul>
+<li>Ein Avatour-Konto</li>
+<li>Ein Smartphone oder Tablet, auf dem die Avatour Camera Control App installiert ist</li>
+<li>Eine unterstützte 360°-Kamera: Pano X V2 oder Insta360 X4, X4 Air, X5 oder X6</li>
+</ul>
+<p><strong>Anmelden:</strong></p>
+<ol>
+<li>Öffnen Sie die App und geben Sie Ihre Avatour-E-Mail-Adresse und Ihr Passwort ein.</li>
+<li>Falls eine Zwei-Faktor-Authentifizierung (2FA) erforderlich ist, geben Sie den 6-stelligen Code aus Ihrer Authentifizierungs-App ein.</li>
+</ol>
+<p><strong>Der Startbildschirm enthält drei Kacheln:</strong></p>
+<ul>
+<li><strong>Kamera:</strong> Steuern Sie eine Pano X V2 aus der Ferne oder verbinden Sie eine Insta360 für die Schnellaufnahme. Die Kachel zeigt an, ob eine Kamera verbunden ist.</li>
+<li><strong>Galerie:</strong> Anzeigen, Umbenennen, Hochladen und Löschen von Dateien von Ihrer Insta360 oder Ihrem Smartphone (siehe Abschnitt 5.4.4).</li>
+<li><strong>Konto:</strong> Sehen Sie Ihren Namen, Ihre E-Mail-Adresse, Ihr Unternehmen, Ihre Mitgliedschaftsstufe und die App-Version ein oder melden Sie sich ab.</li>
+</ul>
+<p><img alt="Avatour Camera Control App – Startbildschirm, Kameraauswahl, Galerie und Konto" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1798818759/avatour-screenshot-mobile-app-home-camera-gallery-and-account-screens_cydlnn.png" /> <em>Von links: der Startbildschirm, der Bildschirm zur Kameraauswahl, die Galerie und der Bildschirm „Konto“</em></p>
+<h4 id="camera-control-app-pano-x-v2">5.4.2 Pano X V2: Fernbedienung für schnelle Aufnahmen und Live-Meetings</h4>
+<p>Mit einer Pano X V2 fungiert Ihr Smartphone als Fernbedienung für die Kamera – beispielsweise, wenn die Kamera an einem Helm oder einem Stativ befestigt ist (siehe <a href="https://avatour.com/support/what-are-the-various-mounting-options-for-the-avatour-hardware" target="_blank" rel="noopener">Welche Befestigungsmöglichkeiten gibt es für die 360°-Kamera?</a>). Sie können Videoaufnahmen im Schnellmodus starten und stoppen sowie Live-Meetings beginnen und beenden. Das Aufnehmen von Fotos über die App wird in einer späteren Version folgen.</p>
+<blockquote>
+<p><strong>Wichtig:</strong> Ihre Aufnahmen bleiben auf der Kamera gespeichert. Laden Sie sie über die <strong>Galerie</strong> in der Avatour 360° Camera App auf die Kamera selbst hoch (siehe Abschnitt 5.3).</p>
+</blockquote>
+<p><strong>Pano X V2 verbinden</strong></p>
+<p>Die App verbindet sich über Bluetooth mit der Pano X V2. Schalten Sie Bluetooth auf Ihrem Smartphone ein und halten Sie sich in einem Umkreis von wenigen Metern um die Kamera auf.</p>
+<ol>
+<li>Schalten Sie die Kamera ein.</li>
+<li>Tippen Sie in der App auf <strong>Kamera</strong> und anschließend auf <strong>Pano X V2</strong>.</li>
+<li>Tippen Sie auf <strong>QR-Code scannen</strong> und scannen Sie den auf der Kamera angezeigten QR-Code oder geben Sie die 6-stellige PIN ein und tippen Sie auf <strong>Verbinden</strong>.</li>
+</ol>
+<p>Wenn die Kamera verbunden ist, wird kurz eine Detailkarte angezeigt. Sie zeigt den Gerätenamen und die ID, den Akkustand sowie das verbundene Audiogerät an. Um die Karte erneut anzuzeigen, tippen Sie auf das Kamerasymbol. Um die Verbindung zu beenden, tippe auf der Karte auf <strong>Trennen</strong>.</p>
+<p><strong>Aufnehmen (Schnellaufnahme)</strong></p>
+<ol>
+<li>Tippe auf <strong>AUFNAHME</strong>.</li>
+<li>Wählen Sie einen Objektivmodus: <strong>360</strong>, <strong>270</strong>, <strong>180</strong> oder <strong>2D</strong>. Mit den engeren Modi können Sie sich auf einen Bereich konzentrieren oder vertrauliche Bereiche aus dem Bild heraushalten. Sie funktionieren nur, wenn die Auflösung für die Schnellaufnahme an der Kamera auf <strong>4k</strong> eingestellt ist (siehe Abschnitt 5.3).</li>
+<li>Tippen Sie auf die Aufnahmetaste. Ein Timer zeigt an, wie lange Sie bereits aufnehmen. Um das Mikrofon des Headsets stummzuschalten oder die Stummschaltung aufzuheben, tippen Sie auf das Bluetooth-Symbol.</li>
+<li>Um die Aufnahme zu beenden, tippen Sie erneut auf die Taste. Die Meldung <strong>„Datei in Galerie gespeichert“</strong> bestätigt, dass die Aufnahme in der Galerie der Kamera gespeichert wurde.</li>
+</ol>
+<p><img alt="Avatour Camera Control App – Pano X V2 koppeln und „Quick Capture“" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1798818779/avatour-screenshot-mobile-app-pano-x-v2-pairing-and-quick-capture_z9ipx0.png" /> <em>Von links: Kopplung des Pano X V2, die Detailkarte nach erfolgreicher Verbindung, Auswahl des Objektivmodus und eine laufende Aufnahme</em></p>
+<p><strong>Live-Meeting veranstalten</strong></p>
+<p>Bevor Sie beginnen, stellen Sie sicher, dass:</p>
+<ul>
+<li>die Kamera bei Ihrem Avatour-Konto angemeldet ist (siehe Abschnitt 5.3, Konto / Anmeldung)</li>
+<li>ein Bluetooth-Headset oder -Lautsprecher mit der Kamera verbunden ist (siehe Abschnitt 5.2, Hinweise zur Audioübertragung)</li>
+<li>
+<p>Sie den Meeting-Code des Arbeitsbereichs haben, in den Sie streamen möchten</p>
+</li>
+<li>
+<p>Tippen Sie auf <strong>LIVE</strong>.</p>
+</li>
+<li>Geben Sie den 5-stelligen Meeting-Code des Arbeitsbereichs ein, in den Sie streamen möchten. Sie finden ihn im Meeting-Link (<code>https://avatour.live/join?s=xxxxx</code>) oder unter <strong>Meeting-Info</strong> im Meeting (siehe Abschnitt 3.2.4).</li>
+<li>Tippen Sie auf <strong>Besprechung starten</strong>. Während die Besprechung läuft, zeigt die App <strong>Live-Besprechung</strong> und den Namen des Arbeitsbereichs an.</li>
+<li>Um die Besprechung zu beenden, tippen Sie auf <strong>Besprechung beenden</strong>. Die Meldung <strong>Live-Besprechung beendet</strong> bestätigt, dass die Besprechung beendet ist.</li>
+</ul>
+<p><img alt="Avatour Camera Control App – Pano X V2 Live-Meeting" src="https://res.cloudinary.com/Avatour/image/upload/v1798818799/Avatour-screenshot-mobile-app-pano-x-v2-live-meeting_fza7z8.png" /> <em>Von links: das Feld für den Besprechungscode, ein eingegebener Besprechungscode und startbereite Besprechung, eine laufende Live-Besprechung und die beendete Besprechung</em></p>
+<blockquote>
+<p><strong>Hinweis:</strong> Wenn eine Besprechung nicht gestartet werden kann, zeigt die App eine Meldung an, in der der Grund dafür erläutert wird.</p>
+</blockquote>
+<h4 id="camera-control-app-insta360-quick-capture">5.4.3 Insta360: Schnellaufnahme</h4>
+<p>Mit einer Insta360 nehmen Sie über die App 360°-Fotos und -Videos auf und laden diese anschließend auf Avatour hoch (siehe Abschnitt 5.4.4). Live-Meetings sind mit Insta360-Kameras in der App nicht verfügbar.</p>
+<p><strong>Bevor Sie beginnen</strong></p>
+<blockquote>
+<p><strong>Kameraeinstellungen:</strong> Stellen Sie in der Insta360-App oder an der Kamera einen Videomodus von 4K, 5,7K, 5,7K+ oder höher ein. Verwenden Sie keine Loop-Modi, die eine Aufnahme in mehrere Segmente aufteilen.</p>
+</blockquote>
+<ul>
+<li>Laden Sie die Kamera auf und überprüfen Sie, ob eine Speicherkarte eingelegt ist.</li>
+<li>Wir empfehlen ein externes Mikrofon, insbesondere wenn Sie die <strong>KI-Zusammenfassung</strong> nutzen möchten. Klare Tonaufnahmen liefern bessere Ergebnisse (siehe Abschnitt 6.5).</li>
+</ul>
+<p><strong>Insta360 verbinden</strong></p>
+<p>Die App erkennt die Insta360 über Bluetooth und verbindet sich anschließend mit dem kamereneigenen WLAN. Schalte Bluetooth und WLAN auf deinem Smartphone ein. Solange dein Smartphone mit dem WLAN der Kamera verbunden ist, besteht keine Internetverbindung – die App fordert dich beim Hochladen auf, das Netzwerk zu wechseln (siehe Abschnitt 5.4.4).</p>
+<ol>
+<li>Schalten Sie die Kamera ein und halten Sie sie in der Nähe Ihres Smartphones.</li>
+<li>Tippen Sie in der App auf <strong>Kamera</strong> und anschließend auf <strong>Insta360</strong>.</li>
+<li>Warten Sie, während die App das WLAN der Kamera startet und eine Verbindung herstellt. Sie müssen selbst keine WLAN-Einstellungen ändern.</li>
+</ol>
+<p>Wenn die Kamera eine Verbindung herstellt, wird kurz eine Detailkarte angezeigt. Sie zeigt den Akkustand und den Ladezustand, den Speicherplatz auf der SD-Karte, das Modell, die Seriennummer und die Firmware an – überprüfe diese Angaben, bevor du eine längere Aufnahme startest. Um die Karte erneut anzuzeigen, tippe auf dem Aufnahme-Bildschirm auf das Kamerasymbol. Um die Verbindung zu beenden, tippe auf der Karte auf <strong>Trennen</strong>.</p>
+<p><strong>Fotos und Videos aufnehmen</strong></p>
+<ol>
+<li>Ziehe die Live-Vorschau mit dem Finger, um dich in 360° umzusehen.</li>
+<li>Wähle <strong>FOTO</strong> oder <strong>VIDEO</strong>.</li>
+<li>Tippe auf den Auslöser. Bei Videos zeigt ein Timer an, wie lange du bereits aufnimmst.</li>
+<li>Um die Videoaufnahme zu beenden, tippe erneut auf den Auslöser.</li>
+</ol>
+<p>Nach jedem Foto erscheint eine Bestätigung.</p>
+<p><img alt="Avatour Camera Control App – Insta360 Quick Capture" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1798818740/avatour-screenshot-mobile-app-insta360-quick-capture_tgkbkk.png" /> <em>Von links: Verbindung mit dem Netzwerk der Kamera, die Detailkarte nach der Verbindung, die Live-Vorschau und eine laufende Aufnahme</em></p>
+<blockquote>
+<p><strong>Hinweis:</strong> Insta360-Aufnahmen erfolgen derzeit immer im vollen 360°-Modus. Engere Blickwinkel (270°, 180° oder 2D), wie sie bei der Pano X V2 möglich sind, stehen für Insta360-Kameras noch nicht zur Verfügung.</p>
+<p><strong>Tipp:</strong> Die App warnt Sie, wenn die SD-Karte der Kamera zu mindestens 75 % voll ist. Laden Sie Ihre Dateien hoch und löschen Sie diejenigen, die Sie nicht mehr benötigen, bevor Sie fortfahren.</p>
+</blockquote>
+<h4 id="camera-control-app-insta360-gallery-and-upload">5.4.4 Insta360: Galerie und Upload</h4>
+<p>Solange eine Insta360 verbunden ist, zeigt die <strong>Galerie</strong> die Dateien auf der SD-Karte der Kamera an. Du kannst auch Fotos und Videos aus der Galerie deines Smartphones hochladen: Tippe auf <strong>Fotos und Videos von diesem Gerät einbeziehen</strong>, wähle sie dann aus und lade sie auf die gleiche Weise hoch.</p>
+<ul>
+<li><strong>Einzelne Datei:</strong> Tippen Sie darauf und wählen Sie dann <strong>Hochladen</strong> oder <strong>Löschen</strong>, oder tippen Sie auf das Stiftsymbol, um die Datei umzubenennen.</li>
+<li><strong>Mehrere Dateien:</strong> Tippen Sie auf <strong>Auswählen</strong>, wählen Sie die Dateien aus und tippen Sie anschließend auf das Symbol zum Hochladen oder Löschen.</li>
+<li><strong>Liste aktualisieren:</strong> Ziehen Sie nach unten.</li>
+</ul>
+<blockquote>
+<p><strong>Hinweis:</strong> Durch das Umbenennen wird der Titel des Assets in Avatour festgelegt. Der ursprüngliche Dateiname bleibt unverändert.</p>
+<p><strong>Wichtig:</strong> Mit <strong>Löschen</strong> wird die Datei von der Insta360 oder dem Smartphone entfernt, das Sie gerade anzeigen. Stellen Sie sicher, dass die Datei zuvor hochgeladen wurde.</p>
+</blockquote>
+<p><strong>Nachdem Sie auf „Hochladen“ getippt haben:</strong></p>
+<ol>
+<li>Wählen Sie Ihre Bearbeitungsoptionen aus. Welche Optionen angezeigt werden, hängt von den Einstellungen Ihrer Organisation ab.<ul>
+<li><strong>Gesichter unkenntlich machen</strong> blendet Gesichter aus.</li>
+<li><strong>Sprache verbessern</strong> macht Stimmen in einem Video deutlicher.</li>
+<li><strong>KI-Zusammenfassung</strong> erstellt aus dem Audio eines Videos eine Zusammenfassung und hebt die wichtigsten Themen hervor.</li>
+</ul>
+</li>
+<li>Tippen Sie auf <strong>Weiter</strong> und fügen Sie die Dateien dann zu Arbeitsbereichen hinzu, deren Eigentümer Sie sind oder die Sie bearbeiten dürfen, oder überspringen Sie diesen Schritt.</li>
+<li>Tippen Sie auf <strong>Hochladen</strong>. Wenn die App Sie auffordert, das Netzwerk zu wechseln, verbinden Sie sich mit einem WLAN-Netzwerk, über das Sie Avatour erreichen können, oder nutzen Sie mobile Daten.</li>
+<li>Die App kopiert jede Datei von der Kamera auf Ihr Smartphone und lädt sie anschließend hoch. Lassen Sie die App geöffnet, bis bei jeder Datei ein Häkchen erscheint.</li>
+</ol>
+<p><img alt="Avatour Camera Control App – Insta360-Galerie und Upload" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1798818819/avatour-screenshot-mobile-app-insta360-galerie-und-Upload_k9dghf.png" /> <em>Von links: Auswahl von Dateien in der Galerie, die Bearbeitungsoptionen, Hinzufügen der Dateien zu Arbeitsbereichen und eine Datei, die vor dem Upload von der Kamera kopiert wird</em></p>
+<blockquote>
+<p><strong>Hinweis:</strong> Nach einem erfolgreichen Upload wird die Kopie auf Ihrem Smartphone automatisch gelöscht. Das Original verbleibt auf der SD-Karte der Insta360, bis Sie es löschen.</p>
+<p><strong>Wichtig:</strong> 360°-Dateien können sehr groß sein, verwenden Sie daher eine gute WLAN-Verbindung. Das Hochladen über LTE oder 5G kann Ihr Datenvolumen aufbrauchen.</p>
+<p><strong>Hinweis:</strong> Insta360-Dateien (.insv und .insp) werden in der Cloud zusammengefügt und in der höchsten Auflösung exportiert. Sie finden sie anschließend unter <strong>Assets</strong> in der Webkonsole (siehe Abschnitt 4.2.2).</p>
+</blockquote>
 <h2 id="best-practice-advice">6. Empfehlungen zu bewährten Vorgehensweisen</h2>
 <h3 id="61-erste-informelle-nutzung-und-einarbeitung">6.1 Erste (informelle) Nutzung und Einarbeitung</h3>
 <p>Für Ihre ersten Schritte und zum Kennenlernen der Avatour-Webkonsole und des Avatour-Turnkey-Kits empfehlen wir folgende Vorgehensweise:</p>
 <ol>
 <li>Nehmen Sie das Kit mit nach Hause und probieren Sie es gemeinsam mit Familie und Freunden über Ihre private Internetverbindung aus.</li>
-<li>Nehmen Sie das Kit mit ins Büro und stellen Sie eine Verbindung zum Unternehmensnetzwerk her (hier können unternehmensspezifische Probleme auftreten, z. B. Unternehmensfirewalls – aber Sie wissen bereits aus Schritt 1, dass Avatour funktioniert, und dies ist ein Thema, das Ihr IT-Team mit Hilfe von Avatour klären kann).</li>
-<li>Beginnen Sie, Avatour vor Ort (außerhalb Ihres Büros) an dem Veranstaltungsort zu nutzen, zu dem Remote-Teilnehmer normalerweise anreisen müssten. Dabei könnten weitere Probleme mit der Konnektivität auftreten. Avatour hilft Ihnen dabei in Zusammenarbeit mit Ihrem IT-Team.</li>
+<li>Nehmen Sie das Kit mit ins Büro und stellen Sie eine Verbindung zum Unternehmensnetzwerk her (hier können unternehmensspezifische Probleme auftreten, z. B. durch Unternehmensfirewalls – aber Sie wissen bereits aus Schritt 1, dass Avatour funktioniert, und dies ist ein Thema, das Ihr IT-Team mit Hilfe von Avatour klären kann).</li>
+<li>Beginnen Sie damit, Avatour vor Ort (außerhalb Ihres Büros) an dem Tagungsort zu nutzen, zu dem Remote-Teilnehmer normalerweise anreisen müssten. Dabei könnten weitere Fragen zur Konnektivität auftauchen. Avatour hilft Ihnen dabei in Zusammenarbeit mit Ihrem IT-Team.</li>
 <li>Beginnen Sie mit der Nutzung mit internen und externen Remote-Teilnehmern.</li>
 </ol>
 <h3 id="62-vor-einem-360-video-live-meeting">6.2 Vor einem 360°-Video-Live-Meeting</h3>
 <ul>
 <li>Wir empfehlen, vor jeder Live-Tour – sofern es die Zeit erlaubt – eine aufgezeichnete 360°-Videotour durchzuführen, und zwar aus drei Gründen: (1) Um eine Ausweichlösung für die Live-Tour zu haben, (2) um Material zur Dokumentation und späteren Nachbereitung zu haben (zusätzlich zur aufgezeichneten Live-Tour) und (3) um mit dem Aufbau einer Bibliothek mit 360°-Videos all Ihrer Standorte zu beginnen, die für viele Anwendungsfälle hilfreich sein kann. </li>
 <li>Laden Sie alle Komponenten des Sets mindestens 90 Minuten vor dem Live-Meeting auf. Wir empfehlen, alle Geräte kontinuierlich aufzuladen, wenn sie nicht in Gebrauch sind. So sind alle Geräte stets einsatzbereit, auch für ungeplante Ad-hoc-Meetings.</li>
-<li>Stellen Sie sicher, dass das Kit vollständig zusammengebaut ist (1. Stativfuß + 2. Ulanzi-Akku / Telesin-Ausziehstativ + 3. 360°-Kamera).</li>
+<li>Stellen Sie sicher, dass das Kit vollständig zusammengebaut ist (1. Stativfuß + 2. Ulanzi-Akku / Telesin-Verlängerungsstange + 3. 360°-Kamera).</li>
 <li>Vergewissern Sie sich, dass ein Workspace für die Durchführung eines Live-Meetings erstellt wurde und fügen Sie alle relevanten Assets hinzu.</li>
-<li>Laden Sie alle Teilnehmer über Ihren Workspace zur Besprechung ein. Dadurch wird in den Kalendern aller Teilnehmer eine Einladung erstellt, die den Link zur Besprechung enthält.</li>
+<li>Laden Sie alle Teilnehmer über Ihren Arbeitsbereich zur Besprechung ein. Dadurch wird in den Kalendern aller Teilnehmer eine Einladung erstellt, die den Link zur Besprechung enthält.</li>
 <li>Koppeln und verbinden Sie Ihre Bluetooth-Kopfhörer oder den Lautsprecher, den Sie für Ihre Führung verwenden möchten, mit der Kamera.</li>
 <li>Alle Smartphone-Nutzer vor Ort sollten sich über ein anderes Netzwerk als das der Kamera verbinden. Dadurch wird die Belastung der Netzwerkbandbreite der Kamera verringert.</li>
 <li>Wenn Sie als Kameramann allein sind, nehmen Sie ein Smartphone mit, falls Sie die Smartphone-Kamera teilen und feine Details zeigen möchten.</li>
 <li>Vergewissern Sie sich, dass die 360°-Kamera eine Verbindung zu Ihrem lokalen WLAN herstellen kann.</li>
-<li>Planen Sie vor einem Avatour-Meeting die Route, die Sie durch die Einrichtung nehmen werden. Führen Sie ein Test-Avatour-Meeting mit der Kamera durch und überprüfen Sie, ob in allen Bereichen Bitraten von über 1 Mbit/s vorliegen. Dies können Sie auf dem Kamerabildschirm selbst sehen oder als Remote-Teilnehmer, indem Sie in den Einstellungen die Option „Bitrate anzeigen“ aktivieren.</li>
+<li>Planen Sie vor einem Avatour-Meeting die Route, die Sie durch die Einrichtung nehmen werden. Führen Sie ein Test-Avatour-Meeting mit der Kamera durch und überprüfen Sie, ob in allen Bereichen Bitraten von über 1 Mbit/s vorliegen. Dies können Sie auf dem Kamerabildschirm selbst ablesen oder als Remote-Teilnehmer, indem Sie in den Einstellungen die Option „Bitrate anzeigen“ aktivieren.</li>
 <li>Sollten Sie feststellen, dass in einigen Bereichen nur wenig oder gar keine Bandbreite zur Verfügung steht, sollten Sie am besten Fotos oder eine Aufzeichnung machen. Diese können dann während des Meetings den Remote-Teilnehmern zur Ansicht präsentiert werden. Befolgen Sie dazu die obige Anleitung, in der unsere „Quick Capture“-Funktion für die Offline-Aufzeichnung und das Hochladen von Videos/Bildern erläutert wird.</li>
 <li>Wenn Remote-Teilnehmer an der Besprechung teilnehmen, die Avatour noch nicht zuvor genutzt haben, geben Sie ihnen eine kurze Übersicht über die Plattform, ihre Funktionen (360°-Live-Video, Assets, Schnappschüsse, Anmerkungen, Spotlight) und die Besprechungstools.</li>
 <li>Sie können zunächst eine andere Videokonferenzlösung (z. B. Teams, Zoom, Google Meet) nutzen, sollten jedoch die andere Videokonferenzanwendung vollständig schließen, bevor Sie zu Avatour wechseln. In einigen Fällen priorisieren diese anderen Anwendungen das Mikrofon, die Lautsprecher oder die Webcam Ihres Geräts, wodurch diese für Avatour deaktiviert werden. Lassen Sie außerdem Avatour NICHT gleichzeitig mit einer anderen Videokonferenz laufen, da dies die verfügbare Bandbreite verringert.</li>
 <li>Wenn Sie die 360°-Kamera in einer Umgebung mit hohen Temperaturen einsetzen möchten, wird die Verwendung des Kühlmoduls empfohlen (nur Pilot Pano). Dies trägt dazu bei, das Risiko einer Überhitzung der Kamera und einer automatischen Abschaltung zu verringern.</li>
 </ul>
-<h3 id="63-einsatz-der-kamera-vor-ort-für-ein-360-video-live-meeting">6.3 Einsatz der Kamera vor Ort für ein 360°-Video-Live-Meeting</h3>
+<h3 id="63-betrieb-der-kamera-vor-ort-für-ein-360-video-live-meeting">6.3 Betrieb der Kamera vor Ort für ein 360°-Video-Live-Meeting</h3>
 <ul>
-<li>Achten Sie beim Bedienen der Kamera darauf, <strong>langsam zu gehen</strong> und <strong>häufig anzuhalten, um die Kamera auf ihrem Stativ abzustellen</strong>. Dies trägt dazu bei, (1) die Videoqualität zu verbessern, da durch den Verzicht auf unnötige Kamerabewegungen weniger Videodaten erzeugt werden, und (2) mögliche Videoausfälle zu verringern, wenn die Netzwerkverbindung der Kamera zwischen WLAN-Zugangspunkten (APs) wechselt.</li>
+<li>Achten Sie beim Bedienen der Kamera darauf, <strong>langsam zu gehen</strong> und <strong>häufig anzuhalten, um die Kamera auf ihrem Stativ abzustellen</strong>. Dies trägt dazu bei, (1) die Videoqualität zu verbessern, da durch das Vermeiden unnötiger Kamerabewegungen weniger Videodaten erzeugt werden, und (2) mögliche Videoausfälle zu reduzieren, wenn die Netzwerkverbindung der Kamera zwischen WLAN-Zugangspunkten (APs) wechselt.</li>
 <li>Halten Sie die Kamera vor sich und über Augenhöhe. So können alle Remote-Teilnehmer den Großteil Ihrer Umgebung sehen.</li>
-<li>In Fällen, in denen die Kamera stabil stehen bleiben muss, verwenden Sie das Stativ und stellen Sie die Kamera auf die richtige Höhe ein, am besten auf Augenhöhe.</li>
+<li>In Fällen, in denen die Kamera stabil stehen muss, verwenden Sie das Stativ und stellen Sie die Kamera auf die richtige Höhe ein, am besten auf Augenhöhe.</li>
 <li>Verbinden Sie die Kamera nach Möglichkeit immer mit Ihrem lokalen WLAN-Netzwerk. In Bereichen ohne WLAN-Zugang nutzen Sie den mitgelieferten oder Ihren eigenen Hotspot. Schalten Sie den Hotspot in Innenräumen immer aus, wenn er nicht genutzt wird, da sich die 360°-Kamera sonst mit dem Hotspot verbinden könnte, was in Innenräumen nicht erwünscht ist. Halten Sie den Hotspot immer in direkter Sichtlinie zur 360°-Kamera, stellen Sie ihn z. B. nicht in die Gesäßtasche Ihrer Hose, da Ihr eigener Körper sonst im Weg ist.</li>
 <li>Wenn die Bitrate der Kamera unter 2 Mbit/s fällt, gehen Sie langsamer oder bleiben Sie ganz stehen, bis sich das Signal wieder stabilisiert hat. Dies geschieht in der Regel, wenn Sie von einem WLAN-Zugangspunkt zu einem anderen wechseln. </li>
 <li>Wenn Sie wissen, dass die Verbindung und die Videoqualität beim Wechsel zu einem bestimmten Ort abbrechen (Beispiel: beim Wechsel von einem Produktionsbereich in Innenräumen zu einem Außenbereich), informieren Sie die Remote-Teilnehmer im Voraus darüber.</li>
@@ -1006,13 +1167,14 @@ Durch Klicken auf eine Menüoption wird ein <strong>Seitenbereich</strong> auf d
 <li>Antizipieren Sie, was die Zuschauer sehen möchten, z. B. Details: Gehen Sie mit der 360°-Kamera ganz nah heran und warten Sie einen Moment.</li>
 <li>Stellen Sie die Kamera ab und richten Sie sie auf Dinge, die Sie hervorheben möchten. Wenn Sie die Richtungssperre auf „Nein“ setzen, können Sie mit der 360°-Kamera sogar auf etwas zeigen (z. B. mit dem vorderen Objektiv).  </li>
 <li>Wenn Sie für einen KI-generierten Bericht aufnehmen, lesen Sie den nächsten Abschnitt.</li>
+<li>Nehmen Sie mit einer Insta360 auf? Verwenden Sie die Avatour Camera Control App zum Aufnehmen und Hochladen (siehe Abschnitte 5.4.3 und 5.4.4).</li>
 </ul>
 <h3 id="ai-best-practice">6.5 Optimale Ergebnisse mit KI-Berichten erzielen</h3>
-<p>Behalten Sie das Endergebnis im Blick: Ihren Bericht. Betrachten Sie Ihren Rundgang als eine aus Audio- und Videomaterial bestehende Vorlage – je klarer und besser strukturiert diese ist, desto besser kann die KI Ihren <strong>Asset-Bericht</strong> (Zusammenfassung, Übersicht nach Standorten, Notizen, Themen, Transkription) und, falls Sie eine Inspektionsvorlage verwenden, Ihren <strong>Arbeitsbereichsbericht</strong> erstellen.</p>
+<p>Behalten Sie das Endergebnis im Blick: Ihren Bericht. Stellen Sie sich Ihren Rundgang als eine aus Audio- und Videomaterial bestehende Vorlage vor – je klarer und besser strukturiert diese ist, desto besser kann die KI Ihren <strong>Asset-Bericht</strong> (Zusammenfassung, Übersicht nach Standorten, Notizen, Themen, Transkription) und, falls Sie eine Inspektionsvorlage verwenden, Ihren <strong>Arbeitsbereichsbericht</strong> erstellen.</p>
 <p><strong>Vor dem Rundgang</strong></p>
 <ul>
 <li>Verwenden Sie immer ein externes Bluetooth-Audiogerät – ein klares Audiosignal ist für die KI-Verarbeitung entscheidend.</li>
-<li>Planen Sie die Route, die Sie ablaufen möchten.</li>
+<li>Planen Sie die Route, die Sie gehen möchten.</li>
 <li>Wenn Sie einen Arbeitsbereichsbericht wünschen, laden Sie Ihre <strong>Inspektionsvorlage</strong> (unter „Konto“) hoch und wählen Sie diese in den Arbeitsbereichseinstellungen als <strong>Berichtsvorlage</strong> aus. Machen Sie sich mit den Abschnitten und Fragen vertraut.</li>
 </ul>
 <p><strong>Während des Rundgangs</strong></p>
@@ -1022,18 +1184,18 @@ Durch Klicken auf eine Menüoption wird ein <strong>Seitenbereich</strong> auf d
 <li>Kommentieren Sie Dinge, während Sie sich im richtigen Bereich befinden und diese im Blickfeld sind, damit Ihre Kommentare zum richtigen Zeitpunkt in der Zeitleiste verankert werden – und, sofern die KI das Objekt erkennen kann, sogar an der richtigen Position im Video.</li>
 <li>Beschreiben Sie Probleme und erforderliche Maßnahmen klar und deutlich. Die KI erkennt solche Erwähnungen und erstellt daraus <strong>KI-generierte Notizen (implizite verbale Belege)</strong>.</li>
 <li>Benennen Sie das konkrete Objekt, das Sie kommentieren, während es im Bild zu sehen ist – die KI nutzt dies, um die Notiz an dieser Stelle im Video zu positionieren.</li>
-<li>Um sicherzustellen, dass an einer bestimmten Stelle eine Notiz erstellt wird, verwenden Sie einen Sprachbefehl („Notiz erstellen“, „Notiz machen“ oder „Notiz einfügen“), um eine <strong>Sprachbefehl-Notiz</strong> zu erstellen.</li>
+<li>Um sicherzustellen, dass an einer bestimmten Stelle eine Notiz erstellt wird, verwenden Sie einen Sprachbefehl („Notiz erstellen“, „Notiz machen“ oder „Notiz einfügen“), um eine <strong>Sprachbefehlsnotiz</strong> zu erstellen.</li>
 <li>Wenn Sie eine Inspektionsvorlage verwenden, beziehen Sie sich auf deren Abschnitte und Fragen und verwenden Sie dieselbe Terminologie, damit die KI Ihre Kommentare diesen zuordnen kann.</li>
 <li>Messungen können nicht direkt aus dem Video vorgenommen werden: Messen Sie mit einem geeigneten Gerät und lesen Sie die Werte laut vor, einschließlich der Einheiten.</li>
 <li>Sprechen Sie laut und deutlich, machen Sie zwischen den einzelnen Punkten kurze Pausen und vermeiden Sie Nebengespräche – alles, was gesagt wird, fließt in die Transkription ein.</li>
 </ul>
 <p><strong>Nach dem Rundgang</strong></p>
 <ul>
-<li>Wählen Sie beim Hochladen aus der Galerie <strong>KI-Zusammenfassung</strong> und <strong>Sprachverbesserung</strong> aus.</li>
-<li>Genehmigen Sie die von der KI generierten Notizen im <strong>Workspace-Dashboard</strong>, ordnen Sie sie dann ein und finalisieren Sie sie zusammen mit Ihren Sprachbefehlsnotizen.</li>
-<li>Überprüfen Sie die Zusammenfassungen und den Arbeitsbereichsbericht und nehmen Sie bei Bedarf Änderungen vor. Die KI-Ergebnisse sind Entwürfe, die Sie überprüfen müssen.</li>
+<li>Wählen Sie beim Hochladen aus der Galerie (in Pano X V2 oder in der Avatour Camera Control App) die Optionen <strong>KI-Zusammenfassung</strong> und <strong>Sprachverbesserung</strong> aus.</li>
+<li>Genehmigen Sie die von der KI generierten Notizen im <strong>Workspace-Dashboard</strong>, ordnen Sie sie anschließend an und finalisieren Sie sie zusammen mit Ihren Sprachbefehlsnotizen.</li>
+<li>Überprüfen Sie die Zusammenfassungen und den Workspace-Bericht und nehmen Sie bei Bedarf Änderungen vor. Die KI-Ergebnisse sind Entwürfe, die Sie überprüfen müssen.</li>
 </ul>
-<p>Je mehr Unterstützung Sie der KI während der Durchführung geben, desto weniger Bearbeitungsaufwand erfordert Ihr Abschlussbericht.</p>
+<p>Je mehr Unterstützung Sie der KI während des Rundgangs geben, desto weniger Bearbeitungsaufwand erfordert Ihr Abschlussbericht.</p>
     </article>
     <aside class="guide-toc">
       <div class="toc-label">On this page</div>
@@ -1051,11 +1213,12 @@ Durch Klicken auf eine Menüoption wird ein <strong>Seitenbereich</strong> auf d
   <li><a href="#onsite-how-to-use-the-avatour-turnkey-kit">5. Vor Ort – So verwenden Sie das Avatour-Komplettpaket</a></li>
   <li class="toc2"><a href="#51-erste-schritte">5.1 Erste Schritte</a></li>
   <li class="toc2"><a href="#52-nützliche-tipps">5.2 Nützliche Tipps</a></li>
-  <li class="toc2"><a href="#53-avatour-kamera-app">5.3 Avatour-Kamera-App</a></li>
+  <li class="toc2"><a href="#avatour-360-camera-app">5.3 Avatour 360° Camera App</a></li>
+  <li class="toc2"><a href="#avatour-camera-control-app">5.4 Avatour Camera Control App (iOS und Android)</a></li>
   <li><a href="#best-practice-advice">6. Empfehlungen zu bewährten Vorgehensweisen</a></li>
   <li class="toc2"><a href="#61-erste-informelle-nutzung-und-einarbeitung">6.1 Erste (informelle) Nutzung und Einarbeitung</a></li>
   <li class="toc2"><a href="#62-vor-einem-360-video-live-meeting">6.2 Vor einem 360°-Video-Live-Meeting</a></li>
-  <li class="toc2"><a href="#63-einsatz-der-kamera-vor-ort-für-ein-360-video-live-meeting">6.3 Einsatz der Kamera vor Ort für ein 360°-Video-Live-Meeting</a></li>
+  <li class="toc2"><a href="#63-betrieb-der-kamera-vor-ort-für-ein-360-video-live-meeting">6.3 Betrieb der Kamera vor Ort für ein 360°-Video-Live-Meeting</a></li>
   <li class="toc2"><a href="#64-bei-der-bedienung-der-kamera-vor-ort-für-schnellaufnahmen-offline-360-videoaufzeichnung">6.4 Bei der Bedienung der Kamera vor Ort für Schnellaufnahmen (Offline-360°-Videoaufzeichnung)</a></li>
   <li class="toc2"><a href="#ai-best-practice">6.5 Optimale Ergebnisse mit KI-Berichten erzielen</a></li>
 </ul>

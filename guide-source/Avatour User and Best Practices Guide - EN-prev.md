@@ -72,7 +72,8 @@ For organizations expecting a large number of users who need access to Avatour, 
 ##### Host Users (Group: Host)
 
 - Can create/ manage Workspaces, invite collaborators to a workspace, **host live meetings**, upload **Quick Captures**.  
-- Has access to the **Host Dashboard** and **Operator App** on supported 360° cameras.  
+- Has access to the **Host Dashboard** and the **Avatour 360° Camera App** on supported 360° cameras.  
+- Can use the **Avatour Camera Control App** for iOS and Android to control a Pano X V2 remotely, or to capture and upload with an Insta360 (see section 5.4).  
 
 ##### Admin Users (Group: Admin)
 
@@ -149,7 +150,7 @@ You can join an Avatour meeting from **any desktop or laptop computer, smartphon
 > **Tip 2:** If you are still unable to join the meeting, run this test: [https://avatour.live/test](https://avatour.live/test).  
 > The test can identify whether your **corporate firewall or network** is blocking access, and will provide information to guide discussions with your IT team.  
 
-> **Tip 3:** Do **not** use the Avatour iOS or Android apps to join meetings. These apps are only required when **streaming a live meeting from an Insta360 camera**, since those cameras cannot run the Avatour 360° software directly and require a smartphone to assist.
+> **Tip 3:** You don't need an app to join an Avatour meeting – join in your web browser instead. The **Avatour Camera Control App** for iOS and Android is for camera operators: use it to control a Pano X V2 remotely, or to capture and upload with an Insta360 (see section 5.4).
 
 ##### Visiting an Avatour Workspace (without joining an Avatour Meeting)
 
@@ -402,7 +403,7 @@ In the bottom menus you will find:
 
 #### 4.2.2 Assets
 
-Manage all 360°/2D videos (MP4, MOV), pictures (PNG, JPEG / JPG, HEIC, GIF, BMP, TIFF) and PDFs. Upload/download assets, allocate to workspaces, share with other users, rename, print/download reports, activate face blur, and AI summarization.
+Manage all 360°/2D videos (MP4, MOV, and Insta360 INSV), pictures (PNG, JPEG / JPG, HEIC, GIF, BMP, TIFF, and Insta360 INSP) and PDFs. Upload/download assets, allocate to workspaces, share with other users, rename, print/download reports, activate face blur, and AI summarization. Insta360 files are stitched automatically in the cloud, and can also be uploaded directly from the Avatour Camera Control App (see section 5.4.4).
 
 ![Avatour Web Console - Main Menu Item Assets](https://res.cloudinary.com/avatour/image/upload/avatour-screenshot-main-menu-assets.png) *Main Menu Item Assets*
 
@@ -560,7 +561,9 @@ To address these challenges, follow these **best practices**:
 
 Following these guidelines ensures a smooth, high-quality live tour for both onsite and remote participants.
 
-### 5.3 Avatour Camera App
+### 5.3 Avatour 360° Camera App {#avatour-360-camera-app}
+
+The Avatour 360° Camera App runs on the Pano X V2 itself. You can also control the camera from your phone with the Avatour Camera Control App (see section 5.4.2), but uploads still happen here, in the Gallery on the camera.
 
 Here are (1) the Top Level, (2) Settings and (3) Network Settings menus.
 
@@ -612,7 +615,7 @@ Optimize Motion is mainly for when viewers are using VR headsets in order to red
 
 ![Avatour 360° Camera App - Account Login](https://res.cloudinary.com/avatour/image/upload/v1795508708/avatour-screenshot-cam-app-3-startup-screens) *Avatour 360° Camera App - Startup / Homescreen Selection*
 
-- **About**: View device serial number and software version
+- **About**: View the device serial number and software version. Here you can also check for software updates. If requested for a software update, please allow the update in settings.
 
 **Account / Login** - For login with your Avatour host or admin account. When you are logged out the menu items Live Meeting and Login will be grayed out. Click on Login to show the 6-digit code, then go to the Device section in the Web Console on your laptop and enter the code there (see also above Device Login in 4.1). You can also scan the barcode with your smartphone which takes you to the Device section on the smartphone where you can then add the 6-digit code as well (requires that you are logged in on your smartphone).
 
@@ -625,6 +628,149 @@ Optimize Motion is mainly for when viewers are using VR headsets in order to red
 After successfully having paired the 360° cam with your smartphone you will see the above two screens on the right on your smartphone which allow you to use Quick Capture and start / stop a Live Meeting from your smartphone.
 
 This is for use cases in which e.g. you want to operate the 360° cam remotely when mounted on a helmet. For the different mounting options see also [What are the various mounting options for the 360° camera?](https://avatour.com/support/what-are-the-various-mounting-options-for-the-avatour-hardware)
+
+> **Tip:** You can also use the Avatour Camera Control App on iOS and Android as a remote control for the Pano X V2 (see section 5.4.2).
+
+### 5.4 Avatour Camera Control App (iOS and Android) {#avatour-camera-control-app}
+ 
+The Avatour Camera Control App connects your phone or tablet to a 360° camera. What you can do depends on the camera:
+ 
+|  | Pano X V2 | Insta360 X4, X4 Air, X5, X6 |
+| --- | --- | --- |
+| What the app is for | Remote control (handsfree) | Quick Capture and upload |
+| Quick Capture | Start and stop video recordings | Photos and video |
+| Live meetings | Start and end live meetings | Not available |
+| Upload to Avatour | From the **Gallery** in the Avatour 360° Camera App on the camera itself (see section 5.3) | From the Camera Control App (see section 5.4.4) |
+| Connection to your phone | Bluetooth | Bluetooth to find the camera, then the camera's WiFi |
+
+#### 5.4.1 Getting Started {#camera-control-app-getting-started}
+ 
+**You need:**
+ 
+- An Avatour account
+- A phone or tablet with the Avatour Camera Control App installed
+- A supported 360° camera: Pano X V2, or Insta360 X4, X4 Air, X5 or X6
+ 
+**Sign in:**
+ 
+1. Open the app and enter your Avatour email and password.
+2. If two-factor authentication (2FA) is required, enter the 6-digit code from your authenticator app.
+ 
+**The home screen has three tiles:**
+ 
+- **Camera:** control a Pano X V2 remotely, or connect an Insta360 for Quick Capture. The tile shows whether a camera is connected.
+- **Gallery:** view, rename, upload and delete files from your Insta360 or your phone (see section 5.4.4).
+- **Account:** see your name, email, company, tier and app version, or sign out.
+ 
+![Avatour Camera Control App - Home screen, camera selection, Gallery and Account](https://res.cloudinary.com/avatour/image/upload/v1798818759/avatour-screenshot-mobile-app-home-camera-gallery-and-account-screens_cydlnn.png) *From left: the home screen, the camera selection screen, the Gallery and the Account screen*
+
+#### 5.4.2 Pano X V2: Remote Control for Quick Capture and Live Meetings {#camera-control-app-pano-x-v2}
+ 
+With a Pano X V2, your phone works as a remote control for the camera – for example when the camera is mounted on a helmet or a stand (see [What are the various mounting options for the 360° camera?](https://avatour.com/support/what-are-the-various-mounting-options-for-the-avatour-hardware)). You can start and stop Quick Capture video recordings, and start and end live meetings. Taking photos from the app will follow in a later version.
+ 
+> **Important:** Your recordings stay on the camera. Upload them from the **Gallery** in the Avatour 360° Camera App on the camera itself (see section 5.3).
+ 
+**Connect the Pano X V2**
+
+The app connects to the Pano X V2 via Bluetooth. Switch on Bluetooth on your phone and stay within a few metres of the camera.
+
+1. Turn on the camera.
+2. In the app, tap **Camera**, then **Pano X V2**.
+3. Tap **Scan QR code** and scan the QR code shown on the camera, or enter the 6-digit PIN and tap **Connect**.
+ 
+A details card appears briefly when the camera connects. It shows the device name and ID, the battery level and the connected audio device. To see the card again, tap the camera icon. To end the connection, tap **Disconnect** on the card.
+ 
+**Record (Quick Capture)**
+ 
+1. Tap **CAPTURE**.
+2. Choose a lens mode: **360**, **270**, **180** or **2D**. The narrower modes let you focus on one area or keep confidential areas out of the picture. They only work if the Quick Capture resolution on the camera is set to **4k** (see section 5.3).
+3. Tap the record button. A timer shows how long you have been recording. To mute or unmute the headset microphone, tap the Bluetooth icon.
+4. To stop, tap the button again. **Asset saved to gallery** confirms that the recording was saved in the Gallery on the camera.
+ 
+![Avatour Camera Control App - Pano X V2 pairing and Quick Capture](https://res.cloudinary.com/avatour/image/upload/v1798818779/avatour-screenshot-mobile-app-pano-x-v2-pairing-and-quick-capture_z9ipx0.png) *From left: pairing the Pano X V2, the details card once connected, choosing the lens mode, and a recording in progress*
+ 
+**Host a Live Meeting**
+
+Before you start, make sure that:
+
+- the camera is signed in to your Avatour account (see section 5.3, Account / Login)
+- a Bluetooth headset or speaker is connected to the camera (see section 5.2, Audio Considerations)
+- you have the meeting code of the workspace you want to stream to
+ 
+1. Tap **LIVE**.
+2. Enter the 5-character meeting code of the workspace you want to stream to. You'll find it in the meeting link (`https://avatour.live/join?s=xxxxx`) or under **Meeting Info** in the meeting (see section 3.2.4).
+3. Tap **Start meeting**. While the meeting is running, the app shows **Live meeting** and the name of the workspace.
+4. To end the meeting, tap **End meeting**. **Live meeting ended** confirms that the meeting has ended.
+ 
+![Avatour Camera Control App - Pano X V2 live meeting](https://res.cloudinary.com/avatour/image/upload/v1798818799/avatour-screenshot-mobile-app-pano-x-v2-live-meeting_fza7z8.png) *From left: the meeting code field, a meeting code entered and ready to start, a live meeting in progress, and the meeting ended*
+
+> **Note:** If a meeting can't start, the app shows a message explaining why.
+
+#### 5.4.3 Insta360: Quick Capture {#camera-control-app-insta360-quick-capture}
+ 
+With an Insta360, you record 360° photos and videos with the app and then upload them to Avatour (see section 5.4.4). Live meetings are not available with Insta360 cameras in the app.
+ 
+**Before you start**
+ 
+> **Camera settings:** In the Insta360 app or on the camera, set a video mode of 4K, 5.7K, 5.7K+ or higher. Do not use loop modes, which split a capture into multiple segments.
+ 
+- Charge the camera and check that a memory card is inserted.
+- We recommend an external microphone, especially if you want to use **AI summarization**. Clear audio gives better results (see section 6.5).
+ 
+**Connect the Insta360**
+
+The app finds the Insta360 via Bluetooth and then connects to the camera's own WiFi. Switch on Bluetooth and WiFi on your phone. While your phone is on the camera's WiFi, it has no internet connection – the app asks you to switch networks when you upload (see section 5.4.4).
+ 
+1. Turn on the camera and keep it close to your phone.
+2. In the app, tap **Camera**, then **Insta360**.
+3. Wait while the app starts the camera's WiFi and joins it. You don't need to change any WiFi settings yourself.
+ 
+A details card appears briefly when the camera connects. It shows battery and charging, SD card space, model, serial number and firmware – check it before you start a long capture. To see the card again, tap the camera icon on the capture screen. To end the connection, tap **Disconnect** on the card.
+ 
+**Take photos and videos**
+ 
+1. Drag the live preview with your finger to look around in 360°.
+2. Choose **PHOTO** or **VIDEO**.
+3. Tap the shutter button. For video, a timer shows how long you have been recording.
+4. To stop a video, tap the button again.
+ 
+A confirmation appears after each photo.
+ 
+![Avatour Camera Control App - Insta360 Quick Capture](https://res.cloudinary.com/avatour/image/upload/v1798818740/avatour-screenshot-mobile-app-insta360-quick-capture_tgkbkk.png) *From left: joining the camera's network, the details card once connected, the live preview and a recording in progress*
+ 
+> **Note:** Insta360 recordings are currently always full 360°. Narrower viewing angles (270°, 180° or 2D), as on the Pano X V2, are not yet available for Insta360 cameras.
+ 
+> **Tip:** The app warns you when the camera's SD card is at least 75% full. Upload your files and delete the ones you no longer need before you continue.
+
+#### 5.4.4 Insta360: Gallery and Upload {#camera-control-app-insta360-gallery-and-upload}
+ 
+While an Insta360 is connected, the **Gallery** shows the files on the camera's SD card. You can also upload photos and videos from your phone's own gallery: tap **Include photos and videos from this device**, then select and upload them in the same way.
+ 
+- **Single file:** tap it, then choose **Upload** or **Delete**, or tap the pencil icon to rename it.
+- **Several files:** tap **Select**, choose the files, then tap the upload or delete icon.
+- **Refresh the list:** pull down.
+ 
+> **Note:** Renaming sets the title of the asset in Avatour. The original file name stays the same.
+ 
+> **Important:** **Delete** removes the file from the Insta360 or phone you are viewing. Make sure the file is uploaded first.
+ 
+**After you tap Upload:**
+ 
+1. Choose your processing options. Your organization's settings control which ones you see.
+    - **Blur faces** hides faces.
+    - **Enhance speech** makes voices in a video clearer.
+    - **AI summarization** creates a summary and key topics from the audio in a video.
+2. Tap **Next**, then add the files to any workspaces you own or can edit, or skip this step.
+3. Tap **Upload**. If the app asks you to change networks, connect to a WiFi network that can reach Avatour, or use mobile data.
+4. The app copies each file from the camera to your phone, then uploads it. Keep the app open until a checkmark appears on each file.
+ 
+![Avatour Camera Control App - Insta360 Gallery and upload](https://res.cloudinary.com/avatour/image/upload/v1798818819/avatour-screenshot-mobile-app-insta360-gallery-and-upload_k9dghf.png) *From left: selecting files in the Gallery, the processing options, adding the files to workspaces, and a file being copied from the camera before upload*
+ 
+> **Note:** After a successful upload, the copy on your phone is deleted automatically. The original stays on the Insta360's SD card until you delete it.
+ 
+> **Important:** 360° files can be very large, so use a good WiFi connection. Uploading over LTE or 5G can use up your data plan.
+ 
+> **Note:** Insta360 files (.insv and .insp) are stitched in the cloud and exported at the highest resolution. You can then find them under **Assets** in the Web Console (see section 4.2.2).
 
 ## 6. Best Practice Advice {#best-practice-advice}
 
@@ -669,12 +815,13 @@ For your first uses and getting familiar with the Avatour Web Console and the Av
 
 ### 6.4 When Operating the Cam Onsite for Quick Capture (offline 360° video recording)
 
-- The non-connectivity related advice above in general also apply to offline recording (e.g. go slowly)
+- The non-connectivity related advice above in general also apply to offline recording (e.g. go slowly).
 - Always use an external bluetooth audio headset.
 - Check that GPS is working when required.
 - Anticipate what viewers will want to see, e.g. details, go very close with the 360° cam and wait for a few moments.
 - Set the camera down and point to things you want to highlight. If you set Direction Lock to No you can even point to something with the 360° cam (e.g. using the front lens).  
 - If you record for an AI-generated report, see the next section.
+- Recording with an Insta360? Use the Avatour Camera Control App to capture and upload (see sections 5.4.3 and 5.4.4).
 
 ### 6.5 Getting the Best Results from AI Reports {#ai-best-practice}
 
@@ -700,7 +847,7 @@ Have the end in mind: your report. Think of your walkthrough as a prompt made of
 
 **After the walkthrough**
 
-- When uploading from the Gallery, select **AI summarization** and **Enhance Speech**.
+- When uploading from the Gallery (on the Pano X V2 or in the Avatour Camera Control App), select **AI summarization** and **Enhance Speech**.
 - Approve the AI Generated Notes in the **Workspace Dashboard**, then position and finalize them together with your Voice Command Notes.
 - Check the summaries and the workspace report and edit where needed. AI outputs are drafts for your review.
 

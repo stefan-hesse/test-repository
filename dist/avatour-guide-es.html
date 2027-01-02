@@ -343,7 +343,7 @@ body.print-mode .guide-article table { page-break-inside: avoid; }
 <a href="#21-asistentes-a-la-reunión-no-se-requiere-cuenta" class="sub">2.1 Asistentes a la reunión (no se requiere cuenta)</a>
 <a href="#22-usuarios-registrados" class="sub">2.2 Usuarios registrados</a>
 <a href="#for-remote-meeting-participants-and-workspace-visitors">3. Para los participantes en reuniones a distancia y los visitantes del espacio de trabajo</a>
-<a href="#how-to-join-an-avatour-meeting-and-visit-an-avatour-workspace" class="sub">3.1 Cómo unirse a una reunión de Avatour y visitar un espacio de trabajo de Avatour</a>
+<a href="#cómo-unirse-a-una-reunión-de-avatour-y-visitar-un-espacio-de-trabajo-de-avatour" class="sub">3.1 Cómo unirse a una reunión de Avatour y visitar un espacio de trabajo de Avatour</a>
 <a href="#meeting-tools" class="sub">3.2 Herramientas de colaboración en reuniones y espacios de trabajo</a>
 <a href="#for-host-and-admin-users-avatour-web-console">4. Para usuarios «Host» y «Admin»: consola web de Avatour</a>
 <a href="#web-console-overview-main-menu" class="sub">4.1 Consola web: descripción general del menú principal</a>
@@ -351,7 +351,8 @@ body.print-mode .guide-article table { page-break-inside: avoid; }
 <a href="#onsite-how-to-use-the-avatour-turnkey-kit">5. In situ: cómo utilizar el kit «llave en mano» de Avatour</a>
 <a href="#51-primeros-pasos" class="sub">5.1 Primeros pasos</a>
 <a href="#52-consejos-útiles" class="sub">5.2 Consejos útiles</a>
-<a href="#53-aplicación-de-cámara-avatour" class="sub">5.3 Aplicación de cámara Avatour</a>
+<a href="#avatour-360-camera-app" class="sub">5.3 Avatour 360° Camera App</a>
+<a href="#avatour-camera-control-app" class="sub">5.4 Avatour Camera Control App (iOS y Android)</a>
 <a href="#best-practice-advice">6. Consejos sobre buenas prácticas</a>
 <a href="#61-primeros-usos-informales-y-familiarización" class="sub">6.1 Primeros usos (informales) y familiarización</a>
 <a href="#62-antes-de-una-reunión-en-directo-con-vídeo-de-360" class="sub">6.2 Antes de una reunión en directo con vídeo de 360°</a>
@@ -413,45 +414,45 @@ Echa un vistazo especialmente a <a href="https://avatour.com/features" target="_
 <h3 id="22-usuarios-registrados">2.2 Usuarios registrados</h3>
 <p>Los usuarios registrados tienen una cuenta de Avatour. Las cuentas se crean de una de las siguientes formas:</p>
 <ul>
-<li><strong>Invitados por el administrador:</strong> Durante el proceso de incorporación, Avatour configura un <strong>tenant dedicado</strong> para la organización y crea una o más <strong>cuentas de administrador</strong>. A continuación, los administradores pueden <strong>invitar a usuarios</strong> de la organización y asignarlos a <strong>grupos</strong>, que definen su rol en la plataforma (invitado, anfitrión o administrador). Los usuarios invitados reciben un <strong>enlace de registro</strong> para completar la configuración de la cuenta y establecer una contraseña.  </li>
-<li><strong>Invitados por el anfitrión:</strong> Los anfitriones pueden añadir usuarios como <strong>colaboradores editores</strong> a un espacio de trabajo. Esto consume una <strong>licencia de anfitrión</strong> y garantiza que el usuario tenga acceso de nivel de anfitrión.  </li>
-<li><strong>Aprovisionamiento automático mediante SSO (solo en los planes Enterprise y Business):</strong> El IdP puede crear cuentas automáticamente. Por defecto, las cuentas aprovisionadas mediante SSO se añaden al <strong>grupo «Invitado»</strong>, a menos que se anule mediante <strong>asignaciones de grupos SAML</strong>. Los administradores pueden seguir invitando a usuarios y asignándoles la pertenencia a grupos directamente, incluso cuando el SSO está habilitado.</li>
+<li><strong>Invitados por el administrador:</strong> Durante el proceso de incorporación, Avatour configura un <strong>tenant dedicado</strong> para la organización y crea una o más <strong>cuentas de administrador</strong>. A continuación, los administradores pueden <strong>invitar a usuarios</strong> dentro de la organización y asignarlos a <strong>grupos</strong>, que definen su rol en la plataforma (invitado, anfitrión o administrador). Los usuarios invitados reciben un <strong>enlace de registro</strong> para completar la configuración de la cuenta y establecer una contraseña.  </li>
+<li><strong>Invitados por el anfitrión:</strong> Los anfitriones pueden añadir usuarios como <strong>colaboradores con derechos de editor</strong> a un espacio de trabajo. Esto consume una <strong>licencia de anfitrión</strong> y garantiza que el usuario tenga acceso de nivel de anfitrión.  </li>
+<li><strong>Aprovisionamiento automático mediante SSO (solo en los planes Enterprise y Business):</strong> El IdP puede crear cuentas automáticamente. Por defecto, las cuentas aprovisionadas mediante SSO se añaden al <strong>grupo «Invitado»</strong>, a menos que se anule esta configuración mediante <strong>asignaciones de grupos SAML</strong>. Los administradores pueden seguir invitando a usuarios y asignándoles la pertenencia a grupos directamente, incluso cuando el SSO está habilitado.</li>
 </ul>
 <p><strong>Resumen:</strong>  </p>
 <p>Los usuarios registrados y su pertenencia a grupos se pueden gestionar de varias formas:</p>
 <ul>
 <li><strong>Gestión por parte del administrador:</strong> un administrador en la consola de Avatour puede crear usuarios y asignarlos a grupos, lo que define su rol en la plataforma (Invitado, Anfitrión o Administrador).  </li>
-<li><strong>Aprovisionamiento mediante SSO:</strong> Para los clientes de los niveles «Enterprise» o «Business» con SSO habilitado, el IdP puede aprovisionar automáticamente cuentas y asignar la pertenencia a grupos, lo que define el rol del usuario en la plataforma.  </li>
+<li><strong>Aprovisionamiento mediante SSO:</strong> Para los clientes de los planes «Enterprise» o «Business» con SSO habilitado, el IdP puede aprovisionar automáticamente cuentas y asignar la pertenencia a grupos, lo que define el rol del usuario en la plataforma.  </li>
 <li><strong>Usuarios invitados por un anfitrión:</strong> Los anfitriones pueden invitar a otros usuarios como colaboradores con rol de editor a espacios de trabajo específicos. La asignación del rol de colaborador con función de editor consume una licencia de anfitrión.</li>
 </ul>
 <p><strong>Práctica recomendada (clientes Enterprise):</strong><br />
 Para las organizaciones que prevén un gran número de usuarios que necesiten acceder a Avatour, se recomienda <strong>integrar el inicio de sesión único (SSO)</strong> y gestionar los usuarios y las pertenencias a grupos desde el <strong>IdP</strong>. Este enfoque agiliza el aprovisionamiento de cuentas, la asignación a grupos y la gestión de licencias, lo que reduce la carga administrativa y garantiza un control de acceso coherente.</p>
 <h4 id="221-usuarios-invitados">2.2.1 Usuarios invitados</h4>
 <ul>
-<li>Se añaden al <strong>grupo Invitados</strong>.  </li>
-<li>Pueden <strong>ver activos</strong> dentro de los espacios de trabajo en los que se les haya añadido como <strong>colaboradores con rol de visor</strong>.  </li>
+<li>Se añaden al <strong>grupo «Invitados»</strong>.  </li>
+<li>Pueden <strong>ver recursos</strong> dentro de los espacios de trabajo en los que se les haya añadido como <strong>colaboradores «Visores»</strong>.  </li>
 <li>No pueden crear espacios de trabajo, organizar reuniones ni subir contenido.  </li>
-<li>Las cuentas de invitado aprovisionadas mediante SSO <strong>se autentican a través del IdP</strong>; no se requiere ninguna contraseña gestionada por Avatour.</li>
-</ul>
-<hr />
-<h4 id="222-usuarios-con-licencia-acceso-a-la-consola-web">2.2.2 Usuarios con licencia (acceso a la consola web)</h4>
-<h5 id="usuarios-anfitriones-grupo-anfitrión">Usuarios anfitriones (grupo: Anfitrión)</h5>
-<ul>
-<li>Pueden crear y gestionar espacios de trabajo, invitar a colaboradores a un espacio de trabajo, <strong>organizar reuniones en directo</strong> y subir <strong>capturas rápidas</strong>.  </li>
-<li>Tienen acceso al <strong>panel de control del anfitrión</strong> y a la <strong>aplicación del operador</strong> en las cámaras de 360° compatibles.  </li>
+<li>
+<p>Las cuentas de invitado aprovisionadas mediante SSO <strong>se autentican a través del IdP</strong>; no se requiere ninguna contraseña gestionada por Avatour.</p>
+</li>
+<li>
+<p>Pueden crear y gestionar espacios de trabajo, invitar a colaboradores a un espacio de trabajo, <strong>organizar reuniones en directo</strong> y subir <strong>capturas rápidas</strong>.  </p>
+</li>
+<li>Tienen acceso al <strong>panel de control del anfitrión</strong> y a la <strong>Avatour 360° Camera App</strong> en las cámaras de 360° compatibles.  </li>
+<li>Pueden utilizar la <strong>Avatour Camera Control App</strong> para iOS y Android para controlar una Pano X V2 de forma remota, o para capturar y subir contenido con una Insta360 (véase la sección 5.4).  </li>
 </ul>
 <h5 id="usuarios-administradores-grupo-admin">Usuarios administradores (Grupo: Admin)</h5>
 <ul>
-<li>Incluye todas las funciones de anfitrión, además de la administración completa de cuentas.</li>
+<li>Incluye todas las funciones de «Anfitrión», además de la administración completa de la cuenta.</li>
 </ul>
 <p><strong>Los privilegios adicionales de administrador incluyen:</strong></p>
 <p><strong>Gestión de cuentas</strong>  </p>
 <ul>
 <li>Crear nuevos usuarios y asignarlos a grupos.</li>
-<li>Restablecer contraseñas cuando la gestión corre a cargo de Avatour (no aplicable cuando el SSO está habilitado). </li>
-<li>Ascender a los usuarios invitados a la categoría de anfitrión.  </li>
-<li>Desactivar usuarios (las cuentas de administrador deben convertirse primero en de anfitrión antes de su eliminación).  </li>
-<li>Transferir activos de un usuario anfitrión a otro durante la eliminación.</li>
+<li>Restablecer contraseñas cuando la gestión la realiza Avatour (no aplicable cuando el SSO está habilitado). </li>
+<li>Ascender a los usuarios «Invitados» a «Anfitrión».  </li>
+<li>Desactivar usuarios (las cuentas de «Administrador» deben convertirse primero en «Anfitrión» antes de su eliminación).  </li>
+<li>Transferir activos de un usuario «Anfitrión» a otro durante la eliminación.</li>
 </ul>
 <p><strong>Configuración</strong>  </p>
 <ul>
@@ -494,7 +495,7 @@ Para las organizaciones que prevén un gran número de usuarios que necesiten ac
   También puedes recibir una invitación como <strong>colaborador de un espacio de trabajo</strong> para revisar activos <strong>de forma asíncrona</strong> (según tu propio horario).</p>
 </li>
 </ul>
-<h3 id="how-to-join-an-avatour-meeting-and-visit-an-avatour-workspace">3.1 Cómo unirse a una reunión de Avatour y visitar un espacio de trabajo de Avatour</h3>
+<h3 id="cómo-unirse-a-una-reunión-de-avatour-y-visitar-un-espacio-de-trabajo-de-avatour">3.1 Cómo unirse a una reunión de Avatour y visitar un espacio de trabajo de Avatour</h3>
 <h4 id="any-flat-screen">3.1.1 Cualquier dispositivo de «pantalla plana» con un navegador web</h4>
 <p>Puedes unirte a una reunión de Avatour desde <strong>cualquier ordenador de sobremesa o portátil, smartphone o tableta</strong> utilizando un navegador web.  </p>
 <h5 id="unirse-a-una-reunión-de-avatour">Unirse a una reunión de Avatour</h5>
@@ -506,8 +507,8 @@ Para las organizaciones que prevén un gran número de usuarios que necesiten ac
 <li>
 <p>Normalmente recibirás una <strong>invitación de calendario</strong> con un <strong>enlace directo para unirte</strong> (por ejemplo: <code>https://avatour.live/join?s=xxxxx</code>).  </p>
 <ul>
-<li>Al hacer clic en el enlace, se rellenará automáticamente el <strong>código de reunión de 5 caracteres</strong> y se te redirigirá a la reunión.</li>
-<li><strong>Se requiere autenticación:</strong> Algunas reuniones están restringidas a usuarios registrados. En este caso, la invitación indicará que debes <strong>iniciar sesión para acceder a la reunión</strong>.  </li>
+<li>Al hacer clic en el enlace, se completará automáticamente el <strong>código de reunión de 5 caracteres</strong> y se le redirigirá a la reunión.</li>
+<li><strong>Se requiere autenticación:</strong> Algunas reuniones están restringidas a usuarios registrados. En este caso, la invitación indicará que debe <strong>iniciar sesión para acceder a la reunión</strong>.  </li>
 <li><strong>Reuniones protegidas con contraseña:</strong> Algunas reuniones pueden requerir una contraseña. En ese caso, la invitación incluirá la contraseña que debes introducir para unirte.</li>
 </ul>
 </li>
@@ -521,10 +522,10 @@ Para las organizaciones que prevén un gran número de usuarios que necesiten ac
 <li>Si la reunión requiere <strong>autenticación</strong>, tendrás que <strong>iniciar sesión con tu cuenta de Avatour</strong> antes de unirte.</li>
 </ol>
 <blockquote>
-<p><strong>Consejo 1:</strong> Si tu cámara o micrófono no funcionan, es posible que otra aplicación los esté utilizando (por ejemplo, Microsoft Teams o Zoom). Cierra cualquier aplicación que pueda estar utilizando tu cámara o micrófono y, a continuación, sal de la reunión de Avatour y vuelve a unirte a ella.  </p>
+<p><strong>Consejo 1:</strong> Si tu cámara o micrófono no funcionan, es posible que otra aplicación los esté utilizando (por ejemplo, Microsoft Teams o Zoom). Cierra cualquier aplicación que pueda estar utilizando tu cámara o micrófono y, a continuación, sal y vuelve a unirte a la reunión de Avatour.  </p>
 <p><strong>Consejo 2:</strong> Si sigues sin poder unirte a la reunión, realiza esta prueba: <a href="https://avatour.live/test" target="_blank" rel="noopener">https://avatour.live/test</a>.<br />
 La prueba permite determinar si tu <strong>cortafuegos corporativo o tu red</strong> están bloqueando el acceso, y te proporcionará información útil para hablar con tu equipo de TI.  </p>
-<p><strong>Consejo 3:</strong> <strong>No</strong> utilices las aplicaciones de Avatour para iOS o Android para unirte a las reuniones. Estas aplicaciones solo son necesarias cuando <strong>se retransmite una reunión en directo desde una cámara Insta360</strong>, ya que dichas cámaras no pueden ejecutar directamente el software Avatour 360° y requieren un smartphone como dispositivo auxiliar.</p>
+<p><strong>Consejo 3:</strong> No necesitas una aplicación para unirte a una reunión de Avatour; puedes hacerlo directamente desde tu navegador web. La <strong>Avatour Camera Control App</strong> para iOS y Android está destinada a los operadores de cámara: utilízala para controlar una Pano X V2 de forma remota, o para grabar y subir contenido con una Insta360 (consulta la sección 5.4).</p>
 </blockquote>
 <h5 id="visitar-un-espacio-de-trabajo-de-avatour-sin-unirte-a-una-reunión-de-avatour">Visitar un espacio de trabajo de Avatour (sin unirte a una reunión de Avatour)</h5>
 <p>Puedes acceder a un espacio de trabajo de las siguientes formas:</p>
@@ -535,11 +536,9 @@ La prueba permite determinar si tu <strong>cortafuegos corporativo o tu red</str
 </li>
 <li>
 <p><strong>Espacio de trabajo restringido:</strong><br />
-  Si el espacio de trabajo es restringido, debes ser añadido como <strong>colaborador</strong> con permisos de <strong>editor</strong> o <strong>visor</strong>.</p>
-</li>
-<li>
-<p>Cuando te añadan como colaborador, recibirás una <strong>notificación por correo electrónico</strong> con un enlace al espacio de trabajo.</p>
+  Si el espacio de trabajo es restringido, debes ser añadido como <strong>colaborador</strong> con permisos de <strong>editor</strong> o de <strong>visor</strong>.</p>
 <ol>
+<li>Cuando te añadan como colaborador, recibirás una <strong>notificación por correo electrónico</strong> con un enlace al espacio de trabajo.</li>
 <li>Haz clic en el enlace del correo electrónico para abrir el espacio de trabajo. Si aún no has iniciado sesión, se te pedirá que <strong>inicies sesión o completes el registro</strong>.</li>
 <li>Una vez que hayas iniciado sesión, el espacio de trabajo se abrirá automáticamente.</li>
 </ol>
@@ -550,34 +549,34 @@ La prueba permite determinar si tu <strong>cortafuegos corporativo o tu red</str
 <p>Puedes unirte a una reunión y visitar un espacio de trabajo desde una amplia gama de cascos compatibles de Meta y Pico. Para ello: </p>
 <ol>
 <li>Instala nuestra aplicación Avatour desde la tienda de aplicaciones de realidad virtual correspondiente: <a href="https://avatour.com/support/which-vr-headsets-can-i-use-with-avatour" target="_blank" rel="noopener">Cómo instalar la aplicación Avatour VR</a></li>
-<li>Abre nuestra aplicación e introduce el código de la reunión o selecciona un espacio de trabajo para unirte a una reunión. Para obtener más información sobre cómo utilizar nuestra aplicación de realidad virtual, consulta nuestro artículo de la Base de conocimientos <a href="https://avatour.com/support/what-features-are-available-to-vr-guests" target="_blank" rel="noopener">aquí</a>.</li>
+<li>Abre nuestra aplicación e introduce el código de la reunión o selecciona un espacio de trabajo para unirte a una reunión. Para obtener más información sobre cómo utilizar nuestra aplicación de realidad virtual, consulta nuestro artículo de la base de conocimientos <a href="https://avatour.com/support/what-features-are-available-to-vr-guests" target="_blank" rel="noopener">aquí</a>.</li>
 </ol>
 <h3 id="meeting-tools">3.2 Herramientas de colaboración en reuniones y espacios de trabajo</h3>
 <p>Avatour permite la colaboración en dos contextos principales:</p>
 <ol>
-<li><strong>Reuniones (sincrónicas):</strong> Colabora en tiempo real con otros participantes, incluyendo visitas in situ en directo o la revisión conjunta de contenidos grabados.  </li>
+<li><strong>Reuniones (sincrónicas):</strong> Colabora en tiempo real con otros participantes, lo que incluye visitas in situ en directo o la revisión conjunta de contenidos grabados.  </li>
 <li><strong>Espacios de trabajo (asincrónicos):</strong> Revisa e interactúa con los contenidos según tu propio horario, las 24 horas del día, los 7 días de la semana.</li>
 </ol>
 <p>Las <strong>herramientas de colaboración son en su mayoría similares</strong> entre las reuniones y los espacios de trabajo, con algunas diferencias debidas al contexto sincrónico frente al asincrónico.</p>
 <h4 id="321-diseño-de-la-interfaz">3.2.1 Diseño de la interfaz</h4>
 <p>La interfaz de Avatour se organiza en torno a tres áreas principales:</p>
 <ul>
-<li><strong>Panel izquierdo</strong>: recursos del espacio de trabajo y herramientas de apoyo  </li>
-<li><strong>Área central</strong>: área principal de visualización para el vídeo en directo, los recursos y el panel de control del espacio de trabajo  </li>
-<li><strong>Panel derecho</strong>: información contextual, como participantes, reuniones o chat  </li>
+<li><strong>Panel izquierdo</strong> – Recursos del espacio de trabajo y herramientas de apoyo  </li>
+<li><strong>Área central</strong> – Área principal de visualización para el vídeo en directo, los recursos y el panel de control del espacio de trabajo  </li>
+<li><strong>Panel derecho</strong> – Información contextual, como participantes, reuniones o chat  </li>
 </ul>
 <p>La mayoría de las interacciones se inician desde el <strong>menú inferior</strong>.<br />
 Al hacer clic en una opción del menú, se abre un <strong>panel lateral</strong> a la izquierda o a la derecha de la pantalla, mientras que el <strong>lienzo central</strong> sigue siendo el área de visualización principal.</p>
 <hr />
-<h4 id="322-ejemplo-de-vista-de-reunión">3.2.2 Ejemplo de vista de reunión</h4>
-<p>A continuación se muestra un ejemplo de vista en una reunión de Avatour:</p>
-<p><img alt="Interfaz de usuario de una reunión de Avatour con el panel de recursos, el lienzo en blanco y el panel de participantes" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-meeting-assets-blank-participants.png" /><br />
+<h4 id="322-ejemplo-de-vista-de-una-reunión">3.2.2 Ejemplo de vista de una reunión</h4>
+<p>A continuación se muestra un ejemplo de una vista en una reunión de Avatour:</p>
+<p><img alt="Interfaz de usuario de una reunión de Avatour con panel de recursos, lienzo en blanco y panel de participantes" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-meeting-assets-blank-participants.png" /><br />
 <em>Reunión de Avatour con el panel de recursos (izquierda), el lienzo (centro) y el panel de participantes (derecha)</em></p>
 <hr />
 <h4 id="323-ejemplo-de-vista-del-espacio-de-trabajo">3.2.3 Ejemplo de vista del espacio de trabajo</h4>
-<p>A continuación se muestra un ejemplo de la vista del espacio de trabajo:</p>
-<p><img alt="Espacio de trabajo de Avatour con el panel de recursos, el lienzo en blanco y el panel de reuniones" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-workspace-assets-blank-meetings.png" /><br />
-<em>Espacio de trabajo de Avatour con el panel de recursos (izquierda), el lienzo (centro) y el panel de reuniones (derecha)</em></p>
+<p>A continuación se muestra un ejemplo de una vista del espacio de trabajo:</p>
+<p><img alt="Espacio de trabajo de Avatour con panel de recursos, lienzo en blanco y panel de reuniones" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-workspace-assets-blank-meetings.png" /><br />
+<em>Espacio de trabajo de Avatour con panel de recursos (izquierda), lienzo (centro) y panel de reuniones (derecha)</em></p>
 <hr />
 <h4 id="324-descripción-general-del-menú-inferior">3.2.4 Descripción general del menú inferior</h4>
 <p>El menú inferior permite acceder a los controles y paneles principales de la interfaz:</p>
@@ -587,18 +586,18 @@ Al hacer clic en una opción del menú, se abre un <strong>panel lateral</strong
 <ul>
 <li><strong>Recursos</strong>: revisa los archivos del espacio de trabajo, incluidos vídeos grabados, imágenes, capturas de pantalla y archivos PDF. </li>
 <li><strong>Chat</strong>: envía mensajes a todos los participantes de la reunión.  </li>
-<li><strong>Cámara</strong> – Activa o desactiva tu cámara web.  </li>
-<li><strong>Micrófono</strong> – Silencia o desactiva el silencio de tu micrófono.  </li>
-<li><strong>Presentar</strong> – Presenta un recurso, el escritorio o la imagen de la cámara web (consulta la sección «Presentar» más abajo).  </li>
-<li><strong>Herramientas del anfitrión</strong> (solo para anfitriones):  <ul>
-<li><strong>Bloquear enfoque</strong>: bloquea la vista para todos los participantes. </li>
+<li><strong>Cámara</strong>: activa o desactiva tu cámara web.  </li>
+<li><strong>Micrófono</strong> – Silenciar o activar el sonido de tu micrófono.  </li>
+<li><strong>Presentar</strong> – Presentar un recurso, el escritorio o la imagen de la cámara web (consulta la sección «Presentar» más abajo).  </li>
+<li><strong>Herramientas del anfitrión</strong> (solo para anfitriones): </li>
+<li><strong>Bloquear enfoque</strong> – Bloquear la vista para todos los participantes.  <ul>
+<li><strong>Silenciar a todos</strong>: silencia a todos los participantes.  </li>
 </ul>
 </li>
-<li><strong>Silenciar a todos</strong>: silencia a todos los participantes.  </li>
 <li><strong>Activar pantalla completa</strong>: muestra la pestaña de la reunión a pantalla completa.  </li>
 <li><strong>Salir de la reunión</strong>: abandona la reunión.  </li>
-<li><strong>Iniciar grabación</strong> – Utiliza este botón para iniciar y detener la grabación manualmente durante una reunión. Como alternativa, las reuniones se pueden grabar automáticamente si se ha activado la opción <strong>inicio automático de grabación</strong> en la configuración del espacio de trabajo. En ambos casos, las grabaciones se guardan en los recursos del espacio de trabajo.</li>
-<li><strong>Mapa</strong> – Abre o cierra el panel del mapa para ver el movimiento de la cámara en los recursos que cuentan con un registro GPS. Al hacer clic en una ubicación, se salta al punto exacto del vídeo. El mapa se actualiza en tiempo real a medida que se reproduce el vídeo. Las notas también se muestran en el mapa.</li>
+<li><strong>Iniciar grabación</strong>: utiliza este botón para iniciar y detener la grabación manualmente durante una reunión. Como alternativa, las reuniones se pueden grabar automáticamente si se activa la opción <strong>«Iniciar grabación automáticamente»</strong> en la configuración del espacio de trabajo. En ambos casos, las grabaciones se guardan en los recursos del espacio de trabajo.</li>
+<li><strong>Mapa</strong>: abre o cierra el panel del mapa para ver el movimiento de la cámara en los recursos con un registro GPS. Al hacer clic en una ubicación, se salta al punto exacto del vídeo. El mapa se actualiza en tiempo real a medida que se reproduce el vídeo. Las notas también se muestran en el mapa.</li>
 <li><strong>Participantes</strong> – Abre o cierra el panel de participantes.  </li>
 <li><strong>Información de la reunión</strong> – Consulta el código de la reunión, el enlace a la reunión y accede a tutoriales relacionados.  </li>
 </ul>
@@ -614,33 +613,33 @@ Al hacer clic en una opción del menú, se abre un <strong>panel lateral</strong
 <h5 id="menú-presentar">Menú «Presentar»</h5>
 <p>La opción <strong>Presentar</strong> del menú inferior de la reunión te permite compartir contenido con todos los participantes.</p>
 <ul>
-<li><strong>Cámara</strong> – Comparte la cámara de tu dispositivo (portátil, smartphone, etc.). Esto también se puede utilizar durante una reunión de vídeo en directo a 360° para superponer una vista secundaria con el fin de mostrar primeros planos o detalles específicos. Al compartir la cámara de un smartphone (delantera o trasera), los participantes remotos de la reunión pueden utilizar el zoom del smartphone y también activar y desactivar la linterna.</li>
-<li><strong>Escritorio</strong> – Comparte la pantalla de tu escritorio con todos los participantes.  </li>
-<li><strong>Recurso</strong> – Presenta un recurso desde el espacio de trabajo. Al seleccionar un recurso se abre la <strong>barra de herramientas de recursos</strong>, que ofrece controles de reproducción y herramientas de colaboración específicas para el recurso que se está presentando.</li>
+<li><strong>Cámara</strong>: comparte la cámara de tu dispositivo (portátil, smartphone, etc.). Esto también se puede utilizar durante una videoconferencia en directo a 360° para superponer una vista secundaria con primeros planos o detalles específicos. Al compartir la cámara de un smartphone (delantera o trasera), los participantes remotos pueden utilizar el zoom del smartphone y también activar y desactivar la linterna.</li>
+<li><strong>Escritorio</strong>: comparte la pantalla de tu escritorio con todos los participantes.  </li>
+<li><strong>Recurso</strong>: presenta un recurso desde el espacio de trabajo. Al seleccionar un recurso, se abre la <strong>barra de herramientas de recursos</strong>, que ofrece controles de reproducción y herramientas de colaboración específicas para el recurso que se está presentando.</li>
 </ul>
 <h5 id="barras-de-herramientas-de-recursos-y-de-360-en-directo-en-las-reuniones">Barras de herramientas de recursos y de 360° en directo en las reuniones</h5>
 <p>Al presentar un recurso en una reunión, la <strong>barra de herramientas de recursos</strong> aparece sobre el lienzo. Estas son las herramientas y los elementos del menú disponibles al <u>presentar un recurso en una reunión</u> —explicados de izquierda a derecha—.</p>
 <p><img alt="Menú de Avatour al presentar un activo en una reunión" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-present-asset-menu-meeting.png" /> <em>Menú de Avatour al presentar un activo en una reunión</em></p>
 <p>Cuando se transmite un vídeo en directo de 360° en una reunión, este menú aparece en la parte inferior del lienzo.</p>
 <p><img src="https://res.cloudinary.com/avatour/image/upload/c_fill,g_auto,w_600,h_120,f_auto,q_auto/avatour-screenshot-live360video-menu-meeting_cguwzb.png" alt="Menú de Avatour con vídeo en directo de 360° en una reunión" style="width:50%; display:block; border:1px solid #DDE5EA; border-radius:6px; margin:20px 0 4px;"> <em>Menú de Avatour con vídeo en directo de 360° en una reunión</em></p>
-<p>A continuación se ofrece una descripción de todos los elementos que aparecen en los menús anteriores.</p>
+<p>A continuación se describen todos los elementos que aparecen en los menús anteriores.</p>
 <ul>
-<li><strong>Línea de tiempo del vídeo / Barra de progreso</strong>: muestra el progreso del vídeo con notas y temas clave extraídos del audio. Haz clic en una nota o en un tema para saltar a ese momento y abrir la nota. Incluye controles de <strong>Reproducir / Pausa</strong>.   </li>
-<li><strong>Instantánea</strong>: captura una imagen de 360° o en 2D del recurso o de una retransmisión en directo. Durante una reunión con vídeo en directo de 360°, existe la opción de tomar una instantánea de 360° «SuperFreeze». Se trata de una instantánea de mayor resolución (6k) para la que se pausa la retransmisión en directo con el fin de utilizar la cámara durante unos segundos y tomar dicha instantánea. El operador de cámara también debe autorizar la captura de una instantánea «SuperFreeze».  </li>
+<li><strong>Línea de tiempo del vídeo / Barra de progreso</strong>: muestra el progreso del vídeo con notas y temas clave extraídos del audio. Haz clic en una nota o en un tema para saltar a ese momento y abrir la nota. Incluye controles de <strong>Reproducir / Pausar</strong>.   </li>
+<li><strong>Instantánea</strong>: captura una imagen de 360° o en 2D a partir del recurso o de una retransmisión en directo. Durante una reunión con vídeo en directo de 360°, existe la opción de tomar una instantánea de 360° «SuperFreeze». Se trata de una instantánea de mayor resolución (6k) para la que se pausa la retransmisión en directo con el fin de utilizar la cámara durante unos segundos para tomar dicha instantánea. El operador de cámara también debe autorizar la toma de una instantánea «SuperFreeze».  </li>
 <li><strong>Spotlight</strong>: resalta un área específica para todos los participantes durante las sesiones en directo.  </li>
-<li><strong>Mostrar/Ocultar punto de vista (POV)</strong>: muestra hacia dónde mira cada participante en el vídeo de 360°.  </li>
-<li><strong>Notas</strong>: crea notas vinculadas a momentos y posiciones específicos en un recurso o durante una retransmisión de vídeo en directo. (Nota: durante una retransmisión en directo, se creará automáticamente un recurso = instantánea para capturar la nota) </li>
+<li><strong>Mostrar/ocultar punto de vista (POV)</strong>: muestra hacia dónde mira cada participante en el vídeo de 360°.  </li>
+<li><strong>Notas</strong>: crea notas vinculadas a momentos y posiciones específicos en un recurso o durante una retransmisión de vídeo en directo. (Nota: Durante una retransmisión en directo, se creará automáticamente un recurso = instantánea para capturar la nota) </li>
 </ul>
 <blockquote>
-<p><strong>Las notas</strong> son, en esencia, conversaciones que permiten colaborar directamente en un activo, proporcionando el contexto visual completo. Cada nota tiene un autor y puede clasificarse (Observación, Problema, Acción, Recomendación), seguirse por estado (Abierta → En curso → Resuelta), asignarse a un responsable y compartirse mediante enlaces directos. Si el activo tiene un registro GPS, las notas también muestran las coordenadas GPS. Las notas también se pueden desplazar a otra posición (arrastra el icono de la nota para cambiar la posición) y mover en la línea de tiempo (avanza o retrocede en la línea de tiempo). También puedes adjuntar un archivo a una respuesta en una nota. Las notas se pueden crear (1) haciendo clic en el icono de nota del menú situado en la parte inferior de la pantalla (el cursor cambiará y ya podrás crear la nota en el activo o en la retransmisión en directo) y (2) con la ayuda de la IA a partir de la información hablada en un activo.</p>
+<p><strong>Las notas</strong> son, en esencia, conversaciones que permiten la colaboración directamente en un recurso, proporcionando el contexto visual completo. Cada nota tiene un autor y puede clasificarse (Observación, Problema, Acción, Recomendación), seguirse por estado (Abierto → En curso → Resuelto), asignarse a un responsable y compartirse mediante enlaces directos. Si el activo cuenta con un registro GPS, las notas también muestran las coordenadas GPS. Las notas también pueden desplazarse a otra posición (arrastra el icono de la nota para cambiar la posición) y moverse en la línea de tiempo (avanza o retrocede en la línea de tiempo). También puedes adjuntar un archivo a una respuesta en una nota. Las notas se pueden crear (1) haciendo clic en el icono de nota del menú situado en la parte inferior de la pantalla (el cursor cambiará y ya podrás crear la nota en el activo o en la retransmisión en directo) y (2) con la ayuda de la IA a partir de la información hablada en un activo.</p>
 </blockquote>
 <p><img alt="Nota de Avatour y filtro de notas" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-present-asset-menu-meeting-showing-notes-and-filters.png" /> <em>Notas de Avatour y filtros de notas</em></p>
 <blockquote>
-<p><strong>Notas generadas por IA: comandos de voz</strong> – Se generan automáticamente con comandos de voz explícitos como «insertar nota», «tomar una nota» o «crear una nota» al grabar el recurso. A continuación, estas notas aparecen en la línea de tiempo y el usuario debe <strong>colocarlas y finalizarlas</strong>. La IA también ayudará a colocar la nota intentando encontrar los objetos mencionados.</p>
+<p><strong>Notas generadas por IA: comandos de voz</strong> – Se generan automáticamente con comandos de voz explícitos como «insertar nota», «tomar una nota» o «crear una nota» al grabar el recurso. A continuación, estas notas aparecen en la línea de tiempo y el usuario debe <strong>colocarlas en su sitio y finalizarlas</strong>. La IA también ayudará a colocar la nota intentando encontrar los objetos mencionados.</p>
 </blockquote>
 <p><img alt="Notas de Avatour: generadas por comando de voz" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-notes-voice-command-generated.png" /> <em>Notas de Avatour: generadas por comando de voz</em></p>
 <blockquote>
-<p><strong>Notas generadas por IA: Evidencia verbal implícita</strong> – Se generan automáticamente cuando la grabación detecta menciones en la pista de audio del vídeo que parecen indicar cuestiones que deben registrarse para su seguimiento. Las notas generadas por IA deben ser aprobadas primero por el propietario de la nota (véase el panel de control del espacio de trabajo más abajo). Una vez aprobadas, son similares a las notas de comando de voz, ya que aparecen en la línea de tiempo y el usuario debe <strong>colocarlas en su posición y finalizarlas</strong>. La IA también ayudará a colocar la nota intentando localizar los objetos mencionados.</p>
+<p><strong>Notas generadas por IA: Evidencia verbal implícita</strong> – Se generan automáticamente cuando la grabación detecta menciones en la pista de audio del vídeo que parecen indicar cuestiones que deben registrarse para su seguimiento. Las notas generadas por IA deben ser aprobadas primero por el propietario de la nota (véase el panel de control del espacio de trabajo más abajo). Una vez aprobadas, son similares a las notas de comando de voz, ya que aparecen en la línea de tiempo y el usuario debe <strong>colocarlas en su posición y darlas por finalizadas</strong>. La IA también ayudará a colocar la nota intentando encontrar el objetomencionados.</p>
 </blockquote>
 <ul>
 <li><strong>Panel de notas y resumen</strong>: abre un panel lateral que muestra todas las notas, los temas clave y un resumen ejecutivo del activo. Al hacer clic en un elemento, se accede a ese momento del vídeo.  </li>
@@ -648,19 +647,19 @@ Al hacer clic en una opción del menú, se abre un <strong>panel lateral</strong
 <p><img alt="Resumen ejecutivo del activo de Avatour" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-present-asset-menu-meeting-showing-exec-summary.png" /> <em>Resumen ejecutivo de Avatour al presentar un activo en una reunión</em></p>
 <p><img alt="Temas de Avatour" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-present-asset-menu-meeting-showing-topics.png" /> <em>Temas de Avatour durante la presentación de un activo en una reunión</em></p>
 <p>Desde el <strong>panel lateral</strong>, puedes <strong>imprimir un informe de activos</strong> o <strong>descargarlo como archivo TXT o CSV</strong>. Los informes pueden incluir varios elementos que puedes <strong>seleccionar antes de exportarlos</strong>. </p>
-<p><img alt="Menús de impresión del informe de activos de Avatour" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-asset-report-print-menus.png" /> 
- <em>Menús de impresión y descarga del informe de activos de Avatour</em>  </p>
-<p><img alt="Selección de elementos del informe de activos de Avatour" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-asset-report-element-selection.png" /> 
- <em>Menú de selección de elementos del informe de activos de Avatour</em></p>
+<p><img alt="Menús de impresión del informe de activos de Avatour" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-asset-report-print-menus.png" /><br />
+<em>Menús de impresión y descarga del informe de recursos de Avatour</em> </p>
+<p><img alt="Selección de elementos para imprimir el informe de recursos de Avatour" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-asset-report-element-selection.png" /><br />
+<em>Menú de selección de elementos del informe de activos de Avatour</em></p>
 <ul>
-<li><strong>Compartir enlace</strong> – Comparte un enlace a una nota o escena específica del recurso.  </li>
-<li><strong>Subtítulos (CC)</strong> – Muestra la transcripción del texto en pantalla durante la reproducción del vídeo.</li>
+<li><strong>Compartir enlace</strong>: comparte un enlace a una nota o escena específica del activo.  </li>
+<li><strong>Subtítulos (CC)</strong>: muestra la transcripción del texto en pantalla durante la reproducción del vídeo.</li>
 </ul>
 <h5 id="barra-de-herramientas-del-recurso-espacio-de-trabajo">Barra de herramientas del recurso (espacio de trabajo)</h5>
 <p>Al revisar un recurso en un espacio de trabajo, la barra de herramientas es similar, pero está optimizada para el uso individual:</p>
-<p><img alt="Menú de Avatour al presentar un activo fuera de una reunión, p. ej., al visitar un espacio de trabajo" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-present-asset-menu-workspace.png" /> <em>Menú de Avatour al presentar un recurso en un espacio de trabajo</em></p>
+<p><img alt="Menú de Avatour al presentar un recurso fuera de una reunión, p. ej., al visitar un espacio de trabajo" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-present-asset-menu-workspace.png" /> <em>Menú de Avatour al presentar un recurso en un espacio de trabajo</em></p>
 <ul>
-<li><strong>Línea de tiempo del vídeo / Barra de progreso</strong>: muestra el progreso del vídeo con notas y temas clave extraídos de la pista de audio. Haz clic en cualquier punto de la línea de tiempo para desplazarte por el vídeo. Haz clic en una nota o en un tema para saltar a ese momento y abrir la nota. Incluye controles de <strong>Reproducir / Pausar</strong>.  </li>
+<li><strong>Línea de tiempo del vídeo / Barra de progreso</strong> – Muestra el progreso del vídeo con notas y temas clave extraídos de la pista de audio. Haz clic en cualquier punto de la línea de tiempo para desplazarte por el vídeo. Haz clic en una nota o en un tema para saltar a ese momento y abrir la nota. Incluye controles de <strong>Reproducir / Pausar</strong>.  </li>
 <li><strong>Instantánea, Notas, Panel de notas y resumen, Compartir enlace, Subtítulos</strong>  </li>
 <li>No disponible: <strong>Spotlight, POV</strong> (estas funciones requieren participantes en directo)  </li>
 <li>Controles adicionales:<ul>
@@ -668,7 +667,7 @@ Al hacer clic en una opción del menú, se abre un <strong>panel lateral</strong
 </ul>
 </li>
 <li><strong>Velocidad de reproducción</strong>: ajustar la velocidad (0,5×–2×) </li>
-<li><strong>Recortar vídeo</strong>: recortar el principio o el final del recurso</li>
+<li><strong>Recortar vídeo</strong>: recortar el principio o el final del archivo</li>
 </ul>
 <h2 id="for-host-and-admin-users-avatour-web-console">4. Para usuarios «Host» y «Admin»: consola web de Avatour</h2>
 <p>Al iniciar sesión en tu cuenta de usuario de Avatour, accederás a la <strong>Consola web</strong>.  </p>
@@ -677,14 +676,14 @@ Al hacer clic en una opción del menú, se abre un <strong>panel lateral</strong
 <p><img alt="Consola web de Avatour - Menú principal" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-main-menu.png" /> <em>Consola web de Avatour - Menú principal</em></p>
 <ul>
 <li><strong>Espacios de trabajo</strong>: organiza tu contenido de forma eficiente. Cada espacio de trabajo contiene <strong>Recursos</strong>, <strong>Colaboradores</strong>, <strong>Reuniones</strong> y <strong>Configuración</strong>.  </li>
-<li><strong>Recursos</strong> – Accede y gestiona todos tus recursos (vídeos, imágenes, archivos PDF). Los administradores pueden ver todos los recursos de la cuenta, y los recursos compartidos son visibles para todos los usuarios.  </li>
-<li><strong>Perfil</strong> – Gestiona tu idioma, contraseña y autenticación de dos factores (2FA).  </li>
-<li><strong>Análisis</strong> – Realiza un seguimiento de la actividad de las sesiones, el uso de los espacios de trabajo y las métricas de ROI.  </li>
-<li><strong>Configuración</strong> <em>(solo para administradores)</em> – Configura los valores predeterminados de los espacios de trabajo, las reuniones y los recursos en toda la organización. Los administradores también pueden personalizar la imagen de marca (logotipo, colores, fondos).  </li>
+<li><strong>Recursos</strong>: accede y gestiona todos tus recursos (vídeos, imágenes, archivos PDF). Los administradores pueden ver todos los recursos de la cuenta, y los recursos compartidos son visibles para todos los usuarios.  </li>
+<li><strong>Perfil</strong>: gestiona tu idioma, contraseña y autenticación de dos factores (2FA).  </li>
+<li><strong>Análisis</strong>: realiza un seguimiento de la actividad de las sesiones, el uso de los espacios de trabajo y las métricas de ROI.  </li>
+<li><strong>Configuración</strong> <em>(solo para administradores)</em>: configura los valores predeterminados de los espacios de trabajo, las reuniones y los recursos en toda la organización. Los administradores también pueden personalizar la imagen de marca (logotipo, colores, fondos).  </li>
 <li><strong>Cuenta</strong> <em>(solo para administradores)</em>: gestiona los usuarios registrados y las cámaras de 360°.  </li>
 <li><strong>Inicio de sesión en el dispositivo</strong>: introduce el código que aparece en tu cámara de 360° para emparejarla con tu cuenta. Consulta también el apartado 5.3 «Cuenta» más abajo.</li>
-<li><strong>Tutoriales</strong>: accede a tutoriales guiados y a esta Guía del usuario y de buenas prácticas. </li>
-<li><strong>Cerrar sesión</strong>: cierra sesión en la consola.</li>
+<li><strong>Tutoriales</strong>: acceda a tutoriales guiados y a esta Guía del usuario y de buenas prácticas. </li>
+<li><strong>Cerrar sesión</strong>: cierre la sesión en la consola.</li>
 </ul>
 <blockquote>
 <p>Secciones como «Perfil», «Inicio de sesión en el dispositivo», «Tutoriales» y «Cerrar sesión» se explican por sí mismas y no tienen subsecciones detalladas.</p>
@@ -693,11 +692,11 @@ Al hacer clic en una opción del menú, se abre un <strong>panel lateral</strong
 <h3 id="web-console-details-by-menu-item">4.2 Consola web: detalles por elemento del menú (con imágenes)</h3>
 <h4 id="421-espacios-de-trabajo">4.2.1 Espacios de trabajo</h4>
 <p>Los espacios de trabajo son unidades organizativas flexibles que te permiten gestionar activos, colaboradores y reuniones en un solo lugar. Puedes crear un nuevo espacio de trabajo con el botón <strong>Nuevo espacio de trabajo</strong> situado en la esquina superior derecha.</p>
-<p><img alt="Consola web de Avatour - Elemento del menú principal «Espacios de trabajo»" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-main-menu-workspaces.png" /> <em>Consola web de Avatour - Elemento del menú principal «Espacios de trabajo»</em></p>
+<p><img alt="Consola web de Avatour: elemento del menú principal «Espacios de trabajo»" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-main-menu-workspaces.png" /> <em>Consola web de Avatour: elemento del menú principal «Espacios de trabajo»</em></p>
 <p>Haz clic en el icono de la campana para ver un resumen de la actividad del espacio de trabajo durante los últimos 7 días.</p>
 <p><img alt="Consola web de Avatour - Actividades recientes del espacio de trabajo" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-main-menu-workspace-recent-activities.png" /> <em>Actividades recientes del espacio de trabajo</em></p>
 <p>Dentro de un espacio de trabajo:</p>
-<p><img alt="Espacio de trabajo de Avatour con el panel de recursos, el panel de control y el panel de reuniones" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-workspace-dashboard.png" /> <em>Espacio de trabajo con activos (izquierda), panel de control del espacio de trabajo (centro) y reuniones (derecha)</em></p>
+<p><img alt="Espacio de trabajo de Avatour con el panel de activos, el panel de control y el panel de reuniones" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-workspace-dashboard.png" /> <em>Espacio de trabajo con activos (izquierda), panel de control del espacio de trabajo (centro) y reuniones (derecha)</em></p>
 <p>En el centro se encuentra el panel de control del espacio de trabajo, que ofrece una visión general de todas las notas de los recursos asignados a ese espacio de trabajo, con varios menús desplegables para filtrar según distintos atributos de las notas. Aquí también puedes aceptar o eliminar las notas sugeridas por la IA. Además, puedes exportar todas las notas desde esta vista.</p>
 <p>En los menús inferiores encontrarás:</p>
 <ul>
@@ -726,8 +725,8 @@ Al hacer clic en una opción del menú, se abre un <strong>panel lateral</strong
 <p><img alt="Configuración de Avatour - Vista del espacio de trabajo" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-workspace-settings.png" /> <em>Configuración del espacio de trabajo</em></p>
 <p><strong>Configuración del espacio de trabajo</strong></p>
 <ul>
-<li><strong>Plantilla de informe</strong>: selecciona una plantilla de inspección para los informes generados por IA. Puedes subirlas en la cuenta (véase más abajo).  </li>
-<li><strong>Habilitar notificaciones</strong>: correos electrónicos diarios con un resumen de los cambios en el estado de las notas.  </li>
+<li><strong>Plantilla de informe</strong> – Selecciona una plantilla de inspección para los informes generados por IA. Puedes subirlas en la cuenta (véase más abajo).  </li>
+<li><strong>Habilitar notificaciones</strong> – Correos electrónicos diarios con un resumen de los cambios en el estado de las notas.  </li>
 </ul>
 <p><img alt="Notificaciones por correo electrónico - Ejemplo" src="https://res.cloudinary.com/avatour/image/upload/c_crop,h_600,w_600,x_170,y_60,f_auto,q_auto/avatour-screenshot-email-notification.png" /> <em>Ejemplo de notificaciones por correo electrónico</em></p>
 <ul>
@@ -735,10 +734,10 @@ Al hacer clic en una opción del menú, se abre un <strong>panel lateral</strong
 </ul>
 <p><strong>Configuración de la reunión</strong></p>
 <ul>
-<li><strong>Se requiere autenticación</strong>: los participantes deben iniciar sesión.  </li>
+<li><strong>Autenticación requerida</strong>: los participantes deben iniciar sesión.  </li>
 <li><strong>Permitir acceso de invitados</strong>: permite a los usuarios no registrados ver los recursos. </li>
 <li><strong>Inicio automático de la grabación / Inicio manual</strong>: elige si las reuniones se graban automáticamente o se inician manualmente. </li>
-<li><strong>Se requiere anfitrión</strong>: el anfitrión debe admitir a los participantes; la reunión finaliza cuando el anfitrión se marcha.</li>
+<li><strong>Requerir anfitrión</strong>: el anfitrión debe admitir a los participantes; la reunión finaliza cuando el anfitrión se marcha.</li>
 <li><strong>Permitir acceso como espectador</strong>: participar sin micrófono ni cámara; comunicarse a través del chat. Cuando está activada esta opción, se muestra un enlace de reunión para espectadores.</li>
 <li><strong>Reuniones protegidas con contraseña</strong>: se requiere una contraseña para participar.</li>
 <li><strong>Mostrar pregunta sobre ahorro en desplazamientos</strong>: pregunta a los participantes si la reunión ha reducido los desplazamientos.</li>
@@ -748,34 +747,34 @@ Al hacer clic en una opción del menú, se abre un <strong>panel lateral</strong
 </blockquote>
 <hr />
 <h4 id="422-recursos">4.2.2 Recursos</h4>
-<p>Gestiona todos los vídeos de 360°/2D (MP4, MOV), imágenes (PNG, JPEG/JPG, HEIC, GIF, BMP, TIFF) y archivos PDF. Sube o descarga recursos, asígnalos a espacios de trabajo, compártelos con otros usuarios, cámbiales el nombre, imprime o descarga informes, activa el desenfoque facial y el resumen mediante IA.</p>
+<p>Gestiona todos los vídeos de 360°/2D (MP4, MOV e Insta360 INSV), imágenes (PNG, JPEG/JPG, HEIC, GIF, BMP, TIFF e Insta360 INSP) y archivos PDF. Subir/descargar recursos, asignarlos a espacios de trabajo, compartirlos con otros usuarios, renombrarlos, imprimir/descargar informes, activar el desenfoque facial y el resumen mediante IA. Los archivos de Insta360 se unen automáticamente en la nube y también se pueden subir directamente desde la Avatour Camera Control App (véase la sección 5.4.4).</p>
 <p><img alt="Consola web de Avatour - Elemento del menú principal «Recursos»" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-main-menu-assets.png" /> <em>Elemento del menú principal «Recursos»</em></p>
-<p>También puede generar el código HTML para habilitar la incrustación pública de un activo, por ejemplo, en su sitio web. Basta con marcar la casilla «Habilitar incrustación pública» y, a continuación, hacer clic en «Guardar» para obtener el código.</p>
+<p>También puedes generar el código HTML para habilitar la incrustación pública de un activo, por ejemplo, en tu sitio web. Solo tienes que marcar la casilla «Habilitar incrustación pública» y, a continuación, hacer clic en «Guardar» para obtener el código.</p>
 <p><img alt="Consola web de Avatour - Elemento del menú principal «Activos»" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-main-menu-assets-embed-code.png" /> <em>Elemento del menú principal «Activos»</em></p>
 <h4 id="423-configuración">4.2.3 Configuración</h4>
-<p>Los usuarios administradores tienen acceso a este menú para gestionar <strong>la configuración de forma centralizada para toda la plataforma Avatour y para TODOS los espacios de trabajo. Los cambios en dicha configuración se aplicarán a partir del momento en que se realicen (por ejemplo, a los espacios de trabajo de nueva creación y no a los ya existentes)</strong>. Cada opción de configuración se puede marcar o desmarcar para que se convierta en la configuración predeterminada en toda la plataforma. Cada opción también se puede bloquear, lo que significa que otros usuarios de la plataforma no podrán modificar la configuración predeterminada. También ofrecemos dominios personalizados y personalización de la marca.</p>
-<p><img alt="Consola web de Avatour - Elemento del menú principal «Configuración»" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-main-menu-settings-1-of-2?_v_2026-10-31.png" /></p>
+<p>Los usuarios administradores tienen acceso a este menú para gestionar <strong>la configuración de forma centralizada para toda la plataforma Avatour y para TODOS los espacios de trabajo. Los cambios en dicha configuración se aplicarán a partir del momento en que se realicen (por ejemplo, a los espacios de trabajo de nueva creación, pero no a los ya existentes)</strong>. Cada opción de configuración se puede marcar o desmarcar para que se convierta en la configuración predeterminada en toda la plataforma. Cada opción también se puede bloquear, lo que significa que otros usuarios de la plataforma no podrán modificar la configuración predeterminada. También ofrecemos dominios personalizados y personalización de la marca.</p>
+<p><img alt="Consola web de Avatour - Opción de menú principal «Configuración»" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-main-menu-settings-1-of-2?_v_2026-10-31.png" /></p>
 <p><img alt="Consola web de Avatour - Menú principal: Configuración" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-main-menu-settings-2-of-2.png" /> <em>Sección de configuración</em></p>
 <h4 id="424-cuenta">4.2.4 Cuenta</h4>
-<p>Aquí puede consultar los detalles de su cuenta y gestionar las cuentas de usuario registradas (Anfitrión, Administrador, Invitado), incluido su acceso al espacio de trabajo, así como cargar plantillas de inspección para generar informes del espacio de trabajo (véase más arriba).</p>
+<p>Aquí puedes consultar los detalles de tu cuenta y gestionar las cuentas de usuario registradas (Anfitrión, Administrador, Invitado), incluido su acceso al espacio de trabajo, así como cargar plantillas de inspección para generar informes del espacio de trabajo (véase más arriba).</p>
 <p><img alt="Consola web de Avatour - Opción del menú principal «Cuenta»" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-main-menu-account-1-of-3.png" /> <em>Resumen de la cuenta - Secciones superiores</em></p>
 <p><img alt="Consola web de Avatour - Opción del menú principal «Cuenta»" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-main-menu-account-2-of-3.png" /> <em>Resumen de la cuenta - Gestión del acceso al espacio de trabajo</em></p>
 <p><img alt="Consola web de Avatour - Elemento del menú principal «Cuenta»" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-screenshot-main-menu-account-3-of-3.png" /> <em>Resumen de la cuenta - Secciones inferiores</em></p>
 <h4 id="425-análisis">4.2.5 Análisis</h4>
-<p>Ofrece información detallada sobre las reuniones, el uso del espacio de trabajo y las métricas de retorno de la inversión.</p>
+<p>Ofrece información detallada sobre las reuniones, el uso del espacio de trabajo y las métricas de ROI.</p>
 <p><img alt="Consola web de Avatour - Elemento del menú principal «Análisis» (1 de 3)" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1794224327/avatour-screenshot-main-menu-analytics-1-of-3.png" /> <em>Análisis: reuniones en directo y participación en el espacio de trabajo</em></p>
-<p><img alt="Consola web de Avatour - Menú principal: Analítica (2 de 3)" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1794402103/avatour-screenshot-main-menu-analytics-2-of-3.png" /> <em>Actividad en el espacio de trabajo y recursos visualizados</em></p>
+<p><img alt="Consola web de Avatour - Elemento del menú principal «Análisis» (2 de 3)" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1794402103/avatour-screenshot-main-menu-analytics-2-of-3.png" /> <em>Actividad en el espacio de trabajo y recursos visualizados</em></p>
 <p><img alt="Consola web de Avatour - Elemento del menú principal «Análisis» (3 de 3)" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1794384113/avatour-screenshot-main-menu-analytics-3-of-3.png" /> <em>Ahorros y uso de licencias de dispositivos</em> </p>
 <h2 id="onsite-how-to-use-the-avatour-turnkey-kit">5. In situ: cómo utilizar el kit «llave en mano» de Avatour</h2>
 <h3 id="51-primeros-pasos">5.1 Primeros pasos</h3>
-<p>Aquí encontrarás una guía en línea muy completa para dar tus primeros pasos con el kit llave en mano de Avatour: <a href="https://avatour.com/quickstart-panox-v2" target="_blank" rel="noopener">Guía de inicio rápido – Kit llave en mano de Avatour 3.1 (Configuración del Pilot PanoX V2)</a></p>
-<p>Y aquí tienes también la imagen con las instrucciones que encontrarás en el interior de la tapa del estuche del kit 3.1.
+<p>Aquí encontrarás una guía en línea muy completa para dar tus primeros pasos con el kit llave en mano de Avatour: <a href="https://avatour.com/quickstart-panox-v2" target="_blank" rel="noopener">Guía de inicio rápido – Kit llave en mano Avatour 3.1 (configuración del Pilot PanoX V2)</a></p>
+<p>Y aquí también tienes la imagen con las instrucciones que encontrarás en el interior de la tapa del estuche del kit 3.1.
 <img alt="Imagen del interior de la tapa del estuche del kit Avatour" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/avatour-turnkey-kit-3.1-inside-lid-picture.png" /> <em>Imagen del interior de la tapa del estuche del kit Avatour</em> </p>
 <p>Sigue la guía y las instrucciones para desembalar, montar y encender tu cámara.</p>
 <hr />
 <h3 id="52-consejos-útiles">5.2 Consejos útiles</h3>
 <h4 id="batería-externa-reuniones-en-directo-más-largas-y-mejor-gestión-térmica">Batería externa: reuniones en directo más largas y mejor gestión térmica</h4>
-<p>La batería interna de la cámara dura entre 30 y 45 minutos. Aparecerá una alerta cuando la batería se esté agotando. Con una batería externa puedes prolongar el tiempo de funcionamiento e incluso hacerlo infinito, ya que puedes cambiar de batería durante el uso.</p>
+<p>La batería interna de la cámara dura entre 30 y 45 minutos. Se activará una alerta cuando la batería se esté agotando. Con una batería externa puedes prolongar el tiempo de funcionamiento e incluso hacerlo infinito, ya que puedes cambiar de batería durante el uso.</p>
 <ul>
 <li>
 <p><strong>Si tu kit incluye una batería Ulanzi:</strong> Colócala entre la base del trípode y el palo extensible y, a continuación, conecta la batería a la cámara mediante USB-C.  </p>
@@ -788,7 +787,7 @@ Al hacer clic en una opción del menú, se abre un <strong>panel lateral</strong
 <ol>
 <li>Aumenta la duración total de la batería de 30 a 45 minutos (solo con la batería de la cámara) a 2-3 horas.  </li>
 <li>Aporta estabilidad a la configuración de la cámara.  </li>
-<li>Ayuda a prevenir un posible sobrecalentamiento.  </li>
+<li>Ayuda a evitar un posible sobrecalentamiento.  </li>
 </ol>
 <p><strong>Notas importantes:</strong> </p>
 <blockquote>
@@ -809,16 +808,14 @@ Al hacer clic en una opción del menú, se abre un <strong>panel lateral</strong
 </li>
 <li>
 <p><strong>Entornos más silenciosos / varios participantes cerca de la cámara:</strong> 
-  Utiliza el altavoz acoplable NoxGear. No ofrece la misma fidelidad que los altavoces para conferencias (por ejemplo, el Jabra Speak), pero es fácil de enganchar a la camisa y capta eficazmente las voces cercanas.  </p>
-<ul>
-<li><strong>Encendido/apagado:</strong> Mantén pulsado el botón de reproducción/pausa durante 2 segundos. </li>
+  Utiliza el altavoz con clip NoxGear. No ofrece la misma fidelidad que los altavoces para conferencias (por ejemplo, el Jabra Speak), pero es fácil de sujetar a la camisa y capta eficazmente las voces cercanas. </p>
+</li>
+<li><strong>Encendido/apagado:</strong> Mantén pulsado el botón Reproducir/Pausa durante 2 segundos.  <ul>
+<li><strong>Modo de emparejamiento por Bluetooth:</strong> Entra automáticamente en modo de emparejamiento al encenderse (el LED parpadea en azul/rojo; permanece fijo en azul cuando está emparejado). </li>
 </ul>
 </li>
 <li>
-<p><strong>Modo de emparejamiento Bluetooth:</strong> Entra automáticamente en modo de emparejamiento al encenderse (el LED parpadea en azul/rojo; permanece fijo en azul cuando está emparejado).  </p>
-<ul>
-<li><strong>Volumen:</strong> Utiliza los botones «+» y «-».  </li>
-</ul>
+<p><strong>Volumen:</strong> Utiliza los botones «+» y «-».  </p>
 </li>
 <li>
 <p><strong>Uso de tu propio dispositivo:</strong> Si prefieres una alternativa (por ejemplo, un altavoz de conferencia o unos auriculares personales), puedes emparejarlo a través de la cámara: Ajustes → Bluetooth.</p>
@@ -827,32 +824,32 @@ Al hacer clic en una opción del menú, se abre un <strong>panel lateral</strong
 <p><strong>Notas importantes:</strong> </p>
 <blockquote>
 <p>Cuando un dispositivo de audio se haya conectado correctamente, oirás un mensaje de confirmación y verás en la parte superior de la pantalla de la cámara un icono de unos auriculares.</p>
-<p>Mantente dentro del alcance de la conexión Bluetooth, ya que, de lo contrario, corres el riesgo de perder la conexión de audio. </p>
+<p>Mantente dentro del alcance de la conexión Bluetooth; de lo contrario, corres el riesgo de perder la conexión de audio. </p>
 </blockquote>
 <h4 id="conectividad">Conectividad</h4>
 <p><strong>Antes de empezar:</strong> Asegúrate de tener conexión a Internet a través de:</p>
 <ul>
-<li><strong>Wifi local</strong> (preferible)</li>
-<li><strong>Red móvil</strong> (si estás fuera del alcance de la red wifi)</li>
+<li><strong>WiFi local</strong> (preferible)</li>
+<li><strong>Red móvil</strong> (si estás fuera del alcance de la red Wi-Fi)</li>
 </ul>
 <p><strong>Ancho de banda recomendado:</strong> 10 Mbps de subida/descarga para una transmisión completa en 360° (~5 Mbps). Un ancho de banda inferior (1–2 Mbps) solo funciona si te mantienes quieto.</p>
-<h5 id="comprueba-la-velocidad-de-la-red">Comprueba la velocidad de la red</h5>
+<h5 id="comprobar-la-velocidad-de-la-red">Comprobar la velocidad de la red</h5>
 <ul>
 <li><strong>Prueba en una única ubicación:</strong> Utiliza cualquier herramienta de comprobación de velocidad que utilices habitualmente (por ejemplo, <a href="https://www.speedtest.net" target="_blank" rel="noopener">Speedtest</a>) para verificar tanto el ancho de banda de subida como el de bajada.   </li>
-<li><strong>Prueba desplazándote por el recinto:</strong> Desde la cámara: Ajustes → Red → Prueba de conexión. Recorre todo el espacio para confirmar la cobertura y el ancho de banda.</li>
+<li><strong>Prueba caminando por las instalaciones:</strong> Desde la cámara: Ajustes → Red → Prueba de conexión. Recorre todo el espacio para confirmar la cobertura y el ancho de banda.</li>
 </ul>
-<h5 id="wifi-local">WiFi local</h5>
+<h5 id="wi-fi-local">Wi-Fi local</h5>
 <ul>
 <li>Muy recomendable para conexiones estables.  </li>
-<li>Si el departamento de TI exige incluirlo en la lista blanca, busca la dirección MAC: Ajustes → Acerca de → Dirección WiFi.</li>
+<li>Si el departamento de TI exige incluirlo en la lista blanca, busca la dirección MAC: Ajustes → Acerca de → Dirección Wi-Fi.</li>
 </ul>
 <h5 id="red-móvil">Red móvil</h5>
 <p><strong>Opción A: punto de acceso y tarjeta SIM incluidos en el kit</strong>  </p>
 <ul>
-<li>Acopla el punto de acceso GlocalMe al stick de batería Telesin (imán).  </li>
+<li>Conecta el punto de acceso GlocalMe al stick de batería Telesin (imán).  </li>
 <li>Garantiza que no haya interferencias y mantiene la conexión si te alejas de la cámara.  </li>
 <li>Solución de problemas:<ul>
-<li>Comprueba que sea la tarjeta SIM preinstalada (no la Cloud SIM). </li>
+<li>Comprueba que la tarjeta SIM esté preinstalada (no es una SIM en la nube). </li>
 </ul>
 </li>
 <li>Activa el 5G en el gestor de tarjetas SIM.  <ul>
@@ -864,21 +861,21 @@ Al hacer clic en una opción del menú, se abre un <strong>panel lateral</strong
 - Utiliza tu propio smartphone o un punto de acceso dedicado.  </p>
 <p><strong>Notas importantes:</strong>  </p>
 <blockquote>
-<p>Mantén el punto de acceso desactivado mientras estés conectado a una red Wi-Fi; actívalo solo cuando estés fuera de cobertura. El sistema operativo de la cámara cambia dinámicamente entre redes Wi-Fi en función de la intensidad de la señal y puede cambiar inadvertidamente al punto de acceso incluso cuando haya Wi-Fi disponible.</p>
-<p>Mantén siempre el punto de acceso en línea recta con la cámara de 360°, por ejemplo, no lo guardes en el bolsillo trasero de tus pantalones, ya que tu propio cuerpo se interpondrá.</p>
+<p>Mantén el punto de acceso desactivado mientras estés conectado a una red Wi-Fi; actívalo solo cuando estés fuera de cobertura. El sistema operativo de la cámara cambia dinámicamente entre redes Wi-Fi en función de la intensidad de la señal y puede conectarse inadvertidamente al punto de acceso incluso cuando hay Wi-Fi disponible.</p>
+<p>Mantén siempre el punto de acceso en línea directa con la cámara de 360°, por ejemplo, no lo guardes en el , ya que tu propio cuerpo se interpondrá en el camino.</p>
 <p>Las redes móviles pueden limitar el ancho de banda de forma inesperada. Consulta con tu operador los límites de tu plan de datos o ponte en contacto con el servicio de asistencia de Avatour si utilizas nuestro punto de acceso y nuestra tarjeta SIM.</p>
 <p>En algunos casos, las redes 4G/LTE pueden ofrecer una mejor señal que las redes 5G. Prueba siempre ambas.</p>
 </blockquote>
 <h5 id="situaciones-de-bajo-ancho-de-banda">Situaciones de bajo ancho de banda</h5>
 <ul>
-<li>Graba con antelación vídeos de la ubicación para reproducirlos más tarde (<a href="https://avatour.com/support/how-do-you-record-and-upload-360-videos-with-the-avatour-app" target="_blank" rel="noopener">guía de grabación</a>).  </li>
+<li>Graba previamente vídeos de la ubicación para reproducirlos más tarde (<a href="https://avatour.com/support/how-do-you-record-and-upload-360-videos-with-the-avatour-app" target="_blank" rel="noopener">guía de grabación</a>).  </li>
 <li>Comparte la transmisión de la cámara de un smartphone para complementar las zonas con bajo ancho de banda (0,1-0,3 Mbps de subida).</li>
 </ul>
-<h5 id="sin-conectividad">Sin conectividad</h5>
+<h5 id="sin-conexión">Sin conexión</h5>
 <ul>
-<li>Solo se pueden utilizar vídeos pregrabados (<a href="https://avatour.com/support/how-do-you-record-and-upload-360-videos-with-the-Avatour-app" target="_blank" rel="noopener">guía de grabación</a>).</li>
+<li>Solo se pueden utilizar vídeos pregrabados (<a href="https://avatour.com/support/how-do-you-record-and-upload-360-videos-with-the-avatour-app" target="_blank" rel="noopener">guía de grabación</a>).</li>
 </ul>
-<h4 id="otros-participantes-in-situ-prácticas-recomendadas">Otros participantes in situ: prácticas recomendadas</h4>
+<h4 id="otros-participantes-presenciales-prácticas-recomendadas">Otros participantes presenciales: prácticas recomendadas</h4>
 <p>Cuando varios participantes se unen a una reunión en directo de Avatour desde la misma ubicación que la cámara de 360°, es fundamental gestionar cuidadosamente el <strong>audio y el ancho de banda</strong>:  </p>
 <ul>
 <li>Cada smartphone, tableta u ordenador portátil conectado in situ consume ancho de banda de la red y puede afectar negativamente a la transmisión de la cámara de 360°.  </li>
@@ -887,60 +884,62 @@ Al hacer clic en una opción del menú, se abre un <strong>panel lateral</strong
 <p>Para hacer frente a estos retos, sigue estas <strong>buenas prácticas</strong>:</p>
 <ul>
 <li><strong>Utiliza auriculares con cable o inalámbricos:</strong> preferiblemente con cancelación de ruido para evitar el eco y la retroalimentación.  </li>
-<li><strong>Modo «Presencial»:</strong> Únete a la reunión en modo «Presencial» cuando estés físicamente cerca de la cámara de 360°, ya que este modo está optimizado para su uso presencial:<ul>
-<li>Silencia el micrófono y los altavoces del participante de forma predeterminada.</li>
-<li><strong>No</strong> transmite la señal de la cámara del participante.</li>
+<li><strong>Modo «In situ»:</strong> únete a la reunión en modo «In situ» cuando estés físicamente cerca de la cámara de 360°, ya que este modo está optimizado para su uso in situ:<ul>
+<li>Silencia el micrófono y el altavoz del participante de forma predeterminada.</li>
+<li><strong>No</strong> envía la señal de la cámara del participante.</li>
 <li><strong>No</strong> muestra la señal de la cámara de 360° en el navegador del participante.</li>
 <li>Ahorra ancho de banda de red, lo que garantiza que la cámara de 360° disponga del máximo ancho de banda de subida disponible para la retransmisión en directo.</li>
 <li>Resulta útil cuando un usuario desea compartir detalles específicos; <strong>puedes compartir a tu vez la imagen de tu cámara</strong> para ofrecer vistas específicas.</li>
 </ul>
 </li>
-<li><strong>Silenciar cuando no se esté hablando activamente:</strong> evita la retroalimentación de audio no deseada y las distracciones.</li>
-<li><strong>Utilizar una red independiente si es posible:</strong> conecta tu smartphone a una red diferente a la de la cámara para reducir las interferencias.</li>
+<li><strong>Silenciar cuando no se esté hablando activamente:</strong> Evita la retroalimentación de audio no deseada y las distracciones.</li>
+<li><strong>Utiliza una red independiente si es posible:</strong> conecta tu smartphone a una red diferente a la de la cámara para reducir las interferencias.</li>
 </ul>
-<p>Seguir estas directrices garantiza una visita en directo fluida y de alta calidad tanto para los participantes presenciales como para los remotos.</p>
-<h3 id="53-aplicación-de-cámara-avatour">5.3 Aplicación de cámara Avatour</h3>
-<p>Aquí se muestran (1) el menú principal, (2) el menú de ajustes y (3) el menú de configuración de red. - Tres menús](https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1795447938/avatour-screenshot-cam-app-3-menu-screens.png) <em>Aplicación de cámara Avatour 360° - 3 menús</em></p>
-<p><strong>Captura rápida</strong>: para grabar cómodamente vídeos de 360° sin conexión en la tarjeta SD de la cámara 360. - Para obtener una descripción detallada, consulta <a href="https://avatour.com/support/how-do-you-record-and-upload-360-videos-with-the-avatour-app" target="_blank" rel="noopener">¿Cómo se graban y se suben vídeos de 360° con la aplicación Avatour?</a>. Recomendamos utilizar un dispositivo de audio externo (conectado por Bluetooth). Nota: También puedes cambiar el ángulo de vídeo de 360° a 270°, 180° y a vídeos y fotos 2D estándar, por ejemplo, para enfocar o ocultar zonas confidenciales; solo tienes que cambiar los modos en la esquina inferior derecha una vez en la pantalla de captura rápida (<em>aunque esto solo es posible si se ha seleccionado una resolución 4K en los ajustes de «Captura rápida»; ver más abajo</em>).</p>
-<p><strong>Reunión en directo</strong>: para videoconferencias en directo a 360°. Verás tus espacios de trabajo y, al hacer clic en uno de ellos, se iniciará la transmisión de vídeo en directo desde la cámara de 360°. Antes de poder unirte a la reunión con tu cámara de 360°, debes conectar un dispositivo de audio mediante Bluetooth. Para obtener una descripción detallada, consulta <a href="https://avatour.com/support/how-to-start-a-live-capture-meeting-with-your-pilot-camera" target="_blank" rel="noopener">¿Cómo iniciar una reunión de Captura en directo con tu cámara Pilot?</a></p>
+<p>Seguir estas directrices garantiza un recorrido en directo fluido y de alta calidad tanto para los participantes presenciales como para los remotos.</p>
+<h3 id="avatour-360-camera-app">5.3 Avatour 360° Camera App</h3>
+<p>La aplicación Avatour 360° Camera se ejecuta en el propio Pano X V2. También puedes controlar la cámara desde tu teléfono con la aplicación Avatour Camera Control App (véase la sección 5.4.2), aunque las subidas se siguen realizando aquí, en la Galería de la cámara.</p>
+<p>Aquí se muestran (1) el menú principal, (2) el menú de ajustes y (3) el menú de configuración de red.</p>
+<p><img alt="Avatour 360° Camera App: tres menús" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1795447938/avatour-screenshot-cam-app-3-menu-screens.png" /> <em>Avatour 360° Camera App: tres menús</em></p>
+<p><strong>Captura rápida</strong>: para grabar cómodamente vídeos en 360° sin conexión en la tarjeta SD de la cámara 360. Para obtener una descripción detallada, consulta <a href="https://avatour.com/support/how-do-you-record-and-upload-360-videos-with-the-avatour-app" target="_blank" rel="noopener">¿Cómo se graban y se suben vídeos en 360° con la aplicación Avatour?</a>. Recomendamos utilizar un dispositivo de audio externo (conectado por Bluetooth). Nota: También puedes cambiar el ángulo de vídeo de 360° a 270°, 180° y a vídeos e imágenes 2D estándar, por ejemplo, para enfocar o ocultar zonas confidenciales; basta con cambiar los modos en la esquina inferior derecha una vez en la pantalla de captura rápida (<em>aunque esto solo es posible si se ha seleccionado una resolución 4K en los ajustes de «Captura rápida»; véase más abajo</em>)</p>
+<p><strong>Reunión en directo</strong>: para videoconferencias en directo a 360°. Verás tus espacios de trabajo y, al hacer clic en uno de ellos, se iniciará la transmisión de vídeo en directo desde la cámara de 360°. Antes de poder unirte a la reunión con tu cámara de 360°, debes conectar un dispositivo de audio mediante Bluetooth. Para obtener una descripción detallada, consulta <a href="https://avatour.com/support/cómo-iniciar-una-reunión-de-Live-Capture-con-tu-cámara-Pilot" target="_blank" rel="noopener">¿Cómo iniciar una reunión de captura en directo con tu cámara Pilot?</a></p>
 <p>Al organizar una reunión de Live Capture con tu cámara de 360°, dispondrás de herramientas de reunión similares a las que tienes cuando participas en la reunión a través de un navegador. A continuación te ofrecemos una descripción general de las diferentes pantallas a las que tendrás acceso durante una reunión en directo. Solo tienes que deslizar el dedo hacia un lado para cambiar de vista.</p>
-<p><img alt="Aplicación de la cámara Avatour 360°: tres menús" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1792394922/avatour-screenshot-cam-app-5-live-meeting-screens.png" /> <em>Aplicación Avatour 360° Camera: 5 pantallas durante una reunión en directo</em></p>
-<p>Al pulsar en la pantalla, tendrás acceso a algunos ajustes, la mayoría de los cuales ya se han descrito anteriormente. Aquí tienes otro resumen.</p>
-<p><img alt="Aplicación Avatour 360° Camera - Ajustes durante las reuniones en directo" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1792394922/avatour-screenshot-cam-app-5-live-meeting-settings-screens.png" /> <em>Aplicación Avatour 360° Camera: ajustes durante las reuniones en directo</em></p>
-<p>La opción «Optimizar movimiento» está pensada principalmente para cuando los espectadores utilizan cascos de realidad virtual, con el fin de reducir el riesgo potencial de mareo y de vibraciones visuales. El «bloqueo de dirección» y el cambio del ángulo de vídeo se describen más arriba.</p>
-<p><strong>Galería</strong>: aquí encontrarás todos tus vídeos e imágenes en 360°, listos para subirlos a la consola web de Avatour; no se necesitan pasos manuales adicionales, como el ensamblaje o la conversión de formatos de archivo. Puedes subir y eliminar recursos de forma masiva: toca «Seleccionar» en la parte superior de la pantalla. Antes de subirlos, puedes elegir varios pasos de procesamiento, como «Desenfocar rostros», generar un «Resumen con IA» y optimizar la señal de audio con «Mejorar voz». Incluso puedes elegir un espacio de trabajo al que asignar el recurso; por supuesto, también aparecerá en la sección general de recursos de la consola web.</p>
+<p><img alt="Avatour 360° Camera App: tres menús" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1792394922/avatour-screenshot-cam-app-5-live-meeting-screens.png" /> <em>Avatour 360° Camera App: 5 pantallas durante una reunión en directo</em></p>
+<p>Al tocar la pantalla, tendrás acceso a algunos ajustes, la mayoría de los cuales ya se han descrito anteriormente. Aquí tienes otro resumen.</p>
+<p><img alt="Avatour 360° Camera App - Ajustes durante las reuniones en directo" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1792394922/avatour-screenshot-cam-app-5-live-meeting-settings-screens.png" /> <em>Avatour 360° Camera App: ajustes durante las reuniones en directo</em></p>
+<p>La opción «Optimizar movimiento» está pensada principalmente para cuando los espectadores utilizan cascos de realidad virtual, con el fin de reducir el riesgo potencial de mareo y vibraciones visuales. El «bloqueo de dirección» y el cambio del ángulo de vídeo se describen más arriba.</p>
+<p><strong>Galería</strong>: aquí encontrarás todos tus vídeos e imágenes de 360°, listos para subirlos a la consola web de Avatour; no se necesitan pasos manuales adicionales, como el ensamblaje o la conversión de formatos de archivo. Puedes subir y eliminar recursos de forma masiva: toca «Seleccionar» en la parte superior de la pantalla. Antes de subirlos, puedes elegir varios pasos de procesamiento, como «Desenfocar rostros», generar un «Resumen con IA» y optimizar la señal de audio con «Mejorar el habla». Incluso puedes elegir un espacio de trabajo al que asignar el recurso; por supuesto, también aparecerá en la sección general de recursos de la consola web.</p>
 <p><strong>Configuración</strong>: en «Configuración» dispones de las siguientes opciones:</p>
 <ul>
-<li><strong>Red</strong>: esta opción te permite cambiar la red Wi-Fi a la que está conectada la cámara o realizar una prueba de conexión de red para comprobar el rendimiento de la transmisión</li>
-<li><strong>Audio Bluetooth</strong>: conecta aquí cualquier dispositivo de audio Bluetooth para las reuniones en directo (obligatorio) y la captura rápida (muy recomendable). El micrófono y el altavoz integrados en la cámara no son muy potentes.</li>
+<li><strong>Red</strong>: esta opción te permite cambiar la red Wi-Fi a la que está conectada la cámara o realizar una prueba de conexión de red para ver el rendimiento de la transmisión</li>
+<li><strong>Audio Bluetooth</strong>: Conecta aquí cualquier dispositivo de audio Bluetooth para las reuniones en directo (obligatorio) y la captura rápida (muy recomendable). El micrófono y el altavoz integrados en la cámara no son muy potentes.</li>
 <li>
 <p><strong>Captura en directo</strong>: Ajusta la configuración de «Captura en directo» en función del ancho de banda disponible, la sensibilidad a la realidad virtual del invitado o si tienes instaladas las lentes protectoras de la cámara:</p>
 <ul>
 <li><strong>Frecuencia de fotogramas objetivo (opcional)</strong>: Ajusta la frecuencia de fotogramas de tu vídeo de «Captura en directo» entre 15 fps, 24 fps y 30 fps. Las frecuencias de fotogramas más altas producen un vídeo más fluido, pero requerirán más ancho de banda de subida. Por defecto: 15 fps</li>
-<li><strong>Velocidad de bits objetivo</strong>: te permite aumentar o reducir la velocidad de bits máxima de transmisión para tu «Captura en directo». Puedes establecer la velocidad de bits objetivo entre 1 Mbps y 10 Mbps. Las velocidades de bits más altas darán lugar a una mayor resolución de vídeo, pero requerirán más ancho de banda de subida. Por defecto: 5 Mbps</li>
+<li><strong>Velocidad de bits objetivo</strong>: te permite aumentar o reducir la velocidad de bits máxima de transmisión para tu «Live Capture». Puedes establecer la velocidad de bits objetivo entre 1 Mbps y 10 Mbps. Las velocidades de bits más altas darán lugar a una mayor resolución de vídeo, pero requerirán más ancho de banda de subida. Por defecto: 5 Mbps</li>
 <li><strong>Optimizar movimiento</strong>: Esto reducirá la velocidad de fotogramas del vídeo, lo que generará menos carga en el ancho de banda de subida de tu red y aumentará tu velocidad de bits de transmisión. Además, esta opción ayuda a reducir el mareo por movimiento en los participantes de realidad virtual. Valor predeterminado: Desactivado</li>
-<li><strong>Bloqueo de dirección</strong>: Esta opción «bloqueará» la visión de 360°, independientemente de cómo muevas la cámara de 360°. Si deseas que el vídeo de 360° se mueva con el movimiento de la cámara —por ejemplo, si quieres «apuntar» con la lente frontal hacia algo—, configura el bloqueo de dirección en «No». De este modo, la cámara se comportará como una cámara tradicional, lo que puede resultar más útil para visitas guiadas. Predeterminado: Sí</li>
-<li><strong>Orientación inicial</strong>: Cuando configures el <strong>Bloqueo de dirección</strong> en «No», podrás elegir qué lente (delantera o trasera) debe ser la orientación inicial al iniciar el vídeo en directo. Por defecto: mirando al operador, ya que es la forma más natural de iniciar una reunión en directo (= lente trasera). La «Captura rápida» es diferente (la lente frontal es la orientación inicial por defecto; véase más abajo).</li>
+<li><strong>Bloqueo de dirección</strong>: Esta opción «bloqueará» la visión de 360°, independientemente de cómo muevas la cámara de 360°. Si quieres que el vídeo de 360° se mueva con el movimiento de la cámara —por ejemplo, si quieres «apuntar» con la lente frontal hacia algo—, configura el bloqueo de dirección en «No». De este modo, la cámara se comportará como una cámara tradicional, lo que puede resultar más útil para visitas guiadas. Por defecto: Sí</li>
+<li><strong>Orientación inicial</strong>: Cuando configures el bloqueo de dirección en «No», podrás elegir qué lente (delantera o trasera) debe ser la orientación inicial al iniciar el vídeo en directo. Por defecto: mirando al operador, ya que es la forma más natural de iniciar una reunión en directo (= lente trasera). La captura rápida es diferente (la lente delantera es la orientación inicial por defecto; ver más abajo).</li>
 </ul>
 </li>
 <li>
-<p><strong>Captura rápida</strong>: Ajusta la configuración de «Captura rápida» en función de la frecuencia de fotogramas de vídeo que prefieras, el ancho de banda disponible para la subida de vídeos grabados y otras preferencias. Las funciones relacionadas con el mapa, tal y como se ha explicado anteriormente (por ejemplo, la vista de mapa o las notas en un mapa), están disponibles cuando se recibe una señal GPS y la configuración de ubicación en los ajustes nativos de la cámara está activada (debería estarlo por defecto). El icono de ubicación/GPS situado en la esquina superior derecha de la pantalla de «Captura rápida» debería aparecer en verde. Es posible que se tarde unos instantes en recibir la señal GPS y establecer la conexión.</p>
+<p><strong>Captura rápida</strong>: Ajusta la configuración de la «Captura rápida» en función de la frecuencia de fotogramas de vídeo que prefieras, el ancho de banda disponible para la subida de vídeos grabados y otras preferencias. Las funciones relacionadas con los mapas, tal y como se ha explicado anteriormente (p. ej., vista de mapa, notas en un mapa) son posibles cuando se recibe una señal GPS y la configuración de ubicación en los ajustes nativos de la cámara está activada (debería estarlo por defecto). El icono de ubicación/GPS situado en la esquina superior derecha de la pantalla de «Captura rápida» debería estar en verde. Puede tardar unos instantes en recibirse la señal GPS y establecerse la conexión.</p>
 <ul>
 <li><strong>Resolución</strong>: Aquí puedes cambiar la resolución. <em>(Las resoluciones de 6k son experimentales y requieren un paso de unión manual en la Galería antes de subirlas a la consola web de Avatour.)</em></li>
 </ul>
 </li>
-<li><strong>4k</strong>: es la resolución estándar y mantiene un buen equilibrio entre la calidad del vídeo y el tamaño del archivo.</li>
-<li><strong>6k a 30 fps</strong> <em>(requiere un paso adicional de unión en la Galería)</em></li>
-<li><strong>6k a 10 fps</strong> <em>(requiere un paso adicional de unión en la Galería)</em>: resulta útil si deseas mantener un tamaño de archivo menor que con los 30 fps, cuando la fluidez del movimiento no es tan importante.
-        - Para otras resoluciones, también puedes utilizar las aplicaciones nativas de la cámara, incluso en la PanoX V2; para más detalles, consulta <a href="https://avatour.com/support/" target="_blank" rel="noopener">¿Cómo se graban y suben vídeos de 360º con la aplicación Avatour?</a>how-do-you-record-and-upload-360-videos-with-the-Avatour-app)<ul>
-<li><strong>Frecuencia de fotogramas objetivo</strong> <em>(solo disponible para la resolución 4K)</em>: ajusta la frecuencia de fotogramas de tus grabaciones de vídeo con «Captura rápida» entre 15 fps, 24 fps y 30 fps. Las velocidades de fotogramas más altas producen un vídeo más fluido, pero aumentan el tamaño del archivo de vídeo y el tiempo de subida. Recomendado: 30 fps</li>
-<li><strong>Velocidad de bits objetivo</strong> <em>(solo disponible para resolución 4K)</em> Establece la velocidad de bits objetivo para las subidas de «Captura rápida» entre 5 Mbps y 20 Mbps. Las tasas de bits más bajas aumentan la velocidad de subida, pero reducen la calidad del vídeo. Recomendado: 20 Mbps</li>
+<li><strong>4k</strong> - Es la resolución estándar y ofrece un buen equilibrio entre calidad de vídeo y tamaño de archivo.</li>
+<li><strong>6k a 30 fps</strong> <em>(requiere un paso adicional de unión de imágenes en la Galería)</em></li>
+<li><strong>6k a 10 fps</strong> <em>(requiere un paso adicional de unión de imágenes en la Galería)</em> - Resulta útil si deseas mantener un tamaño de archivo menor que con los 30 fps, cuando la fluidez del movimiento es menos importante.</li>
+<li>Para otras resoluciones, también puedes utilizar las aplicaciones nativas de la cámara, incluso en la PanoX V2; para más detalles, consulta <a href="https://avatour.com/support/how-do-you-record-and-upload-360-videos-with-the-avatour-app" target="_blank" rel="noopener">¿Cómo se graban y se suben vídeos de 360° con la aplicación Avatour?</a><ul>
+<li><strong>Frecuencia de fotogramas objetivo</strong> <em>(disponible solo para la resolución 4K)</em>: ajusta la frecuencia de fotogramas de tus grabaciones de vídeo con «Captura rápida» entre 15 fps, 24 fps y 30 fps. Las frecuencias de fotogramas más altas producen un vídeo más fluido, pero aumentan el tamaño del archivo de vídeo y el tiempo de subida. Recomendado: 30 fps</li>
+<li><strong>Velocidad de bits objetivo</strong> <em>(disponible solo para resolución 4K)</em> Establece la velocidad de bits objetivo para las subidas de «Captura rápida» entre 5 Mbps y 20 Mbps. Las velocidades de bits más bajas aumentan la velocidad de subida, pero reducen la calidad del vídeo. Recomendado: 20 Mbps</li>
 <li><strong>Bloqueo de dirección</strong>: Igual que en el apartado anterior sobre «Captura en directo». La orientación inicial predeterminada es siempre la lente frontal para «Captura rápida».</li>
 </ul>
 </li>
 </ul>
 <blockquote>
-<p>Consulta también nuestra <a href="https://avatour.com/support/avatour-360deg-video-file-size-calculator" target="_blank" rel="noopener">Calculadora de tamaño de archivos de vídeo de 360° de Avatour</a> para obtener más consejos sobre los ajustes anteriores y los tamaños de los archivos de vídeo. Para evitar quedarte sin espacio de almacenamiento, aparecerá una alerta para que puedas detener la grabación y liberar espacio (por ejemplo, subiendo vídeos desde la Galería a los activos de la consola web de Avatour).</p>
+<p>Consulta también nuestra <a href="https://avatour.com/support/avatour-360deg-calculadora-de-tamaño-de-archivos-de-vídeo" target="_blank" rel="noopener">Calculadora de tamaño de archivos de vídeo de 360° de Avatour</a> para obtener más consejos sobre los ajustes anteriores y los tamaños de los archivos de vídeo. Para evitar quedarte sin espacio de almacenamiento, aparecerá una alerta para que puedas detener la grabación y liberar espacio (por ejemplo, subiendo vídeos desde la Galería a los activos de la consola web de Avatour).</p>
 </blockquote>
 <ul>
 <li>
@@ -950,50 +949,210 @@ Al hacer clic en una opción del menú, se abre un <strong>panel lateral</strong
 <p><strong>Inicio / Pantalla de inicio</strong>: Aquí puedes configurar Avatour como tu pantalla de inicio predeterminada al encender la cámara. (Nota: elige únicamente Avatour o Launcher2 de entre las opciones mostradas).</p>
 </li>
 </ul>
-<p><img alt="Aplicación de cámara Avatour 360° - Inicio de sesión en la cuenta" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1795508708/avatour-screenshot-cam-app-3-startup-screens" /> <em>Aplicación de la cámara Avatour 360° - Inicio / Selección de pantalla de inicio</em></p>
+<p><img alt="Avatour 360° Camera App - Inicio de sesión en la cuenta" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1795508708/avatour-screenshot-cam-app-3-startup-screens" /> <em>Avatour 360° Camera App - Inicio / Selección de pantalla de inicio</em></p>
 <ul>
-<li><strong>Acerca de</strong>: Ver el número de serie del dispositivo y la versión del software</li>
+<li><strong>Acerca de</strong>: consulta el número de serie del dispositivo y la versión del software. Aquí también puedes comprobar si hay actualizaciones de software. Si se te solicita una actualización de software, autorízala en los ajustes.</li>
 </ul>
-<p><strong>Cuenta / Inicio de sesión</strong>: para iniciar sesión con tu cuenta de anfitrión o de administrador de Avatour. Cuando hayas cerrado la sesión, las opciones del menú «Reunión en directo» e «Inicio de sesión» aparecerán desactivadas. Haz clic en «Iniciar sesión» para mostrar el código de 6 dígitos; a continuación, ve a la sección «Dispositivo» en la consola web de tu ordenador portátil e introduce allí el código (véase también más arriba «Inicio de sesión en el dispositivo» en el apartado 4.1). También puedes escanear el código de barras con tu smartphone, lo que te llevará a la sección «Dispositivo» del smartphone, donde podrás introducir igualmente el código de 6 dígitos (para ello, debes haber iniciado sesión en tu smartphone).</p>
-<p><img alt="Aplicación Avatour 360° Camera: inicio de sesión en la cuenta" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1795448535/avatour-screenshot-cam-app-3-login-screens" /> <em>Aplicación Avatour 360° Camera - Inicio de sesión en la cuenta</em></p>
-<p><strong>Modo manos libres</strong>: aquí puedes conectar tu smartphone por Bluetooth a la cámara de 360° para realizar capturas rápidas e iniciar o detener una reunión en directo desde tu smartphone. Actualmente, solo admitimos Chrome en teléfonos Android para la página de conexión (Avatour.live/remote...). Introduce el PIN de emparejamiento en tu smartphone y haz clic en «Conectar». Sigue las instrucciones que aparecen en tu teléfono para emparejar la cámara. </p>
-<p><img alt="Aplicación de la cámara Avatour 360° - Inicio de sesión en la cuenta" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1795452577/avatour-screenshot-cam-app-1-plus-3-handsfree-screens.png" /> <em>Aplicación de la cámara Avatour 360° - Pantallas «manos libres» en la cámara y el smartphone</em></p>
-<p>Una vez emparejada correctamente la cámara de 360° con tu smartphone, verás las dos pantallas anteriores a la derecha en tu smartphone, que te permiten utilizar la «Captura rápida» e iniciar o detener una reunión en directo desde tu smartphone.</p>
-<p>Esto sirve para casos en los que, por ejemplo, quieras manejar la cámara de 360° de forma remota cuando esté montada en un casco. Para conocer las diferentes opciones de montaje, consulta también <a href="https://avatour.com/support/what-are-the-various-mounting-options-for-the-Avatour-hardware" target="_blank" rel="noopener">¿Cuáles son las distintas opciones de montaje de la cámara de 360°?</a></p>
+<p><strong>Cuenta / Inicio de sesión</strong>: para iniciar sesión con tu cuenta de administrador o de anfitrión de Avatour. Cuando hayas cerrado sesión, las opciones del menú «Reunión en directo» e «Inicio de sesión» aparecerán desactivadas. Haz clic en «Inicio de sesión» para mostrar el código de 6 dígitos, luego ve a la sección «Dispositivo» en la consola web de tu ordenador portátil e introduce allí el código (véase también más arriba «Inicio de sesión en el dispositivo» en el apartado 4.1). También puedes escanear el código de barras con tu smartphone, lo que te llevará a la sección «Dispositivo» del smartphone, donde podrás añadir el código de 6 dígitos (para ello, debes haber iniciado sesión en tu smartphone).</p>
+<p><img alt="Avatour 360° Camera App - Inicio de sesión en la cuenta" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1795448535/avatour-screenshot-cam-app-3-login-screens" /> <em>Avatour 360° Camera App - Inicio de sesión en la cuenta</em></p>
+<p><strong>Modo manos libres</strong>: aquí puedes conectar tu smartphone por Bluetooth a la cámara de 360° para realizar capturas rápidas e iniciar o detener una reunión en directo desde tu smartphone. Actualmente, solo admitimos Chrome en teléfonos Android para la página de conexión (Avatour.live/remote...). Introduce el PIN de emparejamiento en tu smartphone y haz clic en «Conectar». Sigue las instrucciones de tu teléfono para emparejar la cámara. </p>
+<p><img alt="Avatour 360° Camera App - Inicio de sesión en la cuenta" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1795452577/avatour-screenshot-cam-app-1-plus-3-handsfree-screens.png" /> <em>Avatour 360° Camera App: pantallas manos libres en la cámara y el smartphone</em></p>
+<p>Una vez que hayas emparejado correctamente la cámara de 360° con tu smartphone, verás las dos pantallas anteriores a la derecha en tu smartphone, que te permiten utilizar la «Captura rápida» e iniciar o detener una «Reunión en directo» desde tu smartphone.</p>
+<p>Esto sirve para casos en los que, p.por ejemplo, quieras manejar la cámara de 360° de forma remota cuando esté montada en un casco. Para conocer las diferentes opciones de montaje, consulta también <a href="https://avatour.com/support/what-are-the-various-mounting-options-for-the-avatour-hardware" target="_blank" rel="noopener">¿Cuáles son las distintas opciones de montaje para la cámara de 360°?</a></p>
+<blockquote>
+<p><strong>Consejo:</strong> También puedes utilizar la Avatour Camera Control App en iOS y Android como mando a distancia para la Pano X V2 (véase la sección 5.4.2).</p>
+</blockquote>
+<h3 id="avatour-camera-control-app">5.4 Avatour Camera Control App (iOS y Android)</h3>
+<p>La Avatour Camera Control App conecta tu teléfono o tableta a una cámara de 360°. Las funciones disponibles dependen de la cámara:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Pano X V2</th>
+<th>Insta360 X4, X4 Air, X5, X6</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Para qué sirve la aplicación</td>
+<td>Control remoto (manos libres)</td>
+<td>Captura rápida y subida</td>
+</tr>
+<tr>
+<td>Captura rápida</td>
+<td>Iniciar y detener grabaciones de vídeo</td>
+<td>Fotos y vídeo</td>
+</tr>
+<tr>
+<td>Reuniones en directo</td>
+<td>Iniciar y finalizar reuniones en directo</td>
+<td>No disponible</td>
+</tr>
+<tr>
+<td>Subir a Avatour</td>
+<td>Desde la <strong>Galería</strong> de la Avatour 360° Camera App en la propia cámara (véase la sección 5.3)</td>
+<td>Desde la Avatour Camera Control App (véase la sección 5.4.4)</td>
+</tr>
+<tr>
+<td>Conexión con tu teléfono</td>
+<td>Bluetooth</td>
+<td>Bluetooth para localizar la cámara y, a continuación, la red Wi-Fi de la cámara</td>
+</tr>
+</tbody>
+</table>
+<h4 id="camera-control-app-getting-started">5.4.1 Primeros pasos</h4>
+<p><strong>Necesitas:</strong></p>
+<ul>
+<li>Una cuenta de Avatour</li>
+<li>Un teléfono o una tableta con la Avatour Camera Control App instalada</li>
+<li>Una cámara de 360° compatible: Pano X V2, o Insta360 X4, X4 Air, X5 o X6</li>
+</ul>
+<p><strong>Iniciar sesión:</strong></p>
+<ol>
+<li>Abre la aplicación e introduce tu correo electrónico y contraseña de Avatour.</li>
+<li>Si se requiere la autenticación de dos factores (2FA), introduce el código de 6 dígitos de tu aplicación de autenticación.</li>
+</ol>
+<p><strong>La pantalla de inicio tiene tres mosaicos:</strong></p>
+<ul>
+<li><strong>Cámara:</strong> controla una Pano X V2 de forma remota o conecta una Insta360 para la captura rápida. El mosaico muestra si hay una cámara conectada.</li>
+<li><strong>Galería:</strong> visualiza, renombra, sube y elimina archivos de tu Insta360 o de tu teléfono (consulta la sección 5.4.4).</li>
+<li><strong>Cuenta:</strong> consulta tu nombre, correo electrónico, empresa, nivel de suscripción y versión de la aplicación, o cierra sesión.</li>
+</ul>
+<p><img alt="Avatour Camera Control App: pantalla de inicio, selección de cámara, Galería y Cuenta" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1798818759/avatour-screenshot-mobile-app-home-camera-gallery-and-account-screens_cydlnn.png" /> <em>De izquierda a derecha: la pantalla de inicio, la pantalla de selección de cámara, la Galería y la pantalla de Cuenta</em></p>
+<h4 id="camera-control-app-pano-x-v2">5.4.2 Pano X V2: Mando a distancia para capturas rápidas y reuniones en directo</h4>
+<p>Con una Pano X V2, tu teléfono funciona como mando a distancia para la cámara, por ejemplo, cuando la cámara está montada en un casco o en un trípode (véase <a href="https://avatour.com/support/what-are-the-various-mounting-options-for-the-Avatour-hardware" target="_blank" rel="noopener">¿Cuáles son las distintas opciones de montaje para la cámara de 360°?</a>). Puedes iniciar y detener grabaciones de vídeo con la función de captura rápida, así como iniciar y finalizar reuniones en directo. La función de hacer fotos desde la aplicación estará disponible en una versión posterior.</p>
+<blockquote>
+<p><strong>Importante:</strong> Tus grabaciones se guardan en la cámara. Súbelas desde la <strong>Galería</strong> de la Avatour 360° Camera App en la propia cámara (véase la sección 5.3).</p>
+</blockquote>
+<p><strong>Conecta la Pano X V2</strong></p>
+<p>La aplicación se conecta al Pano X V2 a través de Bluetooth. Activa el Bluetooth en tu teléfono y mantente a unos pocos metros de la cámara.</p>
+<ol>
+<li>Enciende la cámara.</li>
+<li>En la aplicación, pulsa <strong>Cámara</strong> y, a continuación, <strong>Pano X V2</strong>.</li>
+<li>Pulsa <strong>Escanear código QR</strong> y escanea el código QR que aparece en la cámara, o introduce el PIN de 6 dígitos y pulsa <strong>Conectar</strong>.</li>
+</ol>
+<p>Cuando la cámara se conecta, aparece brevemente una ficha de detalles. En ella se muestran el nombre y el ID del dispositivo, el nivel de batería y el dispositivo de audio conectado. Para volver a ver la ficha, pulsa el icono de la cámara. Para finalizar la conexión, pulsa <strong>Desconectar</strong> en la tarjeta.</p>
+<p><strong>Grabar (Captura rápida)</strong></p>
+<ol>
+<li>Pulsa <strong>CAPTURA</strong>.</li>
+<li>Elige un modo de lente: <strong>360</strong>, <strong>270</strong>, <strong>180</strong> o <strong>2D</strong>. Los modos más estrechos te permiten centrarte en una zona concreta o mantener fuera de la imagen las zonas confidenciales. Solo funcionan si la resolución de Captura rápida de la cámara está configurada en <strong>4k</strong> (véase la sección 5.3).</li>
+<li>Pulsa el botón de grabación. Un temporizador muestra cuánto tiempo llevas grabando. Para silenciar o activar el micrófono de las gafas, pulsa el icono de Bluetooth.</li>
+<li>Para detener la grabación, vuelve a pulsar el botón. El mensaje <strong>Archivo guardado en la galería</strong> confirma que la grabación se ha guardado en la Galería de la cámara.</li>
+</ol>
+<p><img alt="Avatour Camera Control App: emparejamiento del Pano X V2 y «Captura rápida»" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1798818779/avatour-screenshot-mobile-app-pano-x-v2-pairing-and-quick-capture_z9ipx0.png" /> <em>De izquierda a derecha: emparejamiento del Pano X V2, la ficha de detalles una vez conectado, selección del modo de objetivo y una grabación en curso</em></p>
+<p><strong>Organizar una reunión en directo</strong></p>
+<p>Antes de empezar, asegúrate de que:</p>
+<ul>
+<li>la cámara haya iniciado sesión en tu cuenta de Avatour (consulta la sección 5.3, Cuenta / Inicio de sesión)</li>
+<li>haya unos auriculares o un altavoz Bluetooth conectados a la cámara (consulta la sección 5.2, Consideraciones sobre el audio)</li>
+<li>
+<p>dispones del código de reunión del espacio de trabajo al que deseas transmitir</p>
+</li>
+<li>
+<p>Pulsa <strong>EN VIVO</strong>.</p>
+</li>
+<li>Introduce el código de reunión de 5 caracteres del espacio de trabajo al que deseas transmitir. Lo encontrarás en el enlace de la reunión (<code>https://avatour.live/join?s=xxxxx</code>) o en <strong>Información de la reunión</strong> dentro de la propia reunión (véase la sección 3.2.4).</li>
+<li>Pulsa <strong>Iniciar reunión</strong>. Mientras la reunión está en curso, la aplicación muestra <strong>Reunión en directo</strong> y el nombre del espacio de trabajo.</li>
+<li>Para finalizar la reunión, pulsa <strong>Finalizar reunión</strong>. El mensaje <strong>Reunión en directo finalizada</strong> confirma que la reunión ha finalizado.</li>
+</ul>
+<p><img alt="Avatour Camera Control App - Reunión en directo de Pano X V2" src="https://res.cloudinary.com/Avatour/image/upload/v1798818799/Avatour-screenshot-mobile-app-pano-x-v2-live-meeting_fza7z8.png" /> <em>De izquierda a derecha: el campo del código de la reunión, un código de reunión introducido y listo para comenzar, una reunión en directo en curso y la reunión finalizada</em></p>
+<blockquote>
+<p><strong>Nota:</strong> Si una reunión no puede iniciarse, la aplicación muestra un mensaje explicando el motivo.</p>
+</blockquote>
+<h4 id="camera-control-app-insta360-quick-capture">5.4.3 Insta360: Captura rápida</h4>
+<p>Con una Insta360, puedes grabar fotos y vídeos de 360° con la aplicación y, a continuación, subirlos a Avatour (consulta la sección 5.4.4). Las reuniones en directo no están disponibles con las cámaras Insta360 en la aplicación.</p>
+<p><strong>Antes de empezar</strong></p>
+<blockquote>
+<p><strong>Ajustes de la cámara:</strong> En la aplicación de Insta360 o en la propia cámara, configura el modo de vídeo en 4K, 5,7K, 5,7K+ o superior. No utilices los modos de bucle, que dividen la grabación en varios segmentos.</p>
+</blockquote>
+<ul>
+<li>Carga la cámara y comprueba que haya una tarjeta de memoria insertada.</li>
+<li>Recomendamos utilizar un micrófono externo, especialmente si deseas utilizar el <strong>resumen con IA</strong>. Un audio nítido ofrece mejores resultados (véase la sección 6.5).</li>
+</ul>
+<p><strong>Conecta la Insta360</strong></p>
+<p>La aplicación detecta la Insta360 a través de Bluetooth y, a continuación, se conecta a la red WiFi de la propia cámara. Activa el Bluetooth y el WiFi en tu teléfono. Mientras tu teléfono esté conectado a la red WiFi de la cámara, no tendrá conexión a Internet; la aplicación te pedirá que cambies de red cuando subas el vídeo (véase la sección 5.4.4).</p>
+<ol>
+<li>Enciende la cámara y mantenla cerca de tu teléfono.</li>
+<li>En la aplicación, pulsa <strong>Cámara</strong> y, a continuación, <strong>Insta360</strong>.</li>
+<li>Espera a que la aplicación active la red Wi-Fi de la cámara y se conecte a ella. No es necesario que cambies ningún ajuste de Wi-Fi por tu cuenta.</li>
+</ol>
+<p>Cuando la cámara se conecte, aparecerá brevemente una tarjeta de información. En ella se muestran el estado de la batería y la carga, el espacio disponible en la tarjeta SD, el modelo, el número de serie y el firmware; compruébala antes de iniciar una grabación larga. Para volver a ver la tarjeta, pulsa el icono de la cámara en la pantalla de grabación. Para finalizar la conexión, pulsa <strong>Desconectar</strong> en la tarjeta.</p>
+<p><strong>Hacer fotos y grabar vídeos</strong></p>
+<ol>
+<li>Arrastra la vista previa en directo con el dedo para mirar a tu alrededor en 360°.</li>
+<li>Elige <strong>FOTO</strong> o <strong>VÍDEO</strong>.</li>
+<li>Toca el botón del obturador. En el caso de los vídeos, un temporizador muestra cuánto tiempo llevas grabando.</li>
+<li>Para detener un vídeo, pulsa el botón de nuevo.</li>
+</ol>
+<p>Aparece una confirmación después de cada foto.</p>
+<p><img alt="Avatour Camera Control App - Captura rápida de Insta360" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1798818740/avatour-screenshot-mobile-app-insta360-quick-capture_tgkbkk.png" /> <em>De izquierda a derecha: conexión a la red de la cámara, la ficha de detalles una vez conectada, la vista previa en directo y una grabación en curso</em></p>
+<blockquote>
+<p><strong>Nota:</strong> Actualmente, las grabaciones de Insta360 son siempre a 360° completos. Los ángulos de visión más estrechos (270°, 180° o 2D), como en la Pano X V2, aún no están disponibles para las cámaras Insta360.</p>
+<p><strong>Consejo:</strong> La aplicación te avisa cuando la tarjeta SD de la cámara está llena al menos en un 75 %. Sube tus archivos y elimina los que ya no necesites antes de continuar.</p>
+</blockquote>
+<h4 id="camera-control-app-insta360-gallery-and-upload">5.4.4 Insta360: Galería y subida</h4>
+<p>Mientras una Insta360 está conectada, la <strong>Galería</strong> muestra los archivos de la tarjeta SD de la cámara. También puedes subir fotos y vídeos desde la propia galería de tu teléfono: pulsa <strong>Incluir fotos y vídeos de este dispositivo</strong> y, a continuación, selecciónalos y súbelos de la misma manera.</p>
+<ul>
+<li><strong>Un solo archivo:</strong> pulsa sobre él y, a continuación, elige <strong>Subir</strong> o <strong>Eliminar</strong>, o pulsa el icono del lápiz para cambiarle el nombre.</li>
+<li><strong>Varios archivos:</strong> pulsa <strong>Seleccionar</strong>, elige los archivos y, a continuación, pulsa el icono de subir o eliminar.</li>
+<li><strong>Actualizar la lista:</strong> desliza el dedo hacia abajo.</li>
+</ul>
+<blockquote>
+<p><strong>Nota:</strong> Al cambiar el nombre se establece el título del recurso en Avatour. El nombre original del archivo permanece igual.</p>
+<p><strong>Importante:</strong> <strong>Eliminar</strong> borra el archivo de la Insta360 o del teléfono que estés viendo. Asegúrate primero de que el archivo se haya subido.</p>
+</blockquote>
+<p><strong>Después de pulsar «Subir»:</strong></p>
+<ol>
+<li>Elige tus opciones de procesamiento. La configuración de tu organización determina cuáles ves.<ul>
+<li><strong>Desenfocar rostros</strong> oculta los rostros.</li>
+<li><strong>Mejorar el sonido</strong> hace que las voces del vídeo se oigan con mayor claridad.</li>
+<li><strong>Resumen con IA</strong> crea un resumen y destaca los temas clave a partir del audio del vídeo.</li>
+</ul>
+</li>
+<li>Pulsa <strong>Siguiente</strong> y, a continuación, añade los archivos a cualquier espacio de trabajo del que seas propietario o que puedas editar, o bien omite este paso.</li>
+<li>Pulsa <strong>Subir</strong>. Si la aplicación te pide que cambies de red, conéctate a una red Wi-Fi que tenga cobertura para Avatour o utiliza datos móviles.</li>
+<li>La aplicación copia cada archivo de la cámara a tu teléfono y, a continuación, lo sube. Mantén la aplicación abierta hasta que aparezca una marca de verificación junto a cada archivo.</li>
+</ol>
+<p><img alt="Avatour Camera Control App: galería de Insta360 y subida" src="https://res.cloudinary.com/avatour/image/upload/f_auto,q_auto/v1798818819/avatour-screenshot-mobile-app-insta360-gallery-and-upload_k9dghf.png" /> <em>De izquierda a derecha: selección de archivos en la Galería, opciones de procesamiento, adición de archivos a los espacios de trabajo y copia de un archivo desde la cámara antes de su subida</em></p>
+<blockquote>
+<p><strong>Nota:</strong> Una vez completada la subida, la copia de tu teléfono se elimina automáticamente. El archivo original permanece en la tarjeta SD de la Insta360 hasta que lo elimines.</p>
+<p><strong>Importante:</strong> Los archivos de 360° pueden ser muy grandes, así que utiliza una buena conexión Wi-Fi. La subida a través de LTE o 5G puede agotar tu paquete de datos.</p>
+<p><strong>Nota:</strong> Los archivos de Insta360 (.insv y .insp) se unen en la nube y se exportan con la máxima resolución. A continuación, podrás encontrarlos en <strong>Recursos</strong> en la consola web (consulta la sección 4.2.2).</p>
+</blockquote>
 <h2 id="best-practice-advice">6. Consejos sobre buenas prácticas</h2>
 <h3 id="61-primeros-usos-informales-y-familiarización">6.1 Primeros usos (informales) y familiarización</h3>
 <p>Para tus primeros usos y para familiarizarte con la consola web de Avatour y el kit llave en mano de Avatour, te recomendamos seguir los siguientes pasos:</p>
 <ol>
 <li>Llévate el kit a casa y pruébalo con tu familia y amigos utilizando tu conexión a Internet doméstica.</li>
-<li>Llévate el kit a la oficina y conéctalo a la red corporativa (pueden surgir cuestiones relacionadas con la empresa, como los cortafuegos corporativos, pero ya sabes por el primer paso que Avatour funciona y que este es un tema que debe resolver tu equipo de TI con la ayuda de Avatour).</li>
+<li>Llévate el kit a la oficina y conéctate a la red corporativa (pueden surgir cuestiones relacionadas con la empresa, como los cortafuegos corporativos, pero ya sabes por el primer paso que Avatour funciona y que este es un tema que debe resolver tu equipo de TI con la ayuda de Avatour).</li>
 <li>Empieza a utilizar Avatour in situ (fuera de tu oficina), en el lugar de la reunión al que los participantes remotos tendrían que desplazarse normalmente. Es posible que surjan más cuestiones relacionadas con la conectividad; Avatour te ayudará en colaboración con tu equipo de TI.</li>
 <li>Empieza a utilizarlo con participantes remotos, tanto internos como externos.</li>
 </ol>
 <h3 id="62-antes-de-una-reunión-en-directo-con-vídeo-de-360">6.2 Antes de una reunión en directo con vídeo de 360°</h3>
 <ul>
-<li>Recomendamos realizar un recorrido en vídeo de 360° grabado antes de cualquier recorrido en directo, si el tiempo lo permite, por tres razones: (1) Disponer de una solución alternativa para el recorrido en directo, (2) tener material para la documentación y su revisión posterior (además del recorrido en directo grabado) y (3) empezar a crear una biblioteca de vídeos de 360° de todas tus instalaciones, lo cual puede resultar útil para muchos casos de uso. </li>
+<li>Recomendamos realizar un recorrido en vídeo de 360° grabado antes de cualquier recorrido en directo, si el tiempo lo permite, por tres razones: (1) Disponer de una solución alternativa para el recorrido en directo; (2) contar con material para la documentación y su revisión posterior (además del recorrido en directo grabado); y (3) empezar a crear una biblioteca de vídeos de 360° de todas sus instalaciones, lo cual puede resultar útil para muchos casos de uso. </li>
 <li>Carga todos los componentes del kit durante al menos 90 minutos antes de la reunión en directo. Recomendamos mantener todos los dispositivos en carga continua cuando no se utilicen. De este modo, todos los dispositivos estarán siempre listos, incluso para reuniones improvisadas no planificadas.</li>
 <li>Asegúrate de que el kit esté completamente montado (1. base del trípode + 2. batería Ulanzi / palo extensible Telesin + 3. cámara de 360°).</li>
 <li>Confirma que se ha creado un espacio de trabajo para celebrar una reunión en directo e incluye todos los recursos pertinentes.</li>
 <li>Invita a todos los participantes a la reunión a través de tu espacio de trabajo. De este modo, se creará una invitación en los calendarios de todos los participantes, que incluirá el enlace de invitación a la reunión.</li>
-<li>Empareja y conecta a la cámara los auriculares o el altavoz Bluetooth que vayas a utilizar para la visita.</li>
-<li>Todos los usuarios de smartphones presentes en el lugar deben conectarse a una red diferente a la de la cámara. Esto reducirá la carga sobre el ancho de banda de la red de la cámara.</li>
-<li>Si eres el único operador de cámara, llévate un smartphone por si quieres compartir la pantalla de tu móvil y mostrar detalles precisos.</li>
+<li>Empareja y conecta a la cámara los auriculares o el altavoz Bluetooth que tengas previsto utilizar para la visita.</li>
+<li>Todos los usuarios de teléfonos inteligentes presentes en el lugar deben conectarse desde una red diferente a la de la cámara. Esto reducirá la carga sobre el ancho de banda de la red de la cámara.</li>
+<li>Si eres el único operador de cámara, llévate un smartphone por si quieres compartir la cámara del smartphone y mostrar detalles precisos.</li>
 <li>Comprueba que la cámara de 360° pueda conectarse a tu red Wi-Fi local.</li>
 <li>Antes de una reunión de Avatour, planifica la ruta que vas a seguir por las instalaciones. Realiza una reunión de prueba de Avatour con la cámara y comprueba que todas las zonas tengan velocidades de transmisión superiores a 1 Mbps. Esto se puede ver en la propia pantalla de la cámara o, si eres un participante remoto, accediendo a «Ajustes» y activando la opción «Mostrar velocidad de transmisión».</li>
 <li>Si observas que algunas zonas tienen poco o ningún ancho de banda, lo mejor es tomar imágenes o realizar una grabación. Estas se pueden presentar durante la reunión para que los participantes remotos las revisen. Puedes seguir la guía anterior que explica nuestra función «Captura rápida» para grabar sin conexión y subir vídeos o imágenes.</li>
 <li>Si hay participantes remotos que se unen a la reunión y que no han utilizado Avatour anteriormente, ofréceles un breve resumen de la plataforma, sus funcionalidades (vídeo en directo en 360°, recursos, instantáneas, anotaciones, foco de atención) y las herramientas de la reunión.</li>
 <li>Puedes comenzar en otra solución de videoconferencia (por ejemplo, Teams, Zoom o Google Meet), pero antes de pasar a Avatour, cierra completamente la otra aplicación de videoconferencia. En algunos casos, estas otras aplicaciones darán prioridad al micrófono, los altavoces o la cámara web de tu dispositivo, lo que provocará que queden desactivados para Avatour. Además, NO ejecutes Avatour Y otra videoconferencia al mismo tiempo, ya que esto reducirá el ancho de banda disponible.</li>
-<li>Si tiene previsto utilizar la cámara de 360° en un entorno con temperaturas elevadas, se recomienda utilizar el módulo de refrigeración (solo Pilot Pano). Esto ayudará a reducir las posibilidades de que la cámara se sobrecaliente y se apague automáticamente.</li>
+<li>Si tiene previsto utilizar la cámara 360 en un entorno con temperaturas elevadas, se recomienda utilizar el módulo de refrigeración (solo Pilot Pano). Esto ayudará a reducir las posibilidades de que la cámara se sobrecaliente y se apague automáticamente.</li>
 </ul>
 <h3 id="63-al-manejar-la-cámara-in-situ-para-una-reunión-en-directo-con-vídeo-de-360">6.3 Al manejar la cámara in situ para una reunión en directo con vídeo de 360°</h3>
 <ul>
 <li>Al manejar la cámara, asegúrate de <strong>caminar despacio</strong> y de <strong>detenerte con frecuencia para colocar la cámara sobre su trípode</strong>. Esto contribuye a (1) mejorar la calidad del vídeo, ya que se generan menos datos de vídeo al no mover la cámara innecesariamente, y (2) reducir cualquier posible interrupción del vídeo cuando la conexión de red de la cámara cambia entre puntos de acceso (AP) Wi-Fi.</li>
-<li>Sostén la cámara delante de ti, por encima del nivel de los ojos. Esto permite que todos los participantes remotos vean la mayor parte del entorno que te rodea.</li>
+<li>Sostén la cámara delante de ti, por encima del nivel de los ojos. Esto permite que todos los participantes remotos vean la mayor parte del área que te rodea.</li>
 <li>En los casos en que la cámara deba permanecer estable, utiliza el trípode y ajusta la altura de la cámara a la altura adecuada, preferiblemente a la altura de los ojos.</li>
-<li>Conecta siempre la cámara a tu red Wi-Fi local siempre que sea posible. En zonas sin acceso a Wi-Fi, utiliza el punto de acceso proporcionado o el tuyo propio. Mantén siempre el punto de acceso apagado cuando no lo utilices en interiores, ya que, de lo contrario, la cámara de 360° podría conectarse a él, algo que no queremos que ocurra en interiores. Mantén siempre el punto de acceso en línea recta con la cámara de 360°, por ejemplo, no lo guardes en el bolsillo trasero de tus pantalones, ya que tu propio cuerpo se interpondrá en el camino.</li>
-<li>Cuando la tasa de bits de la cámara empiece a caer por debajo de los 2 Mbps, camina más despacio o detente por completo hasta que la señal se estabilice de nuevo. Esto suele ocurrir al cambiar de un punto de acceso Wi-Fi a otro. </li>
-<li>Si sabes que la conexión y el vídeo se interrumpirán al desplazarte a una ubicación concreta (por ejemplo, al pasar de una zona de producción interior a una zona exterior), avisa con antelación a los participantes remotos.</li>
+<li>Conecta siempre la cámara a tu red Wi-Fi local siempre que sea posible. En zonas sin acceso a Wi-Fi, utiliza el punto de acceso proporcionado o el tuyo propio. Mantén siempre el punto de acceso apagado cuando no lo utilices en interiores, ya que, de lo contrario, la cámara de 360° podría conectarse a él, algo que no queremos que ocurra en interiores. Mantén siempre el punto de acceso en línea recta con la cámara de 360°, por ejemplo, no lo guardes en el bolsillo trasero de tus pantalones, ya que tu propio cuerpo se interpondrá en la señal.</li>
+<li>Cuando la velocidad de transmisión de la cámara empiece a caer por debajo de los 2 Mbps, camina más despacio o detente por completo hasta que la señal se estabilice de nuevo. Esto suele ocurrir al cambiar de un punto de acceso Wi-Fi a otro. </li>
+<li>Si sabes que la conexión y el vídeo se interrumpirán al desplazarte a una ubicación concreta (por ejemplo, al pasar de una zona de producción interior a una zona exterior), avisa de ello con antelación a los participantes remotos.</li>
 <li>Si necesitas mostrar algo con gran detalle o con letra pequeña, puedes acercarte mucho con la cámara de 360° y también puedes utilizar tu propio smartphone o el de un participante presente en el lugar para unirte a la reunión y mostrar la cámara (trasera) de tu teléfono o del suyo.</li>
 <li>Si es posible, recomendamos que haya una persona más presente en el lugar para ayudar con el uso compartido de la cámara del smartphone descrito anteriormente, ya que a menudo resulta útil o necesario.</li>
 <li>Lo ideal es que los usuarios de smartphones presentes en el lugar se unan a la reunión (1) en modo presencial y (2) a través de una red diferente a la que utiliza la cámara, para no restar ancho de banda de subida esencial a la cámara de 360°.</li>
@@ -1001,15 +1160,16 @@ Al hacer clic en una opción del menú, se abre un <strong>panel lateral</strong
 </ul>
 <h3 id="64-al-manejar-la-cámara-in-situ-para-una-captura-rápida-grabación-de-vídeo-de-360-sin-conexión">6.4 Al manejar la cámara in situ para una captura rápida (grabación de vídeo de 360° sin conexión)</h3>
 <ul>
-<li>Los consejos anteriores no relacionados con la conectividad también se aplican, en general, a la grabación sin conexión (por ejemplo, ir despacio).</li>
-<li>Utiliza siempre unos auriculares externos con Bluetooth.</li>
+<li>Los consejos anteriores no relacionados con la conectividad se aplican, en general, también a la grabación sin conexión (por ejemplo, ir despacio).</li>
+<li>Utiliza siempre unos auriculares Bluetooth externos.</li>
 <li>Comprueba que el GPS funcione cuando sea necesario.</li>
 <li>Anticipa lo que los espectadores querrán ver; por ejemplo, si se trata de detalles, acércate mucho con la cámara de 360° y espera unos instantes.</li>
-<li>Coloca la cámara en el suelo y apúntala hacia los elementos que quieras destacar. Si configuras el «Bloqueo de dirección» en «No», incluso puedes apuntar a algo con la cámara de 360° (por ejemplo, utilizando la lente frontal).  </li>
+<li>Coloca la cámara en el suelo y apúntala hacia los elementos que quieras destacar. Si configuras el bloqueo de dirección en «No», incluso puedes enfocar algo con la cámara de 360° (por ejemplo, utilizando la lente frontal).  </li>
 <li>Si grabas para un informe generado por IA, consulta la siguiente sección.</li>
+<li>¿Grabas con una Insta360? Utiliza la Avatour Camera Control App para capturar y subir el contenido (consulta las secciones 5.4.3 y 5.4.4).</li>
 </ul>
 <h3 id="ai-best-practice">6.5 Cómo obtener los mejores resultados de los informes de IA</h3>
-<p>Ten en mente el objetivo final: tu informe. Piensa en tu recorrido como una indicación compuesta por audio y vídeo: cuanto más claro y mejor estructurado sea, mejor podrá la IA generar tu <strong>informe de activos</strong> (resumen ejecutivo, resumen por ubicaciones, notas, temas, transcripción) y, si utilizas una plantilla de inspección, tu <strong>informe del espacio de trabajo</strong>.</p>
+<p>Ten claro el objetivo final: tu informe. Piensa en tu recorrido como una indicación compuesta por audio y vídeo: cuanto más claro y mejor estructurado sea, mejor podrá la IA generar tu <strong>informe de activos</strong> (resumen ejecutivo, resumen por ubicaciones, notas, temas, transcripción) y, si utilizas una plantilla de inspección, tu <strong>informe del espacio de trabajo</strong>.</p>
 <p><strong>Antes del recorrido</strong></p>
 <ul>
 <li>Utiliza siempre un dispositivo de audio Bluetooth externo: una señal de audio clara es fundamental para el procesamiento de la IA.</li>
@@ -1019,8 +1179,8 @@ Al hacer clic en una opción del menú, se abre un <strong>panel lateral</strong
 <p><strong>Durante el recorrido</strong></p>
 <ul>
 <li>Menciona la información general (p. ej., nombre del emplazamiento, tamaño del emplazamiento, fecha de la inspección) al comienzo del recorrido.</li>
-<li>Nombra cada sección del emplazamiento (por ejemplo, sala, zona, planta) al entrar en ella y di cuándo sales de ella. Visita una sección tras otra. Si vuelves a una sección más tarde, di que has vuelto a ella; de lo contrario, la IA podría asignar tus comentarios a la sección equivocada.</li>
-<li>Comenta los elementos mientras te encuentres en la sección correcta y estos estén a la vista, de modo que tus comentarios queden anclados en el momento adecuado de la línea temporal y, si la IA puede detectar el objeto, incluso en la posición correcta del vídeo.</li>
+<li>Nombra cada sección del emplazamiento (p. ej., sala, zona, planta) al entrar en ella y di cuándo sales de ella. Visita una sección tras otra. Si vuelves a una sección más tarde, di que has vuelto a ella; de lo contrario, la IA podría asignar tus comentarios a la sección equivocada.</li>
+<li>Comenta los elementos mientras te encuentres en la sección correcta y mientras estén a la vista, de modo que tus comentarios queden anclados en el momento adecuado de la línea temporal y, si la IA puede detectar el objeto, incluso en la posición correcta del vídeo.</li>
 <li>Describe los problemas y las acciones necesarias con claridad. La IA detecta estas menciones y crea a partir de ellas <strong>notas generadas por la IA (pruebas verbales implícitas)</strong>.</li>
 <li>Nombra el objeto concreto sobre el que estás comentando mientras esté a la vista; la IA utiliza esto para situar la nota en ese objeto dentro del vídeo.</li>
 <li>Para asegurarte de que se crea una nota en un punto específico, utiliza un comando de voz («crear una nota», «tomar una nota» o «insertar nota») para crear una <strong>nota por comando de voz</strong>.</li>
@@ -1030,11 +1190,11 @@ Al hacer clic en una opción del menú, se abre un <strong>panel lateral</strong
 </ul>
 <p><strong>Tras el recorrido</strong></p>
 <ul>
-<li>Al subir el vídeo desde la Galería, selecciona <strong>Resumen de IA</strong> y <strong>Mejorar voz</strong>.</li>
-<li>Aprueba las notas generadas por la IA en el <strong>Panel de control del espacio de trabajo</strong> y, a continuación, colócalas y finalízalas junto con tus notas de comando de voz.</li>
+<li>Al subir el contenido desde la Galería (en el Pano X V2 o en la Avatour Camera Control App), selecciona <strong>Resumen de IA</strong> y <strong>Mejorar voz</strong>.</li>
+<li>Aprueba las notas generadas por IA en el <strong>panel de control del espacio de trabajo</strong> y, a continuación, colócalas y finalízalas junto con tus notas de comandos de voz.</li>
 <li>Revisa los resúmenes y el informe del espacio de trabajo y edítalos si es necesario. Los resultados de la IA son borradores para que los revises.</li>
 </ul>
-<p>Cuanta más ayuda le des a la IA durante la demostración, menos edición necesitará tu informe final.</p>
+<p>Cuanta más ayuda le des a la IA durante el recorrido, menos edición necesitará tu informe final.</p>
     </article>
     <aside class="guide-toc">
       <div class="toc-label">On this page</div>
@@ -1044,7 +1204,7 @@ Al hacer clic en una opción del menú, se abre un <strong>panel lateral</strong
   <li class="toc2"><a href="#21-asistentes-a-la-reunión-no-se-requiere-cuenta">2.1 Asistentes a la reunión (no se requiere cuenta)</a></li>
   <li class="toc2"><a href="#22-usuarios-registrados">2.2 Usuarios registrados</a></li>
   <li><a href="#for-remote-meeting-participants-and-workspace-visitors">3. Para los participantes en reuniones a distancia y los visitantes del espacio de trabajo</a></li>
-  <li class="toc2"><a href="#how-to-join-an-avatour-meeting-and-visit-an-avatour-workspace">3.1 Cómo unirse a una reunión de Avatour y visitar un espacio de trabajo de Avatour</a></li>
+  <li class="toc2"><a href="#cómo-unirse-a-una-reunión-de-avatour-y-visitar-un-espacio-de-trabajo-de-avatour">3.1 Cómo unirse a una reunión de Avatour y visitar un espacio de trabajo de Avatour</a></li>
   <li class="toc2"><a href="#meeting-tools">3.2 Herramientas de colaboración en reuniones y espacios de trabajo</a></li>
   <li><a href="#for-host-and-admin-users-avatour-web-console">4. Para usuarios «Host» y «Admin»: consola web de Avatour</a></li>
   <li class="toc2"><a href="#web-console-overview-main-menu">4.1 Consola web: descripción general del menú principal</a></li>
@@ -1052,7 +1212,8 @@ Al hacer clic en una opción del menú, se abre un <strong>panel lateral</strong
   <li><a href="#onsite-how-to-use-the-avatour-turnkey-kit">5. In situ: cómo utilizar el kit «llave en mano» de Avatour</a></li>
   <li class="toc2"><a href="#51-primeros-pasos">5.1 Primeros pasos</a></li>
   <li class="toc2"><a href="#52-consejos-útiles">5.2 Consejos útiles</a></li>
-  <li class="toc2"><a href="#53-aplicación-de-cámara-avatour">5.3 Aplicación de cámara Avatour</a></li>
+  <li class="toc2"><a href="#avatour-360-camera-app">5.3 Avatour 360° Camera App</a></li>
+  <li class="toc2"><a href="#avatour-camera-control-app">5.4 Avatour Camera Control App (iOS y Android)</a></li>
   <li><a href="#best-practice-advice">6. Consejos sobre buenas prácticas</a></li>
   <li class="toc2"><a href="#61-primeros-usos-informales-y-familiarización">6.1 Primeros usos (informales) y familiarización</a></li>
   <li class="toc2"><a href="#62-antes-de-una-reunión-en-directo-con-vídeo-de-360">6.2 Antes de una reunión en directo con vídeo de 360°</a></li>
